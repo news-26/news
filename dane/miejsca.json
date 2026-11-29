@@ -1055,6 +1055,27 @@
       "lon": 39.83,
       "lat": 64.56,
       "kraj": "rosja"
+    },
+    {
+      "id": "tbilisi",
+      "nazwa": "Tbilisi",
+      "lon": 44.79,
+      "lat": 41.72,
+      "kraj": "Gruzja"
+    },
+    {
+      "id": "tel-awiw",
+      "nazwa": "Tel Awiw",
+      "lon": 34.78,
+      "lat": 32.09,
+      "kraj": "Izrael"
+    },
+    {
+      "id": "berno",
+      "nazwa": "Berno",
+      "lon": 7.45,
+      "lat": 46.95,
+      "kraj": "Szwajcaria"
     }
   ]
 }

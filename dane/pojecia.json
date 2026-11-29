@@ -588,6 +588,18 @@
       "nazwa": "SSO",
       "pelna": "Siły Operacji Specjalnych Sił Zbrojnych Rosji",
       "definicja": "Najbardziej utajniona jednostka bojowa armii rosyjskiej, podporządkowana Sztabowi Generalnemu; prowadzi operacje specjalne za granicą."
+    },
+    {
+      "id": "gruzinskie-marzenie",
+      "nazwa": "Gruzińskie Marzenie",
+      "pelna": "Gruzińskie Marzenie – Demokratyczna Gruzja",
+      "definicja": "Partia rządząca w Gruzji od 2012 r., założona przez miliardera Bidzinę Iwaniszwilego. W listopadzie 2024 r. jej rząd wstrzymał starania o członkostwo w UE, co wywołało trwające od tamtej pory protesty."
+    },
+    {
+      "id": "pakt-z-mekki",
+      "nazwa": "pakt obronny z Mekki",
+      "pelna": "Wspólne porozumienie obronne z Mekki",
+      "definicja": "Umowa Arabii Saudyjskiej, Pakistanu i Turcji podpisana 7.08.2026, według której atak na jedno z tych państw jest traktowany jak atak na wszystkie trzy."
     }
   ]
 }

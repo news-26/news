@@ -1,0 +1,427 @@
+{
+  "nr": 72,
+  "data": "2026-11-29",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Prezydent Ukrainy Wołodymyr Zełenski powiedział w wywiadzie dla Al Jazeery, że **Ukraina jest gotowa na zawieszenie broni wzdłuż obecnej linii frontu**. Nazwał to bardzo dużym kompromisem.",
+    "Szwajcarzy zatwierdzili w referendum 29 listopada **złagodzenie zasad eksportu broni**. Za zmianą głosowało 54,3% głosujących. Dostawy na Ukrainę nadal są zakazane.",
+    "Koalicja pod wodzą Arabii Saudyjskiej przechwyciła rakietę jemeńskich Huti wystrzeloną w stronę Rijadu i rozpoczęła operację w jemeńskim porcie Ras Isa. Armia Pakistanu ogłosiła, że **pakistańscy żołnierze wyruszyli do obrony Arabii Saudyjskiej**.",
+    "Państwa OPEC+ zakończyły posiedzenie ministrów **bez limitów wydobycia ropy na 2027 rok**. Według delegatów cytowanych przez Reutersa i Bloomberga grupa wstępnie zgodziła się utrzymać obecne limity w pierwszym kwartale 2027 roku."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-11-29",
+      "tagi": [
+        "ukraina",
+        "rosja",
+        "rozejm"
+      ],
+      "etap": "PROPOZYCJA",
+      "tekst": "{{o:wolodymyr-zelenski|Prezydent Ukrainy Wołodymyr Zełenski}} powiedział w wywiadzie dla Al Jazeery opublikowanym 29.11, że **Ukraina jest gotowa na zawieszenie broni wzdłuż obecnej linii frontu** i na przejście do rozmów dyplomatycznych. Nazwał to „bardzo dużym kompromisem” i ocenił, że {{o:wladimir-putin|Władimir Putin}} nie zamierza wycofać wojsk z Ukrainy.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Rzeczpospolita",
+          "url": "https://www.rp.pl/konflikty-zbrojne/art45558641-zelenski-gotow-zatrzymac-wojne-tam-gdzie-stoi-front-to-bardzo-duzy-kompromis",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/zelenski-z-propozycja-dla-putina-oferuje-bardzo-duzy-kompromis/",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-11-29",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "etap": null,
+      "miejsce": "moskwa",
+      "krotko": "Drony nad 20 obwodami Rosji",
+      "tekst": "Ministerstwo Obrony Rosji podało 29.11, że w nocy **zestrzeliło 1017 ukraińskich dronów nad 20 obwodami**, w tym nad obwodem moskiewskim. Według Kyiv Independent rosyjskie ataki zabiły w ciągu doby na Ukrainie trzy osoby, a 25 raniły.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "instytucje",
+      "data": "2026-11-29",
+      "tagi": [
+        "inne",
+        "uzbrojenie"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "berno",
+      "krotko": "Referendum o eksporcie broni",
+      "tekst": "Szwajcarzy zatwierdzili 29.11 w referendum zmianę ustawy o materiałach wojennych: **54,3% głosujących poparło złagodzenie zasad eksportu broni**. Szwajcaria będzie mogła sprzedawać uzbrojenie 36 państwom partnerskim z listy ustawowej także wtedy, gdy uczestniczą w konflikcie zbrojnym, ale dostawy na Ukrainę, bezpośrednie i pośrednie, pozostają zakazane.",
+      "zrodla": [
+        {
+          "nazwa": "SRF",
+          "url": "https://www.srf.ch/news/abstimmungssonntag-stimmbevoelkerung-sagt-ja-zur-aenderung-des-kriegsmaterialgesetzes",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Keystone-SDA (za Bluewin)",
+          "url": "https://www.bluewin.ch/en/news/voters-approve-new-arms-export-regulations-with-54.3-percent-in-favor-li.3691723",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Swissinfo",
+          "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "instytucje",
+      "data": "2026-11-28",
+      "tagi": [
+        "inne",
+        "ue"
+      ],
+      "etap": null,
+      "miejsce": "tbilisi",
+      "krotko": "Proeuropejski protest w Tbilisi",
+      "tekst": "Dziesiątki tysięcy zwolenników opozycji demonstrowały 28.11 w Tbilisi w drugą rocznicę protestów, które wybuchły po wstrzymaniu przez rząd starań o członkostwo w UE, i **zażądały powrotu Gruzji na drogę do Unii**. Wniosek rządzącej partii {{p:gruzinskie-marzenie|Gruzińskie Marzenie}} o delegalizację pięciu partii opozycyjnych rozpatruje Sąd Konstytucyjny, który ma czas na wyrok do czerwca 2027 r.; premier {{o:irakli-kobachidze|Irakli Kobachidze}} odmawia uchylenia ustaw, którym sprzeciwia się UE.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/video/thousands-march-in-tbilisi-to-mark-two-years-of-non-stop-protests-d36437ad59b1483e9f170c7d38dcf75c",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "swiat",
+      "data": "2026-11-29",
+      "tagi": [
+        "inne"
+      ],
+      "etap": null,
+      "miejsce": "rijad",
+      "kraje": [
+        "Jemen",
+        "Pakistan"
+      ],
+      "krotko": "Rakiety Huti nad Arabią Saudyjską",
+      "tekst": "Koalicja pod wodzą Arabii Saudyjskiej podała 29.11, że **przechwyciła rakietę balistyczną jemeńskich {{p:huti|Huti}} wystrzeloną w stronę Rijadu**, po czym wezwała cywilów do opuszczenia jemeńskiego portu Ras Isa i rozpoczęła tam operację wojskową. Huti zagrozili atakami na Dżuddę i inne saudyjskie porty nad Morzem Czerwonym. Armia Pakistanu ogłosiła 29.11, że pakistańscy żołnierze wyruszyli do obrony Arabii Saudyjskiej na podstawie {{p:pakt-z-mekki|paktu obronnego z Mekki}}; ich liczby nie podała.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/pakistan-saudi-arabia-iran-war-troops-581f201c5b710f57282ba1965c81b68a",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "swiat",
+      "data": "2026-11-29",
+      "tagi": [
+        "inne"
+      ],
+      "etap": null,
+      "miejsce": "tel-awiw",
+      "krotko": "Rozmowy Netanjahu z Eisenkotem",
+      "tekst": "{{o:benjamin-netanjahu|Premier Izraela Benjamin Netanjahu}} i lider opozycji {{o:gadi-eisenkot|Gadi Eisenkot}}, któremu prezydent powierzył tworzenie rządu, rozmawiali 29.11 w Tel Awiwie o rządzie jedności narodowej, ale **nie doszli do porozumienia**. Dzień wcześniej Netanjahu zaproponował rotację, w której Eisenkot byłby premierem jako pierwszy; według Euronews Eisenkot odpowiedział, że pozostaje w bloku dążącym do odsunięcia Netanjahu od władzy.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/",
+          "data": "2026-11-28"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+          "data": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "gospodarka",
+      "data": "2026-11-29",
+      "tagi": [
+        "gospodarka"
+      ],
+      "etap": null,
+      "miejsce": "wieden",
+      "krotko": "OPEC+ bez limitów na 2027 r.",
+      "tekst": "Państwa {{p:opec-plus|OPEC+}} zakończyły 29.11 posiedzenie ministrów **bez ustalenia limitów wydobycia ropy na 2027 r.**; według delegatów cytowanych przez Reutersa i Bloomberga grupa wstępnie zgodziła się utrzymać obecne limity w pierwszym kwartale. Przegląd zdolności wydobywczych, który miał być podstawą nowych limitów, opóźnił się po sprzeciwie Iraku, a decyzje o kolejnym okresie mają zapaść w czerwcu 2027 r.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (za Al-Monitor)",
+          "url": "https://www.al-monitor.com/originals/2026/11/opec-fails-make-progress-key-2027-decisions-rifts-emerge",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Bloomberg (za Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
+          "data": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "Euronews: przywódcy UE wychodzą z nieudanego szczytu bez zbliżenia stanowisk w sprawie budżetu 2028–2034",
+      "autor": "Jorge Liboreiro, Euronews, 28.11.2026",
+      "tekst": "Jorge Liboreiro ocenia, że po nadzwyczajnym szczycie w Brukseli porozumienie w sprawie budżetu UE przed końcem roku jest wątpliwe. Siedem państw oszczędnych chce dodatkowych cięć o 50 mld euro, a 17 państw z grupy Przyjaciół Spójności odrzuca cięcia w rolnictwie i polityce spójności.",
+      "dla_polski": "Polska broni funduszy spójności i działu budżetu finansującego obronność, a sprzeciwia się nowemu podatkowi UE opartemu na handlu emisjami. Według autora wybory w 2027 r., także w Polsce, mogą utrudnić decyzje, jeśli przywódcy nie porozumieją się 17–18 grudnia.",
+      "tagi": [
+        "ue",
+        "dyplomacja-rp"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit",
+          "data": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "tytul": "Euronews: zwycięstwo prawicy w Hiszpanii nie musi oznaczać ostrego skrętu w stronę skrajnej prawicy",
+      "autor": "Maria Tadeo (redaktor ds. Europy), Euronews, 29.11.2026",
+      "tekst": "Maria Tadeo ocenia, że sondaże wskazują na rząd Partii Ludowej, ale Alberto Núñez Feijóo rządziłby raczej jak typowy konserwatysta. Kluczowym sprawdzianem będzie według niej podział ministerstw, zwłaszcza spraw wewnętrznych i obrony, w ewentualnej koalicji z partią Vox.",
+      "dla_polski": "Skutek pośredni: według autorki zmiana rządu osłabiłaby wpływ Hiszpanii na lewicę w Parlamencie Europejskim, a Vox zapowiada odrzucenie umowy handlowej UE z Mercosurem, o której decydują też Polska i pozostałe państwa Unii.",
+      "tagi": [
+        "ue",
+        "wybory"
+      ],
+      "kraje": [
+        "Hiszpania"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/spanish-election-a-sharp-shift-to-the-right-it-depends-writes-our-europe-editor",
+          "data": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-11-29",
+      "tekst": "29.11: Hiszpania – przedterminowe wybory parlamentarne.",
+      "tagi": [
+        "inne",
+        "wybory"
+      ]
+    },
+    {
+      "data": "2026-11-29",
+      "tekst": "29.11: OPEC+ – spotkanie ministrów w sprawie limitów wydobycia na 2027 r.",
+      "tagi": [
+        "gospodarka"
+      ],
+      "poza_kalendarium": "Termin podaje tylko Reuters (za źródłami w OPEC+); brak komunikatu OPEC."
+    },
+    {
+      "data": "2026-12-01",
+      "tekst": "1.12: Estonia – zamknięcie przejść granicznych z Rosją.",
+      "tagi": [
+        "estonia"
+      ],
+      "poza_kalendarium": "Decyzja administracyjna państwa, nie spotkanie ani wybory."
+    },
+    {
+      "data": "2026-12-03",
+      "tekst": "3–4.12: Lugano – 33. Rada Ministerialna OBWE.",
+      "tagi": [
+        "inne"
+      ]
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-14",
+      "tekst": "Miami – szczyt przywódców G20",
+      "tagi": [
+        "usa"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE 2028–2034",
+      "tagi": [
+        "ue"
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Turcja po COP31: kapitał i technologie mimo fiaska negocjacji",
+        "autor": "Adam Michalski",
+        "data": "2026-11-27",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-11-27/turcja-po-cop31-kapital-i-technologie-mimo-fiaska-negocjacji"
+      },
+      {
+        "tytul": "Reforma niemieckiego wywiadu i kontrwywiadu. Nowe uprawnienia BND i BfV",
+        "autor": "Kamil Frymark",
+        "data": "2026-11-27",
+        "url": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/reforma-niemieckiego-wywiadu-i-kontrwywiadu-nowe-uprawnienia"
+      },
+      {
+        "tytul": "Gra w statki: rozszerzenie rosyjskiej kampanii przeciw żegludze czarnomorskiej",
+        "autor": "Andrzej Wilk, Piotr Szymański, Kamil Całus, Jan Nowinowski, Krzysztof Nieczypor",
+        "data": "2026-11-27",
+        "url": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-27/gra-w-statki-rozszerzenie-rosyjskiej-kampanii-przeciw-zegludze"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "następstwo",
+      "tekst": "Iran i USA: według Reutersa (za „Washington Post”) Iran korzystał z łączności satelitarnej Starlink przy atakach na siły amerykańskie."
+    },
+    {
+      "id": "n2",
+      "prog": "następstwo",
+      "tekst": "Autonomia Palestyńska: według Reutersa osiem państw wezwało Autonomię Palestyńską do przeprowadzenia wyborów do początku 2027 r."
+    },
+    {
+      "id": "n3",
+      "prog": "następstwo",
+      "tekst": "Tajwan: według AP w referendum 28.11 Tajwańczycy zagłosowali za odejściem od polityki „ojczyzny wolnej od energii jądrowej”."
+    },
+    {
+      "id": "n4",
+      "prog": "następstwo",
+      "tekst": "Nowa Zelandia: według AP ostateczne wyniki wyborów parlamentarnych nie dały większości żadnemu blokowi, a o rządzie zdecyduje nowa partia centrowa."
+    },
+    {
+      "id": "n5",
+      "prog": "następstwo",
+      "tekst": "Jemen: według Reutersa rzecznik koalicji pod wodzą Arabii Saudyjskiej gen. Turki al-Maliki powiedział, że wojna mogłaby się skończyć, jeśli Huti przyjmą plan pokojowy popierany przez ONZ."
+    },
+    {
+      "id": "n6",
+      "prog": "kompletność",
+      "tekst": "Mjanma: według grup opozycyjnych (za AP i Al Jazeerą) naloty armii zabiły 29.11 ponad 70 cywilów, w tym dzieci; brak komunikatu instytucji i drugiego źródła z poziomów 1–2."
+    },
+    {
+      "id": "n7",
+      "prog": "następstwo",
+      "tekst": "Cieśnina Ormuz: według Al Jazeery 29.11 zapalił się tankowiec, a irańska armia twierdzi, że amerykański dron ostrzelał łódź rybacką u wybrzeża Siriku."
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-11-28#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zniesienie zakazu wjazdu dla Roberta Browdiego podają Kyiv Independent (za Magyar Hang), Defence24 i ukraińskie serwisy z poziomów 3–5; brak komunikatu węgierskich władz i drugiego źródła z poziomów 1–2.",
+      "sprawdzono": [
+        "Wyszukiwarka – Browdi i zakaz wjazdu do strefy Schengen: tylko informacje o nałożeniu zakazu w 2025 r.",
+        "Kanał RSS Kyiv Independent 28–29.11: brak nowej wzmianki",
+        "Kanał RSS Euronews 28–29.11: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-28#n4",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zapowiedź umowy wykonawczej na Pioruny dla Litwy podają Defence24, WNP.pl i Money.pl (poziom 3) za Radiem Znad Wilii; brak komunikatu PGZ ani litewskiego Ministerstwa Obrony.",
+      "sprawdzono": [
+        "Wyszukiwarka – PGZ, Litwa i Piorun: tylko umowa ramowa z 24.08.2026",
+        "Wyszukiwarka – komunikaty Agencji Uzbrojenia z 28–29.11: brak",
+        "Kanał RSS Polsat News Świat 28–29.11: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Wybory w Hiszpanii 29.11 – wynik (termin hiszpania-wybory-2026)",
+    "Izrael – termin prezydenta Herzoga dla Eisenkota i ewentualna umowa koalicyjna z Bennettem",
+    "Estonia – zamknięcie przejść granicznych 1.12",
+    "Jemen – operacja koalicji w Ras Isa i ataki Huti na porty saudyjskie",
+    "Tajwan – oficjalne wyniki Centralnej Komisji Wyborczej i referendum jądrowego",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "PGZ – umowa wykonawcza na Pioruny dla Litwy",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Podpalenie WB Electronics – komunikat prokuratury"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, wersja angielska i adres pism.pl) zwróciły pustą stronę. Dział Świat Onetu niesprawdzony: wyszukiwarka nie zwróciła nagłówków działu z 29.11, a domena onet.pl jest niedostępna. Kanał RSS Meduzy nie zawierał wpisów nowszych niż 27.11. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, Agencji Uzbrojenia i Prokuratury Krajowej z 28–29.11 wyszukiwarka nie zwróciła. Strona OPEC z komunikatami odmówiła dostępu."
+}

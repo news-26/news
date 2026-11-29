@@ -6,20 +6,20 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Ukraina wysłała w nocy na 28.11 ponad 460 dronów nad obwód moskiewski; Rosja zaatakowała Ukrainę 162 dronami, a Zełenski potwierdził Meloni, że atak w Bengazi nie był uzgodniony z partnerami.",
+      "stan": "Zełenski zadeklarował 29.11 w wywiadzie dla Al Jazeery gotowość do zawieszenia broni wzdłuż obecnej linii frontu; Rosja twierdzi, że w nocy na 29.11 zestrzeliła 1017 ukraińskich dronów.",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
-          "data": "2026-11-28"
+          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+          "data": "2026-11-29"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/",
-          "data": "2026-11-27"
+          "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+          "data": "2026-11-29"
         }
       ],
-      "stan_data": "2026-11-28"
+      "stan_data": "2026-11-29"
     },
     {
       "id": "front",
@@ -46,38 +46,38 @@
       "nazwa": "Rozejm",
       "grupa": "temat",
       "opis": "Rozmowy i propozycje zawieszenia broni w wojnie Rosji z Ukrainą.",
-      "stan": "Kushner powiedział 19.11, że Rosja zaakceptowała gwarancję dla Ukrainy wzorowaną na art. 5 NATO; Zełenski pyta, co ona oznacza w praktyce.",
+      "stan": "Zełenski powiedział 29.11, że Ukraina jest gotowa na zawieszenie broni wzdłuż obecnej linii frontu, co nazwał bardzo dużym kompromisem.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/20/what-does-it-mean-zelenskyy-asks-us-to-clarify-article-5-like-guarantee",
-          "data": "2026-11-20"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+          "data": "2026-11-29"
         },
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/11/20/zelensky-questions-whether-kyiv-and-washington-mean-the-same-thing-by-nato-style-guarantees-and-reiterates-that-postwar-ukraine-would-need-foreign-troops-on-its-soil",
-          "data": "2026-11-20"
+          "nazwa": "Rzeczpospolita",
+          "url": "https://www.rp.pl/konflikty-zbrojne/art45558641-zelenski-gotow-zatrzymac-wojne-tam-gdzie-stoi-front-to-bardzo-duzy-kompromis",
+          "data": "2026-11-29"
         }
       ],
-      "stan_data": "2026-11-20"
+      "stan_data": "2026-11-29"
     },
     {
       "id": "rosja",
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Mer Moskwy Siergiej Sobianin podał, że w nocy na 28.11 nad obwód moskiewski nadleciało ponad 460 ukraińskich dronów; według Reutersa rosyjski konwój do Libii zawrócił po zatopieniu korwety Merkury.",
-      "stan_data": "2026-11-28",
+      "stan": "Ministerstwo Obrony Rosji podało, że w nocy na 29.11 zestrzeliło 1017 ukraińskich dronów nad 20 obwodami, w tym nad obwodem moskiewskim.",
+      "stan_data": "2026-11-29",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
-          "data": "2026-11-28"
+          "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+          "data": "2026-11-29"
         },
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/",
-          "data": "2026-11-27"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
+          "data": "2026-11-29"
         }
       ]
     },
@@ -146,20 +146,20 @@
       "nazwa": "Uzbrojenie",
       "grupa": "temat",
       "opis": "Systemy uzbrojenia, zakupy, produkcja i dostawy: nazwy, liczby, jednostki.",
-      "stan": "Rosja wprowadziła 27.11 do służby okręt podwodny o napędzie jądrowym Perm projektu 885M z pociskami Cyrkon; Putin zapowiada pięć kolejnych okrętów podwodnych z pociskami do 2030 r.",
+      "stan": "Szwajcarzy zatwierdzili 29.11 w referendum złagodzenie zasad eksportu broni do 36 państw zachodnich, także uczestniczących w konfliktach; dostawy na Ukrainę pozostają zakazane.",
       "stan_zrodla": [
         {
-          "nazwa": "Kreml",
-          "url": "http://en.kremlin.ru/events/president/news/81370",
-          "data": "2026-11-27"
+          "nazwa": "SRF",
+          "url": "https://www.srf.ch/news/abstimmungssonntag-stimmbevoelkerung-sagt-ja-zur-aenderung-des-kriegsmaterialgesetzes",
+          "data": "2026-11-29"
         },
         {
-          "nazwa": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons",
-          "data": "2026-11-27"
+          "nazwa": "Keystone-SDA (za Bluewin)",
+          "url": "https://www.bluewin.ch/en/news/voters-approve-new-arms-export-regulations-with-54.3-percent-in-favor-li.3691723",
+          "data": "2026-11-29"
         }
       ],
-      "stan_data": "2026-11-28"
+      "stan_data": "2026-11-29"
     },
     {
       "id": "przemysl-zbrojeniowy",
@@ -321,20 +321,20 @@
       "nazwa": "UE",
       "grupa": "temat",
       "opis": "Unia Europejska: Rada, Komisja, obronność, budżet WRF 2028–2034.",
-      "stan": "Nadzwyczajna Rada Europejska zakończyła się w nocy na 27.11 bez porozumienia w sprawie budżetu 2028–2034 i pożyczki dla Ukrainy; przywódcy wrócą do obu spraw 17.12.",
+      "stan": "Dziesiątki tysięcy osób demonstrowały 28.11 w Tbilisi za powrotem Gruzji na drogę do UE; przywódcy UE wrócą 17.12 do sporu o budżet 2028–2034 i pożyczkę dla Ukrainy.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid",
-          "data": "2026-11-27"
+          "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path",
+          "data": "2026-11-29"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/why-bulgaria-czechia-hungary-and-slovakia-are-complicating-the-latest-eu-push-for-a-ukraine-loan/",
-          "data": "2026-11-27"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/video/thousands-march-in-tbilisi-to-mark-two-years-of-non-stop-protests-d36437ad59b1483e9f170c7d38dcf75c",
+          "data": "2026-11-29"
         }
       ],
-      "stan_data": "2026-11-27"
+      "stan_data": "2026-11-29"
     },
     {
       "id": "onz",
@@ -627,40 +627,50 @@
       "nazwa": "Gospodarka",
       "grupa": "temat",
       "opis": "Gospodarka w wymiarze geopolitycznym: sankcje, cła i wojny handlowe, surowce i szlaki handlowe, pomoc finansowa dla państw w kryzysie.",
-      "stan": "Według Reutersa administracja USA zachęcała Wenezuelę i Irak do rozważenia wyjścia z OPEC.",
+      "stan": "OPEC+ zakończył 29.11 posiedzenie ministrów bez limitów wydobycia na 2027 r.; według Reutersa i Bloomberga obecne limity obowiązują w pierwszym kwartale 2027 r.",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters",
-          "url": "https://www.reuters.com/business/energy/us-pushed-venezuela-iraq-consider-leaving-opec-sources-say-2026-11-27/",
-          "data": "2026-11-27"
+          "nazwa": "Reuters (za Al-Monitor)",
+          "url": "https://www.al-monitor.com/originals/2026/11/opec-fails-make-progress-key-2027-decisions-rifts-emerge",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "Bloomberg (za Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
+          "data": "2026-11-29"
         }
       ],
-      "stan_data": "2026-11-27"
+      "stan_data": "2026-11-29"
     },
     {
       "id": "inne",
       "nazwa": "Inne",
       "grupa": "temat",
       "opis": "Wątki rzadkie, bez osobnego hashtagu.",
-      "stan": "Izraelski nalot zabił 27.11 w mieście Gaza dwóch ochroniarzy Lekarzy bez Granic; według UKMTO uzbrojeni ludzie przejęli 28.11 statek towarowy u wybrzeży Jemenu.",
+      "stan": "Koalicja saudyjska przechwyciła 29.11 rakietę Huti wystrzeloną w stronę Rijadu, a Pakistan wysyła żołnierzy do Arabii Saudyjskiej; Netanjahu i Eisenkot nie porozumieli się w sprawie rządu jedności; Szwajcarzy złagodzili w referendum zasady eksportu broni.",
       "stan_zrodla": [
         {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/",
-          "data": "2026-11-28"
+          "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+          "data": "2026-11-29"
         },
         {
-          "nazwa": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
-          "data": "2026-11-28"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/pakistan-saudi-arabia-iran-war-troops-581f201c5b710f57282ba1965c81b68a",
+          "data": "2026-11-29"
         },
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/armed-group-boards-cargo-ship-off-yemen-takes-control-ukmto-says-2026-11-28/",
-          "data": "2026-11-28"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+          "data": "2026-11-29"
+        },
+        {
+          "nazwa": "SRF",
+          "url": "https://www.srf.ch/news/abstimmungssonntag-stimmbevoelkerung-sagt-ja-zur-aenderung-des-kriegsmaterialgesetzes",
+          "data": "2026-11-29"
         }
       ],
-      "stan_data": "2026-11-28"
+      "stan_data": "2026-11-29"
     },
     {
       "id": "afryka",

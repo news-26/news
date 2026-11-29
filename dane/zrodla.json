@@ -557,6 +557,23 @@
       "uzasadnienie": "Dopisano 12.10.2026: krajowa agencja prasowa Szwajcarii (odpowiednik ANSA, ČTK), z własnymi korespondentami przy instytucjach UE; depesze czytamy w przedrukach (np. Bluewin)."
     },
     {
+      "id": "srg-ssr",
+      "nazwa": "SRF / Swissinfo",
+      "poziom": 2,
+      "typ": "redakcja",
+      "kraj": "Szwajcaria",
+      "domeny": [
+        "srf.ch",
+        "swissinfo.ch"
+      ],
+      "wzorce": [
+        "SRF",
+        "Swissinfo",
+        "swissinfo"
+      ],
+      "uzasadnienie": "Dopisano 29.11.2026: publiczny nadawca Szwajcarii SRG SSR (SRF, serwis zagraniczny Swissinfo), z własną redakcją i praktyką sprostowań – odpowiednik SVT i Yle; SRF i Swissinfo to jedna grupa, więc nie liczą się jako dwa niezależne źródła."
+    },
+    {
       "id": "svt",
       "nazwa": "SVT",
       "poziom": 2,

@@ -2403,6 +2403,55 @@
         "Browdi",
         "Browdiego"
       ]
+    },
+    {
+      "id": "gadi-eisenkot",
+      "imie": "Gadi Eisenkot",
+      "funkcja": "Lider partii Jaszar i opozycji w Izraelu, któremu prezydent Icchak Herzog powierzył tworzenie rządu; były szef sztabu generalnego armii izraelskiej.",
+      "kraj": [
+        "inne"
+      ],
+      "panstwo": "Izrael",
+      "zweryfikowano": "2026-11-29",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb",
+          "data": "2026-11-29"
+        }
+      ],
+      "formy": [
+        "Gadi Eisenkot",
+        "Gadiego Eisenkota",
+        "Eisenkot",
+        "Eisenkota",
+        "Eisenkotem",
+        "Eisenkotowi",
+        "Gadiemu Eisenkotowi"
+      ]
+    },
+    {
+      "id": "irakli-kobachidze",
+      "imie": "Irakli Kobachidze",
+      "funkcja": "Premier Gruzji (partia Gruzińskie Marzenie).",
+      "kraj": [
+        "inne"
+      ],
+      "panstwo": "Gruzja",
+      "zweryfikowano": "2026-11-29",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path",
+          "data": "2026-11-29"
+        }
+      ],
+      "formy": [
+        "Irakli Kobachidze",
+        "Iraklego Kobachidzego",
+        "Kobachidze",
+        "Kobachidzego"
+      ]
     }
   ]
 }

@@ -6,20 +6,20 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Zełenski zadeklarował 29.11 w wywiadzie dla Al Jazeery gotowość do zawieszenia broni wzdłuż obecnej linii frontu; Rosja twierdzi, że w nocy na 29.11 zestrzeliła 1017 ukraińskich dronów.",
+      "stan": "Według AP rosyjskie ataki trafiły w nocy na 30.11 w obiekty energetyczne w sześciu obwodach Ukrainy; Zełenski zatwierdził zakaz informowania mediów o skutkach ataków.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
-          "data": "2026-11-29"
+          "nazwa": "Associated Press (za ABC News)",
+          "url": "https://abcnews.com/International/wireStory/russian-air-attacks-hit-ukrainian-energy-sites-6-138528429",
+          "data": "2026-11-30"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
-          "data": "2026-11-29"
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-11-30/zelenski-chce-objac-media-zakazem-publikacji-w-tle-mocne-oskarzenia/",
+          "data": "2026-11-30"
         }
       ],
-      "stan_data": "2026-11-29"
+      "stan_data": "2026-11-30"
     },
     {
       "id": "front",
@@ -66,18 +66,18 @@
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Ministerstwo Obrony Rosji podało, że w nocy na 29.11 zestrzeliło 1017 ukraińskich dronów nad 20 obwodami, w tym nad obwodem moskiewskim.",
-      "stan_data": "2026-11-29",
+      "stan": "Estonia zamknęła 30.11 drogowe i piesze przejścia graniczne z Rosją na co najmniej sześć miesięcy; według Reutersa Kreml ocenił, że decyzja przyniesie cierpienie ludziom.",
+      "stan_data": "2026-11-30",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
-          "data": "2026-11-29"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/europe/kremlin-says-estonias-border-closure-with-russia-will-cause-suffering-people-2026-11-30/",
+          "data": "2026-11-30"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
-          "data": "2026-11-29"
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+          "data": "2026-11-30"
         }
       ]
     },
@@ -126,58 +126,48 @@
       "nazwa": "Wojna hybrydowa",
       "grupa": "temat",
       "opis": "Działania hybrydowe: drony, sabotaż, dezinformacja, cyberataki, presja migracyjna.",
-      "stan": "Estonia wydaliła do Rosji Rosjanina, który według Policji Bezpieczeństwa utrzymywał kontakty z rosyjskimi służbami specjalnymi.",
+      "stan": "Estonia zamknęła 30.11 przejścia graniczne z Rosją po próbie podpalenia estońskiej firmy produkującej drony, którą rząd w Tallinnie przypisuje rosyjskiemu wywiadowi.",
       "stan_zrodla": [
         {
-          "nazwa": "ERR",
-          "url": "https://err.ee/1610206441/kapo-saatis-venemaale-enefiti-olitehases-tootanud-mehe",
-          "data": "2026-11-25"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/europe/kremlin-says-estonias-border-closure-with-russia-will-cause-suffering-people-2026-11-30/",
+          "data": "2026-11-30"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/estonia-deports-russian-national-over-suspected-ties-to-russian-intelligence/",
-          "data": "2026-11-25"
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+          "data": "2026-11-30"
         }
       ],
-      "stan_data": "2026-11-25"
+      "stan_data": "2026-11-30"
     },
     {
       "id": "uzbrojenie",
       "nazwa": "Uzbrojenie",
       "grupa": "temat",
       "opis": "Systemy uzbrojenia, zakupy, produkcja i dostawy: nazwy, liczby, jednostki.",
-      "stan": "Szwajcarzy zatwierdzili 29.11 w referendum złagodzenie zasad eksportu broni do 36 państw zachodnich, także uczestniczących w konfliktach; dostawy na Ukrainę pozostają zakazane.",
+      "stan": "Polska podpisała 30.11 umowę ramową na krajowy serwis 366 czołgów Abrams w Wojskowych Zakładach Motoryzacyjnych.",
       "stan_zrodla": [
         {
-          "nazwa": "SRF",
-          "url": "https://www.srf.ch/news/abstimmungssonntag-stimmbevoelkerung-sagt-ja-zur-aenderung-des-kriegsmaterialgesetzes",
-          "data": "2026-11-29"
-        },
-        {
-          "nazwa": "Keystone-SDA (za Bluewin)",
-          "url": "https://www.bluewin.ch/en/news/voters-approve-new-arms-export-regulations-with-54.3-percent-in-favor-li.3691723",
-          "data": "2026-11-29"
+          "nazwa": "MON",
+          "url": "https://www.gov.pl/web/obrona-narodowa/czolgi-abrams-z-polskim-zapleczem-serwisowym-w-poznaniu",
+          "data": "2026-11-30"
         }
       ],
-      "stan_data": "2026-11-29"
+      "stan_data": "2026-11-30"
     },
     {
       "id": "przemysl-zbrojeniowy",
       "nazwa": "PrzemysłZbrojeniowy",
       "grupa": "temat",
       "opis": "Polski przemysł zbrojeniowy: kontrakty, targi, prezentacje nowego sprzętu, dostawy, eksport i współprodukcja.",
-      "stan": "Do Łasku przyleciały 26.11 dwa kolejne myśliwce F-35A; Polska ma 12 z 32 zamówionych.",
-      "stan_data": "2026-11-26",
+      "stan": "WZM w Poznaniu podpisały 30.11 dziesięcioletnią umowę ramową na serwis czołgów Abrams M1A1 FEP i M1A2 SEPv3.",
+      "stan_data": "2026-11-30",
       "stan_zrodla": [
         {
-          "nazwa": "MON (za Radio Łódź)",
-          "url": "https://radiolodz.pl/kolejne-dwa-mysliwce-f-35-dotarly-do-lasku,691454/",
-          "data": "2026-11-26"
-        },
-        {
-          "nazwa": "MON (za Portal Obronny)",
-          "url": "https://portalobronny.se.pl/lotnictwo/nowe-f-35-juz-w-polsce-minister-kosiniak-kamysz-potwierdza-ladowanie-w-32-bazie-aa-qVSb-VGhR-GPBr.html",
-          "data": "2026-11-26"
+          "nazwa": "MON",
+          "url": "https://www.gov.pl/web/obrona-narodowa/czolgi-abrams-z-polskim-zapleczem-serwisowym-w-poznaniu",
+          "data": "2026-11-30"
         }
       ]
     },
@@ -261,18 +251,18 @@
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Siły USA unieruchomiły statek Pacific Archer, który wypłynął z Bandar Abbas; według CENTCOM blokada irańskich portów unieruchomiła sześć statków i zawróciła 158.",
-      "stan_data": "2026-11-28",
+      "stan": "Izrael zgodził się 29.11 na wejście do Strefy Gazy pilotażowego kontyngentu popieranych przez USA Międzynarodowych Sił Stabilizacyjnych; w Poznaniu podpisano umowę na serwis amerykańskich czołgów Abrams.",
+      "stan_data": "2026-11-30",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
-          "data": "2026-11-28"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
+          "data": "2026-11-29"
         },
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade-2026-11-27/",
-          "data": "2026-11-27"
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+          "data": "2026-11-30"
         }
       ]
     },
@@ -281,18 +271,13 @@
       "nazwa": "Chiny",
       "grupa": "miejsce",
       "opis": "Chiny w polityce światowej i wobec Europy.",
-      "stan": "Kuomintang utrzymał w wyborach lokalnych na Tajwanie 28.11 Tajpej, Nowe Tajpej i Taoyuan; rządząca DPP odebrała mu m.in. Taizhong.",
-      "stan_data": "2026-11-28",
+      "stan": "Według Reutersa przywódca Korei Północnej Kim Dzong Un złoży wizytę państwową w Chinach na zaproszenie Xi Jinpinga; daty nie podano.",
+      "stan_data": "2026-11-30",
       "stan_zrodla": [
         {
-          "nazwa": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/politics/202611285002",
-          "data": "2026-11-28"
-        },
-        {
-          "nazwa": "France 24",
-          "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
-          "data": "2026-11-28"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/",
+          "data": "2026-11-30"
         }
       ]
     },
@@ -321,20 +306,20 @@
       "nazwa": "UE",
       "grupa": "temat",
       "opis": "Unia Europejska: Rada, Komisja, obronność, budżet WRF 2028–2034.",
-      "stan": "Dziesiątki tysięcy osób demonstrowały 28.11 w Tbilisi za powrotem Gruzji na drogę do UE; przywódcy UE wrócą 17.12 do sporu o budżet 2028–2034 i pożyczkę dla Ukrainy.",
+      "stan": "Prawica wygrała wybory w Hiszpanii, a premier Pedro Sánchez ustąpił z funkcji sekretarza generalnego socjalistów; rząd PP i Vox wymaga jeszcze porozumienia koalicyjnego.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path",
-          "data": "2026-11-29"
+          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+          "data": "2026-11-30"
         },
         {
           "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/video/thousands-march-in-tbilisi-to-mark-two-years-of-non-stop-protests-d36437ad59b1483e9f170c7d38dcf75c",
-          "data": "2026-11-29"
+          "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c",
+          "data": "2026-11-30"
         }
       ],
-      "stan_data": "2026-11-29"
+      "stan_data": "2026-11-30"
     },
     {
       "id": "onz",
@@ -477,35 +462,40 @@
       "nazwa": "Estonia",
       "grupa": "miejsce",
       "opis": "Polityka i bezpieczeństwo Estonii.",
-      "stan": "Policja Bezpieczeństwa Estonii wydaliła do Rosji obywatela rosyjskiego podejrzewanego o kontakty z rosyjskimi służbami.",
+      "stan": "Estonia zamknęła 30.11 drogowe i piesze przejścia graniczne z Rosją na co najmniej sześć miesięcy po próbie podpalenia firmy zbrojeniowej przypisywanej rosyjskiemu wywiadowi.",
       "stan_zrodla": [
         {
-          "nazwa": "ERR",
-          "url": "https://err.ee/1610206441/kapo-saatis-venemaale-enefiti-olitehases-tootanud-mehe",
-          "data": "2026-11-25"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/europe/kremlin-says-estonias-border-closure-with-russia-will-cause-suffering-people-2026-11-30/",
+          "data": "2026-11-30"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/estonia-deports-russian-national-over-suspected-ties-to-russian-intelligence/",
-          "data": "2026-11-25"
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+          "data": "2026-11-30"
         }
       ],
-      "stan_data": "2026-11-25"
+      "stan_data": "2026-11-30"
     },
     {
       "id": "nordyckie",
       "nazwa": "Nordyckie",
       "grupa": "miejsce",
       "opis": "Szwecja, Finlandia, Norwegia, Dania, Islandia.",
-      "stan": "Prezydent Ukrainy potwierdził 24.11, że Ukraina zaatakowała 21.11 rosyjski statek Sparta II w Zatoce Fińskiej.",
+      "stan": "Szwedzki parlament zatwierdził 30.11 Ulfa Kristerssona na drugą kadencję premiera mniejszościowego rządu centroprawicowego.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-confirms-ukrainian-attack-on-russian-ship-in-gulf-of-finland/",
-          "data": "2026-11-24"
+          "nazwa": "Riksdag",
+          "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+          "data": "2026-11-30"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister",
+          "data": "2026-11-30"
         }
       ],
-      "stan_data": "2026-11-24"
+      "stan_data": "2026-11-30"
     },
     {
       "id": "francja",
@@ -587,18 +577,18 @@
       "nazwa": "Wybory",
       "grupa": "temat",
       "opis": "Wybory w Europie i na świecie; wyniki wstępne odróżniane od oficjalnych.",
-      "stan": "Na Tajwanie KMT utrzymał 28.11 Tajpej, a DPP zdobyła Taizhong; 29.11 Hiszpania wybiera parlament.",
-      "stan_data": "2026-11-28",
+      "stan": "Partia Ludowa wygrała 29.11 wybory w Hiszpanii i może rządzić z Vox; szwedzki parlament zatwierdził 30.11 Ulfa Kristerssona na drugą kadencję premiera.",
+      "stan_data": "2026-11-30",
       "stan_zrodla": [
         {
-          "nazwa": "Focus Taiwan (CNA)",
-          "url": "https://focustaiwan.tw/politics/202611285002",
-          "data": "2026-11-28"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+          "data": "2026-11-30"
         },
         {
-          "nazwa": "France 24",
-          "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
-          "data": "2026-11-28"
+          "nazwa": "Riksdag",
+          "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+          "data": "2026-11-30"
         }
       ]
     },
@@ -607,20 +597,20 @@
       "nazwa": "Energia",
       "grupa": "temat",
       "opis": "Ropa, gaz, infrastruktura energetyczna, ceny paliw.",
-      "stan": "Międzynarodowa Agencja Energetyczna ostrzegła 19.11, że zakłócenia w cieśninie Ormuz to największe zagrożenie dla bezpieczeństwa energetycznego w historii.",
+      "stan": "Według AP rosyjskie ataki trafiły w nocy na 30.11 w obiekty energetyczne w sześciu obwodach Ukrainy; Zełenski zatwierdził zakaz informowania mediów o skutkach ataków.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/19/middle-east-conflict-poses-biggest-threat-to-global-energy-security-in-history-iea-warns",
-          "data": "2026-11-19"
+          "nazwa": "Associated Press (za ABC News)",
+          "url": "https://abcnews.com/International/wireStory/russian-air-attacks-hit-ukrainian-energy-sites-6-138528429",
+          "data": "2026-11-30"
         },
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/business/energy/energy-security-response-iran-war-could-cut-oil-demand-by-4-by-2035-iea-says-2026-11-19/",
-          "data": "2026-11-19"
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-11-30/zelenski-chce-objac-media-zakazem-publikacji-w-tle-mocne-oskarzenia/",
+          "data": "2026-11-30"
         }
       ],
-      "stan_data": "2026-11-19"
+      "stan_data": "2026-11-30"
     },
     {
       "id": "gospodarka",
@@ -647,30 +637,20 @@
       "nazwa": "Inne",
       "grupa": "temat",
       "opis": "Wątki rzadkie, bez osobnego hashtagu.",
-      "stan": "Koalicja saudyjska przechwyciła 29.11 rakietę Huti wystrzeloną w stronę Rijadu, a Pakistan wysyła żołnierzy do Arabii Saudyjskiej; Netanjahu i Eisenkot nie porozumieli się w sprawie rządu jedności; Szwajcarzy złagodzili w referendum zasady eksportu broni.",
+      "stan": "Partia Ludowa wygrała wybory w Hiszpanii, a Sánchez ustąpił z kierownictwa socjalistów; Izrael zgodził się na pilotażowy kontyngent sił stabilizacyjnych w Gazie; ruszył proces Duterte przed MTK.",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
-          "data": "2026-11-29"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/pakistan-saudi-arabia-iran-war-troops-581f201c5b710f57282ba1965c81b68a",
-          "data": "2026-11-29"
-        },
-        {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
-          "data": "2026-11-29"
+          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+          "data": "2026-11-30"
         },
         {
-          "nazwa": "SRF",
-          "url": "https://www.srf.ch/news/abstimmungssonntag-stimmbevoelkerung-sagt-ja-zur-aenderung-des-kriegsmaterialgesetzes",
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
           "data": "2026-11-29"
         }
       ],
-      "stan_data": "2026-11-29"
+      "stan_data": "2026-11-30"
     },
     {
       "id": "afryka",

@@ -600,6 +600,18 @@
       "nazwa": "pakt obronny z Mekki",
       "pelna": "Wspólne porozumienie obronne z Mekki",
       "definicja": "Umowa Arabii Saudyjskiej, Pakistanu i Turcji podpisana 7.08.2026, według której atak na jedno z tych państw jest traktowany jak atak na wszystkie trzy."
+    },
+    {
+      "id": "vox",
+      "nazwa": "Vox",
+      "pelna": "Vox (hiszp. „głos”)",
+      "definicja": "Skrajnie prawicowa, nacjonalistyczna partia hiszpańska założona w 2013 r., kierowana przez Santiaga Abascala; postuluje m.in. ograniczenie migracji."
+    },
+    {
+      "id": "isf",
+      "nazwa": "ISF",
+      "pelna": "Międzynarodowe Siły Stabilizacyjne (International Stabilization Force)",
+      "definicja": "Popierana przez USA wielonarodowa misja w Strefie Gazy upoważniona rezolucją Rady Bezpieczeństwa ONZ nr 2803; ma m.in. wspierać demilitaryzację Strefy Gazy, szkolenie policji i dostawy pomocy."
     }
   ]
 }

@@ -716,8 +716,13 @@
       "kraj": [
         "usa"
       ],
-      "zweryfikowano": "2026-11-20",
+      "zweryfikowano": "2026-12-01",
       "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/01/trump-envoy-jared-kushner-says-the-u-s-and-ukraine-are-moving-closer-to-a-shared-vision-for-postwar-security",
+          "data": "2026-12-01"
+        },
         {
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/2026/11/20/what-does-it-mean-zelenskyy-asks-us-to-clarify-article-5-like-guarantee",
@@ -1085,8 +1090,13 @@
         "usa",
         "nato"
       ],
-      "zweryfikowano": "2026-10-22",
+      "zweryfikowano": "2026-12-01",
       "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/security-guarantees-taking-on-a-more-concrete-form-zelensky-says-following-talks-with-top-nato-official/",
+          "data": "2026-12-01"
+        },
         {
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/2026/10/12/nato-commander-unveils-strategy-to-make-any-attack-on-alliance-utterly-futile",

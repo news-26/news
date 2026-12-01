@@ -380,6 +380,25 @@
       "krotko": "Hiszpania: wybory"
     },
     {
+      "id": "nato-msz-2026-12",
+      "od": "2026-12-02",
+      "do": "2026-12-02",
+      "kategoria": "sojusze",
+      "tagi": [
+        "nato"
+      ],
+      "tekst": "Spotkanie ministrów spraw zagranicznych NATO w Brukseli (przewodniczy sekretarz generalny Mark Rutte).",
+      "krotko": "MSZ NATO",
+      "obowiazkowy": false,
+      "zrodla": [
+        {
+          "nazwa": "NATO",
+          "url": "https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/13/meeting-of-nato-ministers-of-foreign-affairs",
+          "data": "2026-11-13"
+        }
+      ]
+    },
+    {
       "id": "obwe-rm-2026",
       "od": "2026-12-03",
       "do": "2026-12-04",

@@ -1,0 +1,602 @@
+{
+  "nr": 74,
+  "data": "2026-12-01",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Rosja zaatakowała 1 grudnia w ciągu dnia Kijów pociskami manewrującymi i balistycznymi. Według Kyiv Independent **w Kijowie zginęło co najmniej pięć osób**, a 62 zostały ranne. W Czerkasach rosyjskie pociski zniszczyły fragment mostu na Dnieprze.",
+    "Estońscy żołnierze i pogranicznicy zablokowali 1 grudnia **przejścia graniczne z Rosją betonowymi blokami i drutem żyletkowym**. Estonia zamknęła granicę 30 listopada wieczorem na co najmniej sześć miesięcy.",
+    "Przywódca Korei Północnej Kim Dzong Un przyjechał 1 grudnia do Pekinu z **pierwszą od 44 lat wizytą państwową przywódcy Korei Północnej w Chinach**. Przewodniczący Xi Jinping przyjął go w Wielkiej Hali Ludowej.",
+    "Według AFP sekretarz generalny NATO Mark Rutte powiedział 1 grudnia, że **wśród sojuszników nie ma zgody na polską propozycję zestrzeliwania rosyjskich rakiet nad Ukrainą**. Ministrowie spraw zagranicznych NATO spotykają się 2 grudnia w Brukseli.",
+    "Biuro Wysokiego Komisarza ONZ ds. Praw Człowieka uznało 1 grudnia, że **Izrael prawdopodobnie popełnił w Libanie zbrodnie wojenne**. Raport dotyczy okresu od marca do czerwca 2026 r."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-01",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "etap": null,
+      "miejsce": "kijow",
+      "krotko": "Dzienny atak rakietowy na Kijów",
+      "tekst": "Rosja zaatakowała 1.12 w ciągu dnia Kijów i Czerkasy pociskami manewrującymi i balistycznymi; według Kyiv Independent **w Kijowie zginęło co najmniej pięć osób**, a 62 zostały ranne. Odłamki uszkodziły rezydencję ambasadora Wielkiej Brytanii, a według OSW pociski Ch-101 zniszczyły w Czerkasach fragment mostu na Dnieprze. Według ukraińskich Sił Powietrznych Rosja wystrzeliła rano 36 pocisków manewrujących i 4 balistyczne, z których zestrzelono 23.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/rosyjskie-rakiety-niszcza-most-na-dnieprze-w-czerkasach-1742-dzien",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-01/rosnie-tragiczny-bilans-rosyjskiego-ataku-na-kijow/",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-11-30",
+      "tagi": [
+        "ukraina",
+        "usa",
+        "nato",
+        "rozejm"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "kijow",
+      "krotko": "Rozmowy o gwarancjach w Kijowie",
+      "tekst": "Naczelny dowódca sił NATO w Europie {{o:alexus-grynkewich|gen. Alexus Grynkewich}} rozmawiał 30.11 w Kijowie z ukraińskimi władzami i delegacją UE o **gwarancjach bezpieczeństwa dla Ukrainy**. {{o:wolodymyr-zelenski|Prezydent Wołodymyr Zełenski}} powiedział, że gwarancje „nabierają konkretnego kształtu”, a wysłannik prezydenta USA {{o:jared-kushner|Jared Kushner}} ocenił według Meduzy, że USA i Ukraina zbliżają się do wspólnej wizji powojennego bezpieczeństwa.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/security-guarantees-taking-on-a-more-concrete-form-zelensky-says-following-talks-with-top-nato-official/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/01/trump-envoy-jared-kushner-says-the-u-s-and-ukraine-are-moving-closer-to-a-shared-vision-for-postwar-security",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-01/zblizamy-sie-do-wspolnej-wizji-ziec-trumpa-relacjonuje-rozmowy-w-kijowie/",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "wojna",
+      "data": "2026-12-01",
+      "tagi": [
+        "estonia",
+        "rosja",
+        "hybryda"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "narwa",
+      "krotko": "Estonia blokuje przejścia z Rosją",
+      "tekst": "Estońscy żołnierze i pogranicznicy ustawili 1.12 **betonowe bloki i drut żyletkowy na przejściach granicznych z Rosją**, dzień po zamknięciu granicy na co najmniej sześć miesięcy. Tallin uzasadnia decyzję rosyjskimi planami sabotażu i podpaleń. Według Euronews na granicy rosyjsko-łotewskiej utknęły setki ciężarówek, bo Estonia zamknęła jedno z niewielu drogowych połączeń Rosji z UE.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b",
+          "data": "2026-11-30"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/hundreds-of-trucks-stuck-at-russian-latvian-border-after-estonia-closes-crossing",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "wojna",
+      "data": "2026-11-30",
+      "tagi": [
+        "rosja"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "moskwa",
+      "krotko": "Budżet Rosji na lata 2027–2029",
+      "tekst": "{{o:wladimir-putin|Prezydent Rosji Władimir Putin}} podpisał 30.11 ustawę budżetową na lata 2027–2029 z **rekordowymi wydatkami na obronność**. Według Kyiv Independent wyniosą one w 2027 r. 17,1 bln rubli, czyli ok. 35% wydatków państwa, a deficyt – ok. 5 bln rubli rocznie.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/russias-new-budget-allocates-record-military-spending-for-war-in-ukraine",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-01/putin-podpisal-nowy-budzet-rosji-rekordowe-wydatki-na-armie-ciecia-na-leczenie/",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "instytucje",
+      "data": "2026-12-01",
+      "tagi": [
+        "nato",
+        "obronnosc-polski"
+      ],
+      "etap": "PROPOZYCJA",
+      "miejsce": "bruksela",
+      "krotko": "Rutte o polskiej propozycji",
+      "tekst": "Według AFP {{o:mark-rutte|sekretarz generalny NATO Mark Rutte}} powiedział 1.12 w Brukseli, że wśród sojuszników **nie ma konsensusu dla polskiej propozycji zestrzeliwania rosyjskich rakiet nad Ukrainą**. W przeddzień spotkania ministrów spraw zagranicznych NATO (2.12) ostrzegł Rosję, że sojusz jest od niej silniejszy, a jej „lekkomyślna kampania agresji” się nie powiedzie.",
+      "zrodla": [
+        {
+          "nazwa": "AFP (za Arab News)",
+          "url": "https://www.arabnews.com/world/we-are-more-powerful-than-you-nato-chief-tells-russia-3014787",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/nato-opposes-shooting-down-russian-missiles-over-ukraine",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "swiat",
+      "data": "2026-12-01",
+      "tagi": [
+        "chiny"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "pekin",
+      "kraje": [
+        "Korea Północna"
+      ],
+      "krotko": "Kim Dzong Un w Pekinie",
+      "tekst": "{{o:kim-dzong-un|Przywódca Korei Północnej Kim Dzong Un}} przyjechał 1.12 pociągiem do Pekinu z **wizytą państwową w Chinach**. {{o:xi-jinping|Przewodniczący ChRL Xi Jinping}} przyjął go w Wielkiej Hali Ludowej; według Euronews główne rozmowy zaplanowano na 2.12, a to pierwsza wizyta państwowa przywódcy KRLD w Chinach od 44 lat.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
+          "data": "2026-11-30"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/north-korea-china-kim-xi-trump-economy-282ecac29612502bdb2a1a3f167f2497",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "swiat",
+      "data": "2026-12-01",
+      "tagi": [
+        "inne"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "jerozolima",
+      "kraje": [
+        "Izrael"
+      ],
+      "krotko": "Eisenkot zawiera umowy koalicyjne",
+      "tekst": "{{o:gadi-eisenkot|Lider partii Jaszar Gadi Eisenkot}} zawarł 1.12 **umowy koalicyjne z kluczowymi partnerami**, w tym z centroprawicową partią B'Jachad. Termin na utworzenie rządu mija 6.12 i może zostać przedłużony o 14 dni; według Reutersa Eisenkot rozmawiał też z prezydentem USA {{o:donald-trump|Donaldem Trumpem}}.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-01",
+      "tagi": [
+        "onz",
+        "inne"
+      ],
+      "etap": null,
+      "miejsce": "liban",
+      "kraje": [
+        "Izrael"
+      ],
+      "krotko": "ONZ: zbrodnie wojenne w Libanie",
+      "tekst": "Biuro Wysokiego Komisarza ONZ ds. Praw Człowieka uznało 1.12, że są uzasadnione podstawy, by sądzić, iż **Izrael popełnił w Libanie zbrodnie wojenne**, a część jego działań mogła być zbrodniami przeciwko ludzkości. Raport obejmuje okres od 2.03 do 15.06.2026 i wymienia m.in. przymusowe wysiedlenia oraz zabijanie cywilów, a {{p:hezbollah|Hezbollahowi}} zarzuca zbrodnie wojenne na północy Izraela.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z9",
+      "blok": "swiat",
+      "data": "2026-12-01",
+      "tagi": [
+        "inne"
+      ],
+      "etap": null,
+      "miejsce": "ramallah",
+      "kraje": [
+        "Izrael",
+        "wlochy"
+      ],
+      "krotko": "Osadnicy podpalają kościoły",
+      "tekst": "Według Reutersa izraelscy osadnicy podpalili 1.12 **kościoły w palestyńskich wsiach Tajba i Abud** na Zachodnim Brzegu, a na murach napisali „wojna religijna”. Według Al Jazeery minister spraw zagranicznych Włoch {{o:antonio-tajani|Antonio Tajani}} zapowiedział, że Włochy rozważą na najbliższym posiedzeniu unijnych ministrów spraw zagranicznych zaostrzenie sankcji wobec osadników.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/italy-denounces-outright-persecution-palestinians-west-bank-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations",
+          "data": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "OSW: Rosja pokazuje, że potrafi zniszczyć mosty na Dnieprze serią zmasowanych uderzeń",
+      "autor": "Andrzej Wilk, Mateusz Goliszewski, Jacek Tarociński, OSW, 1.12.2026",
+      "tekst": "Autorzy oceniają, że zniszczenie fragmentu mostu w Czerkasach nie skomplikuje znacząco ukraińskiej logistyki. Pokazuje jednak, że Rosja może niszczyć przeprawy na Dnieprze serią zmasowanych, punktowych uderzeń, choć dotąd uważano mosty z czasów radzieckich za odporne na broń konwencjonalną. Ukraina ma jeszcze w użyciu 23 mosty na Dnieprze.",
+      "dla_polski": "Wojna przenosi się na infrastrukturę transportową Ukrainy, przez którą płyną też dostawy zachodniej pomocy wojskowej, w dużej części przez Polskę. Autorzy odnotowują także decyzję ukraińskiego ministerstwa kultury z 30.11, która dotyczy m.in. spółki obsługującej redakcję Biełsatu.",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/rosyjskie-rakiety-niszcza-most-na-dnieprze-w-czerkasach-1742-dzien",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "tytul": "OSW: Niemcy finansują rekordowy budżet i zbrojenia coraz większym długiem",
+      "autor": "Aleksandra Kozaczyńska, OSW, 1.12.2026",
+      "tekst": "Autorka opisuje uchwalony 27.11 budżet federalny Niemiec na 2027 r.: wydatki wzrosną do ok. 555,9 mld euro, a zadłużenie netto – o 210,3 mld euro. Budżet ministerstwa obrony wzrośnie o 27,1 mld euro, do ok. 109,7 mld euro. Według autorki wydatki rosną szybciej niż dochody, a w 2028 r. odsetki od długu przewyższą inwestycje.",
+      "dla_polski": "Autorka wskazuje, że w budżecie nie ma środków na zadośćuczynienie dla ok. 50 tys. żyjących polskich ofiar niemieckiej okupacji, choć wcześniej rozważano 200 mln euro. Rosnący dług może ograniczyć Niemcom pole do innych wydatków, w tym do finansowania Ukrainy.",
+      "tagi": [
+        "niemcy"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "tytul": "Wywiad Korei Południowej: Kim Dzong Un chce w Pekinie uzgodnić stanowisko przed możliwym spotkaniem Xi z Trumpem",
+      "autor": "Narodowa Służba Wywiadu Korei Południowej (NIS), 30.11.2026 (za Euronews)",
+      "tekst": "Według oceny południowokoreańskiego wywiadu wizyta Kim Dzong Una w Chinach ma częściowo poprawić stosunki gospodarcze z Pekinem i pozwolić omówić wyniki spotkań przywódców USA, Chin i Rosji na szczycie APEC w Shenzhen. NIS ocenia też, że Pjongjang może chcieć uzgodnić przekaz wobec Waszyngtonu przed możliwym spotkaniem Xi Jinpinga z Donaldem Trumpem na szczycie G20 w Miami.",
+      "dla_polski": "Skutek pośredni: zbliżenie Chin i Korei Północnej wzmacnia pozycję Pekinu w rozmowach z USA przed szczytem G20 (14–15.12). Korea Północna dostarcza Rosji amunicję i żołnierzy, więc jej relacje z Chinami mają znaczenie dla wojny w Ukrainie.",
+      "tagi": [
+        "chiny"
+      ],
+      "kraje": [
+        "Korea Północna"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
+          "data": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-02",
+      "tekst": "2.12: Bruksela – spotkanie ministrów spraw zagranicznych NATO.",
+      "tagi": [
+        "nato"
+      ]
+    },
+    {
+      "data": "2026-12-03",
+      "tekst": "3–4.12: Lugano – 33. Rada Ministerialna OBWE.",
+      "tagi": [
+        "inne"
+      ]
+    },
+    {
+      "data": "2026-12-06",
+      "tekst": "6.12: Izrael – mija termin na utworzenie rządu przez Gadiego Eisenkota (możliwe przedłużenie o 14 dni).",
+      "tagi": [
+        "inne"
+      ],
+      "poza_kalendarium": "Termin proceduralny, nie spotkanie ani wybory."
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-14",
+      "tekst": "Miami – szczyt przywódców G20",
+      "tagi": [
+        "usa"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE 2028–2034",
+      "tagi": [
+        "ue"
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Niemcy: przyszłoroczny budżet federalny coraz bardziej na kredyt",
+        "autor": "Aleksandra Kozaczyńska",
+        "data": "2026-12-01",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt"
+      },
+      {
+        "tytul": "Rosyjskie rakiety niszczą most na Dnieprze w Czerkasach (1742. dzień wojny)",
+        "autor": "Andrzej Wilk, Mateusz Goliszewski, Jacek Tarociński",
+        "data": "2026-12-01",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/rosyjskie-rakiety-niszcza-most-na-dnieprze-w-czerkasach-1742-dzien"
+      },
+      {
+        "tytul": "Między deklaracjami a przelewami. Niemiecka pomoc dla Ukrainy",
+        "autor": "Lidia Gibadło",
+        "data": "2026-11-30",
+        "url": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-30/miedzy-deklaracjami-a-przelewami-niemiecka-pomoc-dla-ukrainy"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "Jemen: według Al Jazeery {{p:huti|Huti}} zaatakowali 30.11 dronem stację gazu w Chamis Muszajt na południowym zachodzie Arabii Saudyjskiej; rzecznik koalicji Turki al-Maliki mówi o ograniczonym pożarze bez ofiar. Al Jazeera podaje też za Światowym Programem Żywnościowym, że walki w Jemenie wysiedliły ponad 370 tys. osób.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 1.12 – tylko tytuł o spadkach na giełdach Zatoki wobec rozszerzania się konfliktu saudyjsko-huckiego",
+        "Strona Światowego Programu Żywnościowego – najnowsze dane o wysiedleniach z października (149 tys. według IOM)",
+        "Kanał RSS Euronews 1.12 – brak wzmianki"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "Iran i USA: według Euronews i Al Jazeery Katar i Pakistan próbują wznowić rozmowy pokojowe USA z Iranem w sytuacji rosnącego napięcia w cieśninie Ormuz.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 1.12 – brak wzmianki",
+        "AP Morning Wire 1.12 – brak wzmianki",
+        "Al Jazeera – poziom 3",
+        "Kanał RSS Kyiv Independent 1.12 – brak wzmianki"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "Rosja: według Meduzy Gazprom Nieft ograniczył 1.12 sprzedaż benzyny na swoich stacjach do 60 litrów na stacjach z obsługą i 40 litrów na automatycznych wobec ponownych niedoborów paliwa.",
+      "sprawdzono": [
+        "Kanał RSS Kyiv Independent 1.12 – brak wzmianki",
+        "Kanał RSS Euronews 1.12 – brak wzmianki",
+        "Polsat News (wypowiedź wicepremiera Aleksandra Nowaka z 30.11) – poziom 3"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "kalendarz": "2026-11-29",
+      "tekst": "OPEC+: według Oil & Gas Journal i bne IntelliNews ministrowie {{p:opec-plus|OPEC+}} odłożyli 29.11 decyzję o limitach wydobycia na 2027 r. do spotkania 6.06.2027 i przyjęli niezależną ocenę zdolności wydobywczych państw członkowskich jako punkt odniesienia.",
+      "sprawdzono": [
+        "Wyszukiwarka – komunikat OPEC z 29.11: brak w wynikach",
+        "Reuters Iran Briefing 30.11–1.12 – tylko notowania ropy",
+        "Oil & Gas Journal i bne IntelliNews – spoza rankingu"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "Przemysł zbrojeniowy: według Milmagu Agencja Uzbrojenia zamówiła kolejną partię celowników holograficznych EOTech HWS EXPS3 z powiększalnikami G33 dla wojska, po umowach z Griffin Group Defence z października 2026 r.; liczby, wartości i terminu dostaw nowej partii nie udało się ustalić.",
+      "sprawdzono": [
+        "Milmag – strona bez treści artykułu",
+        "Wyszukiwarka – komunikat Agencji Uzbrojenia z 1.12: brak",
+        "Wyszukiwarka – Defence24 i PAP: brak",
+        "Defence24 z 27.10 – tylko umowy z 6.10 (22 700 celowników, ok. 208 mln zł)"
+      ]
+    },
+    {
+      "id": "n6",
+      "prog": "dokumentacja",
+      "tekst": "Banki obronne: według Meduzy (za Reutersem) dziewięć państw – Kanada, Albania, Belgia, Grecja, Łotwa, Luksemburg, Rumunia, Turcja i Ukraina – podpisało w Luksemburgu umowę o utworzeniu Banku Obrony, Bezpieczeństwa i Odporności ({{p:dsrb|DSRB}}), który ma zebrać co najmniej 100 mld euro; Polski nie ma wśród sygnatariuszy, a daty podpisania nie podano.",
+      "sprawdzono": [
+        "Meduza 1.12 – jedno źródło, bez daty podpisania",
+        "Kanał RSS Euronews 1.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 1.12: brak wzmianki"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-11-30#n1",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zatrzymanie pięciu Ukraińców opisuje Polskie Radio (za PAP) na podstawie konferencji rzecznika ministra koordynatora służb specjalnych Jacka Dobrzyńskiego; brak komunikatu ABW lub prokuratury i drugiego źródła z poziomów 1–2.",
+      "sprawdzono": [
+        "Polskie Radio (za PAP), 30.11 – spoza rankingu, jedno źródło",
+        "Wyszukiwarka – komunikat ABW i Prokuratury Krajowej: brak",
+        "UNN – poziom 3"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-30#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zapewnienie Trumpa o art. 5 w rozmowie z Nawrockim nadal ma tylko relację Kyiv Independent za wpisem Marcina Przydacza.",
+      "sprawdzono": [
+        "Wyszukiwarka – Kancelaria Prezydenta i Biały Dom: brak komunikatu",
+        "Kanał RSS Polsat News Świat 30.11–1.12: brak wzmianki",
+        "Kanał RSS Euronews 1.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-30#n3",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zniszczenie samochodu Polskiej Misji Medycznej w Charkowie podają tylko Polsat News i Kyiv Independent z 29.11; brak nowych źródeł.",
+      "sprawdzono": [
+        "Kanał RSS Kyiv Independent 1.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 30.11–1.12: brak wzmianki",
+        "Kanał RSS Euronews 1.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-30#n4",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zapowiedź rezygnacji z dodatkowej rundy SAFE podaje tylko Polsat News; brak komunikatu MON.",
+      "sprawdzono": [
+        "Wyszukiwarka – MON i SAFE 30.11–1.12: tylko zapowiedź umów wykonawczych na Pioruny",
+        "Kanał RSS Euronews 1.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 1.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-30#n5",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wejście tankowców na miny w cieśninie Ormuz podaje nadal tylko Korpus Strażników Rewolucji za mediami irańskimi; brak potwierdzenia UKMTO lub agencji.",
+      "sprawdzono": [
+        "Wyszukiwarka – depesza Reutersa z 1.12 o trzech tankowcach: nie odnaleziona w wynikach (reuters.com niedostępny)",
+        "Kanał RSS Euronews 1.12: brak wzmianki",
+        "Al Jazeera 1.12 – tylko ogólna wzmianka o napięciu w cieśninie"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-30#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Odpowiedzi Arabii Saudyjskiej i Omanu na propozycję Huti nie podało żadne źródło; Al Jazeera 1.12 wymienia propozycję tylko w spisie powiązanych tekstów.",
+      "sprawdzono": [
+        "Al Jazeera 1.12 – brak odpowiedzi stron",
+        "Reuters Iran Briefing 1.12: brak wzmianki",
+        "Kanał RSS Euronews 1.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-30#n7",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Ustalenia „Bilda” o zleceniodawcy podpaleń infrastruktury Starlink nie mają potwierdzenia niemieckich ani polskich władz.",
+      "sprawdzono": [
+        "Wyszukiwarka – Starlink, sabotaż, prokuratura 1.12: brak",
+        "Kanał RSS Kyiv Independent 1.12: brak nowej wzmianki",
+        "Kanał RSS Euronews 1.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-30#n8",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wypowiedź wicepremiera Nowaka o brakach paliwa podaje tylko Polsat News; nowy wątek (ograniczenia sprzedaży benzyny) w obserwacji.",
+      "sprawdzono": [
+        "Kanał RSS Meduzy 1.12 – ograniczenia sprzedaży Gazprom Nieft, bez wypowiedzi Nowaka",
+        "Kanał RSS Kyiv Independent 1.12: brak wzmianki",
+        "Kanał RSS Euronews 1.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-11-30#n9",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wstrzymanie zgody Polski na umowę transportową UE z Ukrainą podaje tylko Kyiv Independent; brak komunikatu Ministerstwa Infrastruktury.",
+      "sprawdzono": [
+        "Wyszukiwarka – Ministerstwo Infrastruktury i umowa transportowa UE–Ukraina: brak",
+        "Kanał RSS Kyiv Independent 1.12: brak nowej wzmianki",
+        "Kanał RSS Polsat News Świat 1.12: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "NATO – wyniki spotkania ministrów spraw zagranicznych 2.12 i rozmowa Rutte–Rubio",
+    "Kim Dzong Un w Pekinie – wyniki szczytu z Xi Jinpingiem 2.12",
+    "Izrael – głosowanie nad rządem Eisenkota w Knesecie, ewentualne przedłużenie terminu 6.12",
+    "Jemen – ataki Huti na Arabię Saudyjską i dane o wysiedlonych (WFP, IOM)",
+    "Estonia – reakcja Rosji i Łotwy na zamknięcie granicy",
+    "OPEC+ – komunikat po spotkaniu 29.11 i termin czerwcowego spotkania",
+    "Agencja Uzbrojenia – komunikat o celownikach EOTech, umowy wykonawcze na Pioruny w ramach SAFE",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Iran–USA – mediacja Kataru i Pakistanu",
+    "Ormuz – depesza Reutersa z 1.12 o tankowcach na minach",
+    "DSRB – data podpisania i drugie źródło"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, strona główna w obu adresach i wersja angielska) zwróciły pustą stronę. Dział Świat Onetu niesprawdzony: wyszukiwarka nie zwróciła nagłówków działu z 1.12, a domena onet.pl jest niedostępna. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, Agencji Uzbrojenia i Prokuratury Krajowej z 30.11–1.12 wyszukiwarka nie zwróciła. Kontrola niezależna przeprowadzona przed publikacją; poprawki uwzględniono."
+}

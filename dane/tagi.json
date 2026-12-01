@@ -6,20 +6,25 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Według AP rosyjskie ataki trafiły w nocy na 30.11 w obiekty energetyczne w sześciu obwodach Ukrainy; Zełenski zatwierdził zakaz informowania mediów o skutkach ataków.",
+      "stan": "Rosja zaatakowała 1.12 w ciągu dnia Kijów i Czerkasy; w Kijowie zginęło co najmniej pięć osób, w Czerkasach zniszczony został fragment mostu na Dnieprze. Zełenski mówi, że gwarancje bezpieczeństwa nabierają konkretnego kształtu.",
       "stan_zrodla": [
         {
-          "nazwa": "Associated Press (za ABC News)",
-          "url": "https://abcnews.com/International/wireStory/russian-air-attacks-hit-ukrainian-energy-sites-6-138528429",
-          "data": "2026-11-30"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/rosyjskie-rakiety-niszcza-most-na-dnieprze-w-czerkasach-1742-dzien",
+          "data": "2026-12-01"
         },
         {
           "nazwa": "Polsat News",
-          "url": "https://www.polsatnews.pl/wiadomosc/2026-11-30/zelenski-chce-objac-media-zakazem-publikacji-w-tle-mocne-oskarzenia/",
-          "data": "2026-11-30"
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-01/rosnie-tragiczny-bilans-rosyjskiego-ataku-na-kijow/",
+          "data": "2026-12-01"
         }
       ],
-      "stan_data": "2026-11-30"
+      "stan_data": "2026-12-01"
     },
     {
       "id": "front",
@@ -46,38 +51,48 @@
       "nazwa": "Rozejm",
       "grupa": "temat",
       "opis": "Rozmowy i propozycje zawieszenia broni w wojnie Rosji z Ukrainą.",
-      "stan": "Zełenski powiedział 29.11, że Ukraina jest gotowa na zawieszenie broni wzdłuż obecnej linii frontu, co nazwał bardzo dużym kompromisem.",
+      "stan": "Rozmowy o gwarancjach bezpieczeństwa dla Ukrainy z udziałem dowódcy NATO, UE i wysłanników USA trwają; Zełenski przygotowuje kolejne spotkania w USA.",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
-          "data": "2026-11-29"
+          "url": "https://kyivindependent.com/security-guarantees-taking-on-a-more-concrete-form-zelensky-says-following-talks-with-top-nato-official/",
+          "data": "2026-12-01"
         },
         {
-          "nazwa": "Rzeczpospolita",
-          "url": "https://www.rp.pl/konflikty-zbrojne/art45558641-zelenski-gotow-zatrzymac-wojne-tam-gdzie-stoi-front-to-bardzo-duzy-kompromis",
-          "data": "2026-11-29"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/01/trump-envoy-jared-kushner-says-the-u-s-and-ukraine-are-moving-closer-to-a-shared-vision-for-postwar-security",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-01/zblizamy-sie-do-wspolnej-wizji-ziec-trumpa-relacjonuje-rozmowy-w-kijowie/",
+          "data": "2026-12-01"
         }
       ],
-      "stan_data": "2026-11-29"
+      "stan_data": "2026-12-01"
     },
     {
       "id": "rosja",
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Estonia zamknęła 30.11 drogowe i piesze przejścia graniczne z Rosją na co najmniej sześć miesięcy; według Reutersa Kreml ocenił, że decyzja przyniesie cierpienie ludziom.",
-      "stan_data": "2026-11-30",
+      "stan": "Putin podpisał 30.11 budżet na lata 2027–2029 z rekordowymi wydatkami na obronność; 1.12 rosyjskie pociski uderzyły w Kijów i Czerkasy.",
+      "stan_data": "2026-12-01",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/europe/kremlin-says-estonias-border-closure-with-russia-will-cause-suffering-people-2026-11-30/",
-          "data": "2026-11-30"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/",
+          "data": "2026-12-01"
         },
         {
-          "nazwa": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
-          "data": "2026-11-30"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/russias-new-budget-allocates-record-military-spending-for-war-in-ukraine",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-01/putin-podpisal-nowy-budzet-rosji-rekordowe-wydatki-na-armie-ciecia-na-leczenie/",
+          "data": "2026-12-01"
         }
       ]
     },
@@ -126,20 +141,25 @@
       "nazwa": "Wojna hybrydowa",
       "grupa": "temat",
       "opis": "Działania hybrydowe: drony, sabotaż, dezinformacja, cyberataki, presja migracyjna.",
-      "stan": "Estonia zamknęła 30.11 przejścia graniczne z Rosją po próbie podpalenia estońskiej firmy produkującej drony, którą rząd w Tallinnie przypisuje rosyjskiemu wywiadowi.",
+      "stan": "Estonia zablokowała 1.12 przejścia graniczne z Rosją, uzasadniając zamknięcie granicy rosyjskimi planami sabotażu i podpaleń.",
       "stan_zrodla": [
         {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/europe/kremlin-says-estonias-border-closure-with-russia-will-cause-suffering-people-2026-11-30/",
+          "url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b",
           "data": "2026-11-30"
         },
         {
-          "nazwa": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
-          "data": "2026-11-30"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/hundreds-of-trucks-stuck-at-russian-latvian-border-after-estonia-closes-crossing",
+          "data": "2026-12-01"
         }
       ],
-      "stan_data": "2026-11-30"
+      "stan_data": "2026-12-01"
     },
     {
       "id": "uzbrojenie",
@@ -176,20 +196,20 @@
       "nazwa": "ObronnośćPolski",
       "grupa": "temat",
       "opis": "Siły zbrojne RP, procedury obrony powietrznej, budżet obronny.",
-      "stan": "Według Bloomberga Polska zaproponowała w NATO rozważenie zestrzeliwania nad Ukrainą rosyjskich pocisków lecących w stronę sojuszu; MON zapowiada strefę zakazu lotów przy granicy z Ukrainą.",
+      "stan": "Rutte powiedział 1.12, że wśród sojuszników nie ma konsensusu dla polskiej propozycji zestrzeliwania rosyjskich rakiet nad Ukrainą.",
       "stan_zrodla": [
         {
-          "nazwa": "Bloomberg (za Meduza)",
-          "url": "https://meduza.io/en/news/2026/11/25/bloomberg-poland-proposes-that-nato-consider-shooting-down-russian-missiles-over-ukraine-headed-toward-alliance-territory",
-          "data": "2026-11-25"
+          "nazwa": "AFP (za Arab News)",
+          "url": "https://www.arabnews.com/world/we-are-more-powerful-than-you-nato-chief-tells-russia-3014787",
+          "data": "2026-12-01"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine/",
-          "data": "2026-11-25"
+          "nazwa": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/nato-opposes-shooting-down-russian-missiles-over-ukraine",
+          "data": "2026-12-01"
         }
       ],
-      "stan_data": "2026-11-25"
+      "stan_data": "2026-12-01"
     },
     {
       "id": "dyplomacja-rp",
@@ -251,18 +271,23 @@
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Izrael zgodził się 29.11 na wejście do Strefy Gazy pilotażowego kontyngentu popieranych przez USA Międzynarodowych Sił Stabilizacyjnych; w Poznaniu podpisano umowę na serwis amerykańskich czołgów Abrams.",
-      "stan_data": "2026-11-30",
+      "stan": "Wysłannik Trumpa Jared Kushner ocenia, że USA i Ukraina zbliżają się do wspólnej wizji powojennego bezpieczeństwa; rozmowy o gwarancjach trwają.",
+      "stan_data": "2026-12-01",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
-          "data": "2026-11-29"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/security-guarantees-taking-on-a-more-concrete-form-zelensky-says-following-talks-with-top-nato-official/",
+          "data": "2026-12-01"
         },
         {
-          "nazwa": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
-          "data": "2026-11-30"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/01/trump-envoy-jared-kushner-says-the-u-s-and-ukraine-are-moving-closer-to-a-shared-vision-for-postwar-security",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-01/zblizamy-sie-do-wspolnej-wizji-ziec-trumpa-relacjonuje-rozmowy-w-kijowie/",
+          "data": "2026-12-01"
         }
       ]
     },
@@ -271,13 +296,23 @@
       "nazwa": "Chiny",
       "grupa": "miejsce",
       "opis": "Chiny w polityce światowej i wobec Europy.",
-      "stan": "Według Reutersa przywódca Korei Północnej Kim Dzong Un złoży wizytę państwową w Chinach na zaproszenie Xi Jinpinga; daty nie podano.",
-      "stan_data": "2026-11-30",
+      "stan": "Kim Dzong Un przyjechał 1.12 do Pekinu z wizytą państwową; Xi Jinping przyjął go w Wielkiej Hali Ludowej, rozmowy zaplanowano na 2.12.",
+      "stan_data": "2026-12-01",
       "stan_zrodla": [
         {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/",
+          "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
           "data": "2026-11-30"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/north-korea-china-kim-xi-trump-economy-282ecac29612502bdb2a1a3f167f2497",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
+          "data": "2026-12-01"
         }
       ]
     },
@@ -286,18 +321,18 @@
       "nazwa": "NATO",
       "grupa": "temat",
       "opis": "Sojusz Północnoatlantycki: decyzje, szczyty, wschodnia flanka.",
-      "stan": "Myśliwce natowskiej misji Baltic Air Policing poderwano w nocy na 27.11 po wlocie drona nad Łotwę.",
-      "stan_data": "2026-11-27",
+      "stan": "Rutte: brak konsensusu dla polskiej propozycji zestrzeliwania rosyjskich rakiet nad Ukrainą; ministrowie spraw zagranicznych NATO spotykają się 2.12 w Brukseli.",
+      "stan_data": "2026-12-01",
       "stan_zrodla": [
         {
-          "nazwa": "LSM",
-          "url": "https://eng.lsm.lv/article/society/defence/27.11.2026-possible-air-threats-in-balvi-and-ludza-municipalities-are-over.a673686/",
-          "data": "2026-11-27"
+          "nazwa": "AFP (za Arab News)",
+          "url": "https://www.arabnews.com/world/we-are-more-powerful-than-you-nato-chief-tells-russia-3014787",
+          "data": "2026-12-01"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace",
-          "data": "2026-11-27"
+          "nazwa": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/nato-opposes-shooting-down-russian-missiles-over-ukraine",
+          "data": "2026-12-01"
         }
       ]
     },
@@ -326,23 +361,23 @@
       "nazwa": "ONZ",
       "grupa": "temat",
       "opis": "ONZ i jej agendy, w tym Rada Bezpieczeństwa i Zgromadzenie Ogólne.",
-      "stan": "Konferencja klimatyczna COP31 w Antalyi zakończyła się bez porozumienia końcowego.",
-      "stan_data": "2026-11-22",
+      "stan": "Biuro Wysokiego Komisarza ONZ ds. Praw Człowieka uznało 1.12, że Izrael prawdopodobnie popełnił w Libanie zbrodnie wojenne.",
+      "stan_data": "2026-12-01",
       "stan_zrodla": [
         {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
+          "data": "2026-12-01"
+        },
+        {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/22/cop31-climate-talks-fail-after-eu-and-others-reject-final-deal-proposal",
-          "data": "2026-11-22"
-        },
-        {
-          "nazwa": "Associated Press",
-          "url": "https://apnews.com/article/climate-un-turkey-fossil-fuels-global-warming-f6e36c4caf13ec6fed57c9f077cbd067",
-          "data": "2026-11-22"
-        },
-        {
-          "nazwa": "Polsat News",
-          "url": "https://www.polsatnews.pl/wiadomosc/2026-11-22/kluczowe-negocjacje-bez-powodzenia-chaos-na-posiedzeniu-w-turcji/",
-          "data": "2026-11-22"
+          "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
+          "data": "2026-12-01"
         }
       ]
     },
@@ -462,20 +497,25 @@
       "nazwa": "Estonia",
       "grupa": "miejsce",
       "opis": "Polityka i bezpieczeństwo Estonii.",
-      "stan": "Estonia zamknęła 30.11 drogowe i piesze przejścia graniczne z Rosją na co najmniej sześć miesięcy po próbie podpalenia firmy zbrojeniowej przypisywanej rosyjskiemu wywiadowi.",
+      "stan": "Estonia zamknęła granicę z Rosją na co najmniej sześć miesięcy i 1.12 zablokowała przejścia betonowymi blokami i drutem żyletkowym.",
       "stan_zrodla": [
         {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/europe/kremlin-says-estonias-border-closure-with-russia-will-cause-suffering-people-2026-11-30/",
+          "url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b",
           "data": "2026-11-30"
         },
         {
-          "nazwa": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
-          "data": "2026-11-30"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/hundreds-of-trucks-stuck-at-russian-latvian-border-after-estonia-closes-crossing",
+          "data": "2026-12-01"
         }
       ],
-      "stan_data": "2026-11-30"
+      "stan_data": "2026-12-01"
     },
     {
       "id": "nordyckie",

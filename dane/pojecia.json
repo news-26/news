@@ -612,6 +612,18 @@
       "nazwa": "ISF",
       "pelna": "Międzynarodowe Siły Stabilizacyjne (International Stabilization Force)",
       "definicja": "Popierana przez USA wielonarodowa misja w Strefie Gazy upoważniona rezolucją Rady Bezpieczeństwa ONZ nr 2803; ma m.in. wspierać demilitaryzację Strefy Gazy, szkolenie policji i dostawy pomocy."
+    },
+    {
+      "id": "dsrb",
+      "nazwa": "DSRB",
+      "pelna": "Bank Obrony, Bezpieczeństwa i Odporności (Defence, Security and Resilience Bank)",
+      "definicja": "Międzynarodowy bank tworzony przez grupę państw sojuszniczych i partnerskich do finansowania zakupów uzbrojenia i inwestycji obronnych; ma zebrać co najmniej 100 mld euro."
+    },
+    {
+      "id": "hezbollah",
+      "nazwa": "Hezbollah",
+      "pelna": "Hezbollah (Partia Boga)",
+      "definicja": "Szyickie ugrupowanie zbrojne i partia polityczna w Libanie, wspierane przez Iran; w marcu 2026 r. przyłączyło się do wojny przeciw Izraelowi."
     }
   ]
 }

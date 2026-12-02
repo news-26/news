@@ -1,0 +1,636 @@
+{
+  "nr": 75,
+  "data": "2026-12-02",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Rosyjskie drony zaatakowały 2 grudnia w ciągu dnia centrum Kijowa i **zabiły co najmniej osiem osób**. W Charkowie rosyjski atak na dworzec autobusowy zabił co najmniej sześć osób.",
+    "Sekretarz stanu USA Marco Rubio powiedział na spotkaniu ministrów NATO w Brukseli, że **zestrzeliwanie rosyjskich rakiet nad Ukrainą przez Polskę nie byłoby kontrowersyjne**, jeśli Polska uzgodni je z Kijowem. Sekretarz generalny NATO Mark Rutte powtórzył, że w sojuszu nie ma na to zgody.",
+    "Polskie myśliwce **przechwyciły nad Bałtykiem rosyjski samolot rozpoznawczy Ił-20** drugi dzień z rzędu. Rosjanie lecieli nad wodami międzynarodowymi bez włączonego transpondera i bez planu lotu.",
+    "Przywódcy Chin i Korei Północnej, Xi Jinping i Kim Dzong Un, **zapowiedzieli w Pekinie rozszerzenie współpracy gospodarczej**. Kim nazwał rozwój stosunków z Chinami pierwszym zadaniem strategicznym swojej polityki zagranicznej."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-02",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "etap": null,
+      "miejsce": "kijow",
+      "krotko": "Dzienny atak dronów na Kijów",
+      "tekst": "Rosyjskie drony zaatakowały 2.12 w ciągu dnia centrum Kijowa; **zginęło co najmniej osiem osób**, a kilkadziesiąt zostało rannych. Był to drugi z rzędu dzienny atak Rosji na stolicę Ukrainy, a według Euronews jeden z dronów spadł w pobliżu ambasady Niemiec.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/02/russian-drones-hit-central-kyiv-killing-at-least-6",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-12-02",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "etap": null,
+      "miejsce": "charkow",
+      "krotko": "Pocisk w dworzec w Charkowie",
+      "tekst": "Rosja zaatakowała 2.12 dworzec autobusowy w Charkowie; **zginęło co najmniej sześć osób**, a ponad dziesięć zostało rannych. Według mera Charkowa Ihora Terechowa, cytowanego przez Kyiv Independent, Rosja użyła odrzutowej amunicji krążącej {{p:banderol|Banderol}}.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/02/russian-missile-strike-on-kharkiv-bus-station-kills-at-least-6-injures-more-than-10",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-02/makabra-na-dworcu-w-charkowie-szesc-ofiar-ataku-rosji-terror-dla-terroru/",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z12",
+      "blok": "wojna",
+      "data": "2026-12-02",
+      "tagi": [
+        "wielka-brytania",
+        "sankcje",
+        "rosja"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "londyn",
+      "krotko": "Sankcje na twórcę Rassvetu",
+      "tekst": "Wielka Brytania nałożyła 2.12 sankcje na 16 podmiotów i jedną osobę, w tym na **Biuro 1440, twórcę rosyjskiej konstelacji satelitarnej Rassvet**, nazywanej rosyjskim odpowiednikiem Starlinka. Sankcje objęły też dostawcę sprzętu do filtrowania ruchu internetowego w Rosji.",
+      "zrodla": [
+        {
+          "nazwa": "Rząd Wielkiej Brytanii (gov.uk)",
+          "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Rząd Wielkiej Brytanii (gov.uk, Sanctions Notice)",
+          "url": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/02/uk-sanctions-developer-of-russia-s-starlink-equivalent-and-supplier-of-equipment-for-filtering-internet-traffic",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z13",
+      "blok": "wojna",
+      "data": "2026-12-02",
+      "tagi": [
+        "estonia",
+        "hybryda"
+      ],
+      "etap": null,
+      "miejsce": "viimsi",
+      "krotko": "Druga próba sabotażu w Viimsi",
+      "tekst": "Estońska prokuratura poinformowała 2.12 o **kolejnej próbie sabotażu w zakładach producenta dronów Threod Systems** w Viimsi pod Tallinnem; ochroniarz powstrzymał mężczyznę, który próbował wybić okno. Śledztwo prowadzi estońska Policja Bezpieczeństwa ({{p:kapo|KAPO}}), a w tych samych zakładach 14.11 udaremniono próbę podpalenia.",
+      "zrodla": [
+        {
+          "nazwa": "ERR",
+          "url": "https://news.err.ee/1610212873/another-attack-attempt-targets-threod-systems",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/02/estonian-prosecutors-report-another-sabotage-attempt-at-a-drone-maker-that-supplies-ukraine",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "wojna",
+      "data": "2026-12-01",
+      "tagi": [
+        "litwa",
+        "krolewiec",
+        "hybryda"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "miejsce": "granica-lt-krolewiec",
+      "krotko": "Litwa wzmacnia granicę",
+      "tekst": "{{o:gitanas-nauseda|Prezydent Litwy Gitanas Nausėda}} zapowiedział 1.12 w Tallinnie, że Litwa **wyśle dodatkowe jednostki wojskowe na granicę z obwodem królewieckim**, i uzasadnił to ryzykiem rosyjskich prowokacji. Zapowiedź padła w dniu, w którym Estonia zamknęła drogowe przejścia graniczne z Rosją.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/02/lithuania-sends-troops-to-its-border-with-russia-s-kaliningrad-exclave-citing-russian-provocations-and-threats",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "polska",
+      "data": "2026-12-02",
+      "tagi": [
+        "obronnosc-polski",
+        "rosja"
+      ],
+      "etap": null,
+      "miejsce": "baltyk-leba",
+      "krotko": "Przechwycenie Ił-20",
+      "tekst": "Para polskich myśliwców MiG-29 z bazy w Malborku **przechwyciła 2.12 nad Bałtykiem rosyjski samolot rozpoznawczy Ił-20** ok. 40 km na północ od Łeby, nad wodami międzynarodowymi. Według {{o:wladyslaw-kosiniak-kamysz|wicepremiera i ministra obrony narodowej Władysława Kosiniaka-Kamysza}} Rosjanie lecieli bez włączonego transpondera i bez planu lotu, ale nie naruszyli polskiej przestrzeni powietrznej. Do podobnego przechwycenia doszło 1.12 ok. 50 km na północ od Ustki.",
+      "zrodla": [
+        {
+          "nazwa": "MON (wpis ministra Władysława Kosiniaka-Kamysza na X)",
+          "url": "https://x.com/KosiniakKamysz/status/2128101339720794281",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "PAP (za Gość Niedzielny)",
+          "url": "https://www.gosc.pl/doc/9984164.Polskie-mysliwce-przechwycily-nad-Baltykiem-kolejny-rosyjski",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-02/polska-przechwycila-rosyjski-samolot-szef-mon-pokazal-nagranie/",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "instytucje",
+      "data": "2026-12-02",
+      "tagi": [
+        "nato",
+        "usa",
+        "obronnosc-polski",
+        "ukraina"
+      ],
+      "etap": null,
+      "miejsce": "bruksela",
+      "krotko": "Ministrowie NATO o rakietach",
+      "tekst": "{{o:marco-rubio|Sekretarz stanu USA Marco Rubio}} powiedział 2.12 w Brukseli na spotkaniu ministrów spraw zagranicznych NATO, że **zestrzeliwanie rosyjskich rakiet nad Ukrainą przez Polskę nie byłoby kontrowersyjne**, jeśli Polska uzgodni je z Kijowem. {{o:mark-rutte|Sekretarz generalny NATO Mark Rutte}} powtórzył, że w sojuszu nie ma na to zgody; Rubio ostrzegł też, że wojna grozi rozlaniem się na szerszy konflikt.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Reuters",
+          "url": "https://www.reuters.com/world/europe/rubio-warns-russia-ukraine-war-spillover-with-unimaginable-dangers-2026-12-02/",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Radio Wolna Europa",
+          "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-02/przechwytywanie-rakiet-nad-ukraina-przez-polske-rubio-usa-nie-widza-problemu/",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "instytucje",
+      "data": "2026-12-02",
+      "tagi": [
+        "rumunia",
+        "nato"
+      ],
+      "etap": "PROPOZYCJA",
+      "krotko": "Rumunia prosi o obronę antydronową",
+      "tekst": "Według Reutersa minister spraw zagranicznych Rumunii Dan Neculaescu poprosił 2.12 sojuszników z NATO o **dodatkowe systemy do zwalczania dronów**. Prośba jest skutkiem powtarzających się naruszeń rumuńskiej przestrzeni powietrznej przez rosyjskie drony.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (za United24 Media)",
+          "url": "https://united24media.com/world/romania-asks-nato-for-more-counter-drone-defenses-after-repeated-russian-airspace-breaches-24895",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-02/graniczy-z-ukraina-i-ma-problem-z-dronami-kraj-zwrocil-sie-o-pomoc-do-nato/",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "swiat",
+      "data": "2026-12-02",
+      "tagi": [
+        "chiny",
+        "inne"
+      ],
+      "kraje": [
+        "Korea Północna"
+      ],
+      "etap": null,
+      "miejsce": "pekin",
+      "krotko": "Szczyt Kim–Xi w Pekinie",
+      "tekst": "{{o:xi-jinping|Prezydent Chin Xi Jinping}} i {{o:kim-dzong-un|przywódca Korei Północnej Kim Dzong Un}} zapowiedzieli 1–2.12 w Pekinie **rozszerzenie współpracy gospodarczej i handlowej** oraz rozbudowę infrastruktury przygranicznej. Według AP Kim nazwał rozwój stosunków z Chinami „pierwszym zadaniem strategicznym” swojej polityki zagranicznej.",
+      "zrodla": [
+        {
+          "nazwa": "AP (za WSLS)",
+          "url": "https://www.wsls.com/news/world/2026/12/02/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-02",
+      "tagi": [
+        "afryka",
+        "usa",
+        "inne"
+      ],
+      "kraje": [
+        "Sudan",
+        "Zjednoczone Emiraty Arabskie"
+      ],
+      "etap": "PRZYJĘTE",
+      "krotko": "ZEA opuszczają Kwartet ws. Sudanu",
+      "tekst": "Według Reutersa Zjednoczone Emiraty Arabskie **wycofały się 2.12 z Kwartetu**, czyli grupy USA, Arabii Saudyjskiej, Egiptu i ZEA, która próbuje zakończyć wojnę w Sudanie. Emiraty tłumaczą decyzję brakiem zgody co do natychmiastowego i bezwarunkowego rozejmu.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z9",
+      "blok": "swiat",
+      "data": "2026-12-02",
+      "tagi": [
+        "chiny",
+        "usa"
+      ],
+      "etap": null,
+      "krotko": "Chiński test broni kosmicznej",
+      "tekst": "Pentagon potwierdził, że **Chiny przeprowadziły niedawno test broni kosmicznej na orbicie okołoziemskiej**. Według Reutersa test z października zaniepokoił amerykańskich urzędników; Chiny, USA i Rosja rywalizują w budowie statków kosmicznych zdolnych do atakowania satelitów.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/china-tested-new-space-weapon-orbit-october-sources-say-2026-12-01/",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Associated Press",
+          "url": "https://apnews.com/article/china-space-weapon-test-pentagon-trump-80d82579181b38883e91b1d1ccf3b3fa",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "z10",
+      "blok": "swiat",
+      "data": "2026-12-01",
+      "tagi": [
+        "iran",
+        "usa"
+      ],
+      "etap": null,
+      "krotko": "Iran grozi odpowiedzią na blokadę",
+      "tekst": "Według Reutersa wysoki rangą oficer marynarki Korpusu Strażników Rewolucji Islamskiej powiedział 1.12, że Iran **wkrótce wykona plany przeciwdziałania amerykańskiej blokadzie morskiej**. Plany mogą obejmować ataki na amerykańskie cele wojskowe i cywilne w regionie.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/iran-will-soon-carry-out-plans-counter-us-blockade-guards-navy-official-says-2026-12-01/",
+          "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "z11",
+      "blok": "gospodarka",
+      "data": "2026-12-02",
+      "tagi": [
+        "rosja",
+        "energia"
+      ],
+      "etap": null,
+      "krotko": "Spadek produkcji benzyny w Rosji",
+      "tekst": "Według Reutersa produkcja benzyny w Rosji **spadła w listopadzie o ok. 24% w porównaniu z październikiem** po ukraińskich atakach dronów na rafinerie. W Rosji wróciły niedobory paliwa.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (za Meduza)",
+          "url": "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports",
+          "data": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "OSW: zamknięcie granicy z Rosją to konsekwentna odpowiedź Estonii na rosyjskie prowokacje",
+      "autor": "Bartosz Chmielewski, OSW, 2.12.2026",
+      "tekst": "Autor przypomina, że Estonia zamknęła 1.12 na sześć miesięcy drogowe przejścia z Rosją po udaremnionej 14.11 próbie podpalenia zakładów producenta dronów Threod Systems w Viimsi; otwarte pozostaje tylko kolejowe przejście towarowe w Narwie. Ocenia, że rosyjska propaganda miała zniechęcić Tallinn do tej decyzji, a jej przejście do tematu kosztów społecznych pokazuje, że presja nie zadziałała. Łotwa skrytykowała decyzję jako pośpieszną i nieuzgodnioną z sąsiadami.",
+      "dla_polski": "Spór o zamykanie granic z Rosją i Białorusią dzieli państwa wschodniej flanki; reakcja Łotwy i decyzja Litwy o wzmocnieniu granicy z obwodem królewieckim pokazują, że każde z nich szuka własnej odpowiedzi na sabotaż.",
+      "tagi": [
+        "estonia",
+        "hybryda"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-02/estonia-zamkniecie-przejsc-drogowych-z-rosja",
+          "data": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tytul": "Reuters: spór Iraku z Arabią Saudyjską w OPEC odsłania napięcia między Waszyngtonem a Rijadem",
+      "autor": "Andrew Mills, Reuters, 2.12.2026",
+      "tekst": "Autor ocenia, że spór o ocenę zdolności wydobywczych Iraku na spotkaniu OPEC+ 29.11 to coś więcej niż kłótnia o limity, bo według źródeł Reutersa USA zachęcały wcześniej Irak i Wenezuelę do rozważenia wyjścia z OPEC. Arabia Saudyjska jest atakowana przez Huti, a jej prośby o amerykańską pomoc wojskową pozostają bez odpowiedzi. Autor mówi o narastającym rozdźwięku, ale nie o otwartym konflikcie.",
+      "dla_polski": "Skutek pośredni: słabnąca spójność OPEC i spór USA z Arabią Saudyjską wpływają na ceny ropy w czasie, gdy cieśnina Ormuz pozostaje w praktyce zamknięta.",
+      "tagi": [
+        "energia",
+        "usa"
+      ],
+      "kraje": [
+        "Irak",
+        "Arabia Saudyjska"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter Gulf Currents)",
+          "url": "https://www.reuters.com/",
+          "data": "2026-12-02"
+        },
+        {
+          "nazwa": "Reuters",
+          "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "tytul": "AP: Kim Dzong Un pokazuje w Pekinie, że nie wchodzi w orbitę Rosji",
+      "autor": "Hyung-Jin Kim, Kim Tong-Hyung, Kanis Leung, AP, 2.12.2026",
+      "tekst": "Autorzy oceniają, że Kim uzyskał od Xi obietnice większego wsparcia gospodarczego, ale deklaracje obu stron były ogólnikowe. Przypominają, że jeszcze niedawno Kim nazywał Rosję najważniejszym partnerem, a teraz uznał stosunki z Chinami za pierwsze zadanie strategiczne. Cytowani przez AP analitycy uważają, że Kim chce pokazać, że Korea Północna nie staje się zależna od Rosji.",
+      "dla_polski": "Skutek pośredni: Korea Północna dostarcza Rosji amunicję i żołnierzy, więc jej zbliżenie z Chinami może zmienić warunki tej współpracy.",
+      "tagi": [
+        "chiny"
+      ],
+      "kraje": [
+        "Korea Północna"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "AP (za WSLS)",
+          "url": "https://www.wsls.com/news/world/2026/12/02/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/",
+          "data": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-03",
+      "tekst": "3–4.12: Lugano – 33. Rada Ministerialna OBWE.",
+      "tagi": [
+        "inne"
+      ]
+    },
+    {
+      "data": "2026-12-06",
+      "tekst": "6.12: Izrael – mija termin na utworzenie rządu przez Gadiego Eisenkota (możliwe przedłużenie o 14 dni).",
+      "tagi": [
+        "inne"
+      ],
+      "poza_kalendarium": "Termin proceduralny, nie spotkanie ani wybory."
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-14",
+      "tekst": "Miami – szczyt przywódców G20",
+      "tagi": [
+        "usa"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE 2028–2034",
+      "tagi": [
+        "ue"
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Estonia: zamknięcie przejść drogowych z Rosją",
+        "autor": "Bartosz Chmielewski",
+        "data": "2026-12-02",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-02/estonia-zamkniecie-przejsc-drogowych-z-rosja"
+      },
+      {
+        "tytul": "Niemcy: przyszłoroczny budżet federalny coraz bardziej na kredyt",
+        "autor": "Aleksandra Kozaczyńska",
+        "data": "2026-12-01",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt"
+      },
+      {
+        "tytul": "Rosyjskie rakiety niszczą most na Dnieprze w Czerkasach (1742. dzień wojny)",
+        "autor": "Andrzej Wilk, Mateusz Goliszewski, Jacek Tarociński",
+        "data": "2026-12-01",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/rosyjskie-rakiety-niszcza-most-na-dnieprze-w-czerkasach-1742-dzien"
+      },
+      {
+        "tytul": "Między deklaracjami a przelewami. Niemiecka pomoc dla Ukrainy",
+        "autor": "Lidia Gibadło",
+        "data": "2026-11-30",
+        "url": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-30/miedzy-deklaracjami-a-przelewami-niemiecka-pomoc-dla-ukrainy"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "UE: według Euronews państwa członkowskie przygotowują zaostrzenie zasad wydawania wiz obywatelom Rosji w odpowiedzi na falę działań hybrydowych.",
+      "sprawdzono": [
+        "Euronews 2.12 – jedno źródło",
+        "Kanał RSS Meduzy 2.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 2.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "Rosja i Iran: Polsat News podaje za „Wall Street Journal”, że Rosja pomaga Iranowi budować rakiety międzykontynentalne, które mogłyby zagrozić Europie.",
+      "sprawdzono": [
+        "Polsat News 2.12 – poziom 3, za gazetą spoza rankingu",
+        "Kanał RSS Euronews 2.12: brak wzmianki",
+        "Reuters Gulf Currents 2.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "Cieśnina Ormuz: według Al Jazeery 2.12 zaatakowano tankowiec przewożący LNG, a wysoki rangą irański wojskowy zagroził zniszczeniem terminali naftowych w regionie.",
+      "sprawdzono": [
+        "Al Jazeera 2.12 – poziom 3",
+        "Reuters Gulf Currents 2.12 – bez tego ataku",
+        "Kanał RSS Euronews 2.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "tekst": "Arabia Saudyjska i Katar: według Al Jazeery oba państwa podpisały 2.12 pakt obronny o wspólnej koordynacji.",
+      "sprawdzono": [
+        "Al Jazeera 2.12 – poziom 3, tylko tytuł relacji na żywo",
+        "Reuters Gulf Currents 2.12: brak wzmianki",
+        "Kanał RSS Euronews 2.12: brak wzmianki"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-01#n1",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Atak na stację gazu w Chamis Muszajt i dane o wysiedlonych nadal mają tylko relację Al Jazeery; Reuters pisze ogólnie o jesiennych atakach Huti na saudyjskie lotniska i instalacje naftowe.",
+      "sprawdzono": [
+        "Reuters Gulf Currents 2.12 – bez tego zdarzenia",
+        "Kanał RSS Euronews 2.12: brak wzmianki",
+        "Kanał RSS Meduzy 2.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-01#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Mediacji Kataru i Pakistanu nie potwierdza żadne źródło z poziomów 1–2; sekretarz generalny ONZ mówi tylko, że porozumienie USA z Iranem jest możliwe.",
+      "sprawdzono": [
+        "Reuters Daily Briefing 2.12 – wypowiedź Guterresa, bez wzmianki o mediacji",
+        "Reuters Gulf Currents 2.12: brak wzmianki",
+        "Kanał RSS Euronews 2.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-01#n3",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Limity sprzedaży benzyny na stacjach Gazprom Nieftu podaje tylko Meduza; spadek produkcji benzyny i powrót niedoborów opisuje pozycja z11.",
+      "sprawdzono": [
+        "Meduza (za Reutersem) 2.12 – o spadku produkcji, bez limitów",
+        "Kanał RSS Kyiv Independent 2.12: brak wzmianki",
+        "Kanał RSS Euronews 2.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-01#n4",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Reuters potwierdza spotkanie OPEC+ 29.11 i spór Iraku o ocenę jego zdolności wydobywczych, ale nie odłożenie decyzji o limitach do 6.06.2027.",
+      "sprawdzono": [
+        "Reuters Gulf Currents 2.12",
+        "Reuters 30.11 – artykuł o rozważanym zawieszeniu członkostwa Iraku",
+        "Kanał RSS Euronews 2.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-01#n5",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zamówienia celowników EOTech nie potwierdza komunikat Agencji Uzbrojenia ani źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Wyszukiwarka – komunikaty Agencji Uzbrojenia z 1–2.12: brak",
+        "Kanał RSS Polsat News Świat 2.12: brak wzmianki",
+        "Kanał RSS Euronews 2.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-01#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Umowę o utworzeniu banku obronnego DSRB nadal podaje tylko Meduza, bez daty podpisania.",
+      "sprawdzono": [
+        "Euronews 2.12 – artykuł o pożyczkach SAFE, bez wzmianki o DSRB",
+        "Kanał RSS Kyiv Independent 2.12: brak wzmianki",
+        "Kanał RSS Meduzy 2.12: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Izrael – głosowanie nad rządem Eisenkota w Knesecie przed 6.12",
+    "OBWE – wyniki Rady Ministerialnej w Lugano 3–4.12",
+    "Litwa – skala wzmocnienia granicy z obwodem królewieckim",
+    "Rumunia – odpowiedź NATO na prośbę o obronę antydronową",
+    "Iran – działania Strażników Rewolucji wobec blokady USA",
+    "Sudan – Kwartet bez ZEA i rozejm humanitarny",
+    "Senat USA – głosowanie nad umową jądrową z Arabią Saudyjską",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy",
+    "Ormuz – atak na tankowiec LNG 2.12 (komunikat UKMTO)",
+    "Arabia Saudyjska i Katar – pakt obronny"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, strona główna w obu adresach i wersja angielska) zwróciły pustą stronę. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 2.12. Komunikatów Agencji Uzbrojenia, Straży Granicznej i Prokuratury Krajowej z 1–2.12 wyszukiwarka nie zwróciła. Kontrola niezależna przeprowadzona przed publikacją; poprawki uwzględniono."
+}

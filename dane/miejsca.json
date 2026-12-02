@@ -1083,6 +1083,26 @@
       "lon": 7.45,
       "lat": 46.95,
       "kraj": "Szwajcaria"
+    },
+    {
+      "id": "charkow",
+      "nazwa": "Charków",
+      "lon": 36.23,
+      "lat": 49.99,
+      "kraj": "ukraina"
+    },
+    {
+      "id": "baltyk-leba",
+      "nazwa": "Bałtyk na północ od Łeby",
+      "lon": 17.55,
+      "lat": 55.12
+    },
+    {
+      "id": "viimsi",
+      "nazwa": "Viimsi",
+      "lon": 24.82,
+      "lat": 59.5,
+      "kraj": "estonia"
     }
   ]
 }

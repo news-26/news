@@ -187,17 +187,12 @@
       "kraj": [
         "obronnosc-polski"
       ],
-      "zweryfikowano": "2026-11-26",
+      "zweryfikowano": "2026-12-02",
       "zrodla": [
         {
-          "nazwa": "MON (za Portal Obronny)",
-          "url": "https://portalobronny.se.pl/lotnictwo/nowe-f-35-juz-w-polsce-minister-kosiniak-kamysz-potwierdza-ladowanie-w-32-bazie-aa-qVSb-VGhR-GPBr.html",
-          "data": "2026-11-26"
-        },
-        {
-          "nazwa": "PAP (za RMF24)",
-          "url": "https://www.rmf24.pl/fakty/polska/news-wiedzielismy-szef-mon-o-udaremnieniu-rosyjskiej-operacji-prz,nIdn,1026702",
-          "data": "2026-11-18"
+          "nazwa": "PAP (za Gość Niedzielny)",
+          "url": "https://www.gosc.pl/doc/9984164.Polskie-mysliwce-przechwycily-nad-Baltykiem-kolejny-rosyjski",
+          "data": "2026-12-02"
         }
       ]
     },
@@ -282,17 +277,12 @@
       "kraj": [
         "nato"
       ],
-      "zweryfikowano": "2026-11-25",
+      "zweryfikowano": "2026-12-02",
       "zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/25/europe-tonight-trump-unveils-new-tariffs-amid-russian-nuclear-space-threat",
-          "data": "2026-11-25"
-        },
-        {
-          "nazwa": "NATO (nato.int)",
-          "url": "https://www.nato.int/en/news-and-events/articles/news/2026/09/29/secretary-general-and-lithuanian-prime-minister-discuss-eastern-flank-defence-drones-and-support-for-ukraine",
-          "data": "2026-09-29"
+          "nazwa": "Radio Wolna Europa",
+          "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
+          "data": "2026-12-02"
         }
       ]
     },
@@ -528,12 +518,12 @@
       "kraj": [
         "litwa"
       ],
-      "zweryfikowano": "2026-10-01",
+      "zweryfikowano": "2026-12-02",
       "zrodla": [
         {
-          "nazwa": "LRT",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3068362/lithuanian-president-says-anti-muslim-incidents-may-be-orchestrated",
-          "data": "2026-09-30"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/02/lithuania-sends-troops-to-its-border-with-russia-s-kaliningrad-exclave-citing-russian-provocations-and-threats",
+          "data": "2026-12-02"
         }
       ]
     },
@@ -1041,12 +1031,12 @@
       "kraj": [
         "usa"
       ],
-      "zweryfikowano": "2026-10-31",
+      "zweryfikowano": "2026-12-02",
       "zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/10/31/a-lot-of-lies-kaja-kallas-criticises-russian-fm-lavrov-following-g20-meetings",
-          "data": "2026-10-31"
+          "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine",
+          "data": "2026-12-02"
         }
       ]
     },
@@ -2246,17 +2236,12 @@
         "inne"
       ],
       "panstwo": "Korea Północna",
-      "zweryfikowano": "2026-11-26",
+      "zweryfikowano": "2026-12-02",
       "zrodla": [
         {
-          "nazwa": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes",
-          "data": "2026-11-26"
-        },
-        {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/video/2026/11/26/images-show-kim-jong-un-inspecting-north-korean-nuclear-facilities",
-          "data": "2026-11-26"
+          "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
+          "data": "2026-12-02"
         }
       ],
       "formy": [

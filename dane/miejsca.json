@@ -1103,6 +1103,13 @@
       "lon": 24.82,
       "lat": 59.5,
       "kraj": "estonia"
+    },
+    {
+      "id": "nizniekamsk",
+      "nazwa": "Niżniekamsk",
+      "lon": 51.82,
+      "lat": 55.64,
+      "kraj": "rosja"
     }
   ]
 }

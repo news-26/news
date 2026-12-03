@@ -1,0 +1,491 @@
+{
+  "nr": 76,
+  "data": "2026-12-03",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Rosyjskie drony zaatakowały 3 grudnia Kijów trzeci dzień z rzędu. Uderzenie w centrum handlowe w dzielnicy Obołoń **zabiło co najmniej cztery osoby**.",
+    "Wojsko podpisało 3 grudnia **cztery umowy na około 3 tysiące dronów** za około 130 mln zł. Dostawcami są trzy polskie firmy i jedna litewska.",
+    "Ministrowie spraw wewnętrznych państw UE **uzgodnili w Brukseli ograniczenie wiz dla rosyjskich turystów** do minimum. Zobowiązanie nie jest wiążące, a wizy nadal wydają państwa członkowskie.",
+    "Rosyjskie MSZ wezwało 3 grudnia ambasadorów Francji i Wielkiej Brytanii w sprawie **rzekomej rozmowy prezydenta Emmanuela Macrona z premierem Andym Burnhamem**. Londyn uznał zapis tej rozmowy za fabrykację.",
+    "Według Reutersa przywódca izraelskiej opozycji Gadi Eisenkot **wznowił 3 grudnia starania o rząd** bez premiera Benjamina Netanjahu."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-03",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "etap": null,
+      "miejsce": "kijow",
+      "krotko": "Atak dronów na centrum handlowe w Kijowie",
+      "tekst": "Rosyjskie drony zaatakowały 3.12 w ciągu dnia Kijów i okolice; **uderzenie w centrum handlowe w dzielnicy Obołoń zabiło co najmniej cztery osoby**. Był to trzeci z rzędu dzienny atak na stolicę Ukrainy, a władze miasta ogłosiły 4.12 dniem żałoby.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/03/russian-strike-hits-kyiv-shopping-center-killing-four-and-injuring-seven",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-03/rosjanie-zbombardowali-centrum-handlowe-w-kijowie-nie-zyja-cztery-osoby/",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-12-03",
+      "tagi": [
+        "niemcy",
+        "rosja",
+        "ukraina"
+      ],
+      "etap": null,
+      "miejsce": "berlin",
+      "krotko": "Berlin wzywa ambasadora Rosji",
+      "tekst": "Minister spraw zagranicznych Niemiec {{o:johann-wadephul|Johann Wadephul}} **wezwał 3.12 ambasadora Rosji** po tym, jak rosyjski dron spadł 2.12 w pobliżu ambasady Niemiec w Kijowie. Minister obrony {{o:boris-pistorius|Boris Pistorius}} zwrócił się na konferencji w Berlinie po rosyjsku do {{o:wladimir-putin|Władimira Putina}}, nazywając atak niebezpiecznym, prowokacyjnym i nie do przyjęcia.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/german-defence-minister-warns-putin-after-drone-strike-near-kyiv-embassy",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/provocative-german-defense-minister-rebukes-putin-in-russian-over-damaged-kyiv-embassy/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/03/german-defense-minister-pistorius-addresses-putin-in-russian-calls-drone-crash-near-germany-s-embassy-in-kyiv-a-provocation",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "wojna",
+      "data": "2026-12-03",
+      "tagi": [
+        "ukraina",
+        "rosja",
+        "energia"
+      ],
+      "etap": null,
+      "miejsce": "nizniekamsk",
+      "krotko": "Atak na rafinerię Taneco",
+      "tekst": "Sztab Generalny Sił Zbrojnych Ukrainy poinformował, że w nocy na 3.12 **ukraińskie drony trafiły rafinerię Taneco w Niżniekamsku** w Tatarstanie, jedną z największych w Rosji (ponad 16 mln ton ropy rocznie). Mer Niżniekamska potwierdził uszkodzenia w strefie przemysłowej, a rosyjskie ministerstwo obrony twierdzi, że w nocy zestrzeliło ponad 900 ukraińskich dronów.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "wojna",
+      "data": "2026-12-03",
+      "tagi": [
+        "rosja",
+        "krolewiec",
+        "hybryda",
+        "wielka-brytania",
+        "francja"
+      ],
+      "etap": null,
+      "miejsce": "moskwa",
+      "krotko": "Moskwa wzywa ambasadorów Francji i Wlk. Brytanii",
+      "tekst": "Rosyjskie MSZ **wezwało 3.12 ambasadorów Francji i Wielkiej Brytanii** w sprawie rzekomej rozmowy prezydenta Francji {{o:emmanuel-macron|Emmanuela Macrona}} z premierem Wielkiej Brytanii {{o:andy-burnham|Andym Burnhamem}} o blokadzie obwodu królewieckiego i Krymu. Zapis rozmowy opublikował anonimowy bloger, a brytyjski rząd uznał go za fabrykację; rosyjskie ministerstwo obrony zapowiedziało mimo to „zdecydowaną” odpowiedź w obronie integralności terytorialnej.",
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-03/rosyjski-resort-grzmi-o-aneksji-wymieniaja-polske-chca-dyktowac-warunki/",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "z10",
+      "blok": "polska",
+      "data": "2026-12-03",
+      "tagi": [
+        "przemysl-zbrojeniowy",
+        "uzbrojenie",
+        "obronnosc-polski"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "warszawa",
+      "krotko": "Umowy na ok. 3 tys. dronów",
+      "tekst": "2. Regionalna Baza Logistyczna podpisała 3.12 w Warszawie **cztery umowy na ok. 3 tys. dronów dla wojska za ok. 130 mln zł brutto**, z dostawami jeszcze w tym roku. Dostawcami są polskie firmy Aeromind (drony rozpoznawcze Skydio X10), FlyFocus (zestawy Polaris) i UMO (15-calowe drony z systemem HYDRA) oraz litewska RSI Europe (10-calowe drony FPV do szkolenia operatorów).",
+      "zrodla": [
+        {
+          "nazwa": "Polska Zbrojna",
+          "url": "https://polska-zbrojna.pl/home/articleshow/47722?title=Wiecej-bezzalogowcow-dla-wojska",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "instytucje",
+      "data": "2026-12-03",
+      "tagi": [
+        "ue",
+        "rosja",
+        "hybryda"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "bruksela",
+      "krotko": "UE ogranicza wizy dla Rosjan",
+      "tekst": "Ministrowie spraw wewnętrznych państw UE **uzgodnili 3.12 w Brukseli ograniczenie wiz dla rosyjskich turystów „do minimum”**, a także dokładniejszą kontrolę wniosków i ostrzeżenia w całej strefie Schengen o osobach uznanych za zagrożenie. Zobowiązanie nie jest wiążące i nie zawiera liczbowych celów; minister spraw wewnętrznych Estonii {{o:igor-taro|Igor Taro}} powiązał je z ponad dziesięcioma atakami w Estonii przypisywanymi rosyjskim służbom.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-agrees-on-8-steps-to-choke-off-schengen-visas-for-russians/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/03/russians-got-more-eu-visas-in-2025-than-the-year-before-now-europe-wants-to-reverse-that",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "swiat",
+      "data": "2026-12-02",
+      "tagi": [
+        "usa",
+        "ukraina",
+        "rozejm"
+      ],
+      "etap": null,
+      "tekst": "**38 członków Kongresu USA zażądało 2.12 od prezydenta {{o:donald-trump|Donalda Trumpa}} odsunięcia wysłannika {{o:steve-witkoff|Steve'a Witkoffa}}** od rozmów pokojowych w sprawie Ukrainy i zastąpienia go dyplomatą zatwierdzonym przez Senat. Autorzy listu, 37 demokratów i jeden republikanin, zarzucają mu uległość wobec Kremla i konflikt interesów; Biały Dom odpowiedział, że prezydent ma pełne zaufanie do swoich wysłanników.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/03/dozens-of-u-s-lawmakers-urge-trump-to-remove-witkoff-from-russia-ukraine-peace-talks-arguing-that-he-is-loyal-to-the-kremlin",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-03",
+      "tagi": [
+        "inne",
+        "wybory"
+      ],
+      "kraje": [
+        "Izrael"
+      ],
+      "etap": null,
+      "miejsce": "jerozolima",
+      "krotko": "Eisenkot wraca do rozmów koalicyjnych",
+      "tekst": "Według Reutersa **przywódca opozycji {{o:gadi-eisenkot|Gadi Eisenkot}} wznowił 3.12 starania o utworzenie rządu bez premiera {{o:benjamin-netanjahu|Benjamina Netanjahu}}**. Część sojuszniczych posłów poparła koalicję opartą na głosach partii arabskich, choć lider ich partii ją odrzucał. Termin na utworzenie rządu mija 6.12 i może zostać przedłużony o 14 dni.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag-2026-12-03/",
+          "data": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "OSW: wojna przyspiesza podporządkowanie Rosji Federalnej Służbie Bezpieczeństwa",
+      "autor": "Mateusz Goliszewski, OSW, 3.12.2026",
+      "tekst": "Autor opisuje zarządzenie Federalnej Służby Bezpieczeństwa (FSB) z 3.11, opublikowane 26.11, które rozszerza listę informacji objętych ochroną, choć niebędących tajemnicą państwową; ich rozpowszechnianie może skończyć się statusem „agenta zagranicznego” lub zarzutami karnymi. Chronione są m.in. dane pracowników przemysłu zbrojeniowego i informacje o zagłuszaniu sygnałów. Ocenia, że wojna przyspiesza podporządkowanie państwa i gospodarki służbom, a te mechanizmy przetrwają jej koniec; rozszerzenie listy świadczy o słabej skuteczności dotychczasowych narzędzi wobec przecieków.",
+      "dla_polski": "Utrudnienie dostępu do danych o rosyjskim przemyśle zbrojeniowym zawęża źródła jawnej wiedzy, z których korzystają państwa NATO, w tym Polska, przy ocenie rosyjskiego potencjału.",
+      "tagi": [
+        "rosja"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-03/rozrost-lewiatana-nowe-uprawnienia-federalnej-sluzby-bezpieczenstwa",
+          "data": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "tytul": "OSW: niemiecka pomoc dla Ukrainy zostanie utrzymana, ale trudno będzie ją zwiększyć",
+      "autor": "Lidia Gibadło, OSW, 30.11.2026",
+      "tekst": "Autorka wskazuje, że rząd Niemiec podaje 45,7 mld euro pomocy cywilnej i 57,8 mld euro wojskowej dla Ukrainy, a Instytut Gospodarki Światowej w Kilonii liczy całość na 30,84 mld euro. Na pomoc wojskową przewidziano 11,5 mld euro w budżecie na 2026 r. i 11,6 mld euro w projekcie na 2027 r. Ocenia, że krytyka ze strony AfD i BSW skłoni rząd do podkreślania korzyści gospodarczych, a wsparcie zostanie utrzymane, choć trudniej będzie je rozszerzyć.",
+      "dla_polski": "Stabilny, ale nierosnący wkład największego europejskiego donatora zwiększa presję na pozostałych sojuszników, w tym Polskę, przy finansowaniu obrony Ukrainy.",
+      "tagi": [
+        "niemcy",
+        "ukraina"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-11-30/miedzy-deklaracjami-a-przelewami-niemiecka-pomoc-dla-ukrainy",
+          "data": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "tytul": "OSW: zniszczenie mostu w Czerkasach pokazuje, że Rosja może odcinać przeprawy na Dnieprze",
+      "autor": "Andrzej Wilk, Mateusz Goliszewski, Jacek Tarociński, OSW, 1.12.2026",
+      "tekst": "Autorzy opisują zniszczenie fragmentu mostu na Dnieprze w Czerkasach rosyjskimi pociskami manewrującymi Ch-101. Oceniają, że utrata mostu nie zaburzy znacząco ukraińskiej logistyki, ale pokazuje, że seriami zmasowanych uderzeń Rosja może niszczyć przeprawy na Dnieprze. Odnotowują też nasilenie rosyjskich ataków na statki w rejonie Odessy, w których uszkodzono do sześciu jednostek.",
+      "dla_polski": "Ataki na mosty i porty utrudniają ukraiński eksport i zaopatrzenie wojska, co zwiększa znaczenie szlaków lądowych przez Polskę.",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/rosyjskie-rakiety-niszcza-most-na-dnieprze-w-czerkasach-1742-dzien",
+          "data": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-03",
+      "tekst": "3–4.12: Lugano – 33. Rada Ministerialna OBWE.",
+      "tagi": [
+        "inne"
+      ]
+    },
+    {
+      "data": "2026-12-06",
+      "tekst": "6.12: Izrael – mija termin na utworzenie rządu przez Gadiego Eisenkota (możliwe przedłużenie o 14 dni).",
+      "tagi": [
+        "inne"
+      ],
+      "poza_kalendarium": "Termin proceduralny, nie spotkanie ani wybory."
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-14",
+      "tekst": "Miami – szczyt przywódców G20",
+      "tagi": [
+        "usa"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE 2028–2034",
+      "tagi": [
+        "ue"
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Rozrost Lewiatana. Nowe uprawnienia Federalnej Służby Bezpieczeństwa FR",
+        "autor": "Mateusz Goliszewski",
+        "data": "2026-12-03",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-03/rozrost-lewiatana-nowe-uprawnienia-federalnej-sluzby-bezpieczenstwa"
+      },
+      {
+        "tytul": "Estonia: zamknięcie przejść drogowych z Rosją",
+        "autor": "Bartosz Chmielewski",
+        "data": "2026-12-02",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-02/estonia-zamkniecie-przejsc-drogowych-z-rosja"
+      },
+      {
+        "tytul": "Niemcy: przyszłoroczny budżet federalny coraz bardziej na kredyt",
+        "autor": "Aleksandra Kozaczyńska",
+        "data": "2026-12-01",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/niemcy-przyszloroczny-budzet-federalny-coraz-bardziej-na-kredyt"
+      },
+      {
+        "tytul": "Rosyjskie rakiety niszczą most na Dnieprze w Czerkasach (1742. dzień wojny)",
+        "autor": "Andrzej Wilk, Mateusz Goliszewski, Jacek Tarociński",
+        "data": "2026-12-01",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-01/rosyjskie-rakiety-niszcza-most-na-dnieprze-w-czerkasach-1742-dzien"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "Węgry: według Euronews minister gospodarki i energii István Kapitány zapowiedział, że Węgry będą gotowe zrezygnować z rosyjskiego gazu do listopada 2027 r.",
+      "sprawdzono": [
+        "Euronews 3.12 – jedno źródło (wywiad)",
+        "Kanał RSS Meduzy 3.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 3.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "Rosja i Armenia: według Euronews prezydent Rosji Władimir Putin powiedział 2.12 premierowi Armenii Nikolowi Paszynianowi w Moskwie, że Armenia nie może należeć jednocześnie do UE i Eurazjatyckiej Unii Gospodarczej.",
+      "sprawdzono": [
+        "Euronews 3.12 – jedno źródło",
+        "Kanał RSS Meduzy 3.12: brak wzmianki",
+        "Newsletter Reuters Daily Briefing 3.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "Azerbejdżan i USA: według Euronews podczas wizyty prezydenta Azerbejdżanu Ilhama Alijewa w Waszyngtonie na początku grudnia sfinalizowano umowy energetyczne i technologiczne warte ok. 10,2 mld dolarów.",
+      "sprawdzono": [
+        "Euronews 3.12 – jedno źródło",
+        "Newsletter AP Morning Wire 3.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 3.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "Rosja i USA: rosyjskie MSZ podaje, że funkcjonariusze amerykańskiego Departamentu Bezpieczeństwa Krajowego zatrzymali w Waszyngtonie korespondenta Pierwszego Kanału; rzeczniczka MSZ Maria Zacharowa zagroziła odpowiedzią na zasadzie wzajemności.",
+      "sprawdzono": [
+        "Meduza 3.12 – wersja rosyjskiego MSZ",
+        "Polsat News 3.12 – za TASS",
+        "Newsletter AP Morning Wire 3.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n6",
+      "prog": "dokumentacja",
+      "tekst": "Liban: według źródeł Reutersa i Al Jazeery rząd Libanu zdecydował 1.12 o wydaniu Francji syryjskiego generała Bassama al-Hassana, byłego doradcy Baszszara al-Asada, w sprawie ataków sarinem z 2013 r.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 3.12 – nagłówek, informacja od anonimowych źródeł",
+        "Al Jazeera 1.12 – poziom 3",
+        "Kanał RSS Euronews 3.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n7",
+      "prog": "dokumentacja",
+      "tekst": "Kreml i Polska: według Euronews (za Reutersem) i Polsat News (za Interfaksem) rzecznik Kremla Dmitrij Pieskow powiedział 3.12, że zestrzeliwanie przez Polskę rosyjskich pocisków nad Ukrainą byłoby „bardzo konfrontacyjnym krokiem” i zmusiłoby Rosję do „symetrycznych działań”.",
+      "sprawdzono": [
+        "Euronews (wersja rosyjska) 3.12 – jedno źródło z poziomu 2",
+        "Polsat News i The Moscow Times 3.12 – poziom 3",
+        "Kanał RSS Meduzy i Kyiv Independent 3.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n8",
+      "prog": "dokumentacja",
+      "tekst": "Arabia Saudyjska: według Reutersa szczątki przechwyconej rakiety jemeńskich Huti spadły 2.12 na biurowiec w centrum Rijadu i raniły cztery osoby.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 3.12 – jedna agencja (liczba rannych)",
+        "Kanał RSS Euronews 3.12: brak wzmianki",
+        "Kanał RSS Meduzy 3.12: brak wzmianki"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-02#n1",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z6"
+    },
+    {
+      "dotyczy": "2026-12-02#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Doniesień „Wall Street Journal” o rosyjskiej pomocy przy irańskich rakietach międzykontynentalnych nie potwierdziło żadne źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 3.12: brak wzmianki",
+        "Kanał RSS Meduzy 3.12: brak wzmianki",
+        "Kanał RSS Euronews 3.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-02#n3",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Reuters podaje 2.12 groźbę Iranu wobec infrastruktury energetycznej regionu, ale nie potwierdza ataku na tankowiec LNG; komunikatu UKMTO nie odnaleziono.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 3.12 – tylko groźba Iranu",
+        "Kanał RSS Euronews 3.12: brak wzmianki",
+        "Wyszukiwarka – UKMTO: brak komunikatu"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-02#n4",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Paktu obronnego Arabii Saudyjskiej i Kataru nie potwierdziło żadne źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 3.12: brak wzmianki",
+        "Reuters Gulf Currents 2.12: brak wzmianki",
+        "Kanał RSS Euronews 3.12: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Izrael – czy Eisenkot przedstawi rząd przed 6.12 albo poprosi o przedłużenie",
+    "OBWE – wybór przewodnictwa na 2027 r. w Lugano 4.12",
+    "Węgry – terminy rezygnacji z rosyjskiego gazu (drugie źródło)",
+    "Rosja i Armenia – wyniki rozmów Putina z Paszynianem (drugie źródło)",
+    "Kreml – czy padły konkretne „symetryczne” kroki wobec Polski",
+    "Rumunia – odpowiedź NATO na prośbę o obronę antydronową",
+    "Senat USA – głosowanie nad umową jądrową z Arabią Saudyjską",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy",
+    "Arabia Saudyjska – wojna z Huti i ataki na Rijad (drugie źródło)"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, strona główna w obu adresach i wersja angielska) zwróciły pustą stronę. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 3.12. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, Prokuratury Krajowej i Agencji Uzbrojenia z 2–3.12 wyszukiwarka nie zwróciła."
+}

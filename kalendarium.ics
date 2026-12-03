@@ -5,22 +5,8 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Prasówka – kalendarium
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-UID:nato-msz-2026-12@news-26
-DTSTAMP:20261202T180000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Spotkanie ministrów spraw zagranicznych NATO w Brukseli (przewod
- niczy sekretarz generalny Mark Rutte).
-DESCRIPTION:Spotkanie ministrów spraw zagranicznych NATO w Brukseli (prz
- ewodniczy sekretarz generalny Mark Rutte). Źródła: NATO: https://www.
- nato.int/en/news-and-events/events/media-advisories/2026/11/13/meeting-o
- f-nato-ministers-of-foreign-affairs
-URL:https://news-26.github.io/news/kalendarium.html#nato-msz-2026-12
-CATEGORIES:Sojusze i formaty
-END:VEVENT
-BEGIN:VEVENT
 UID:obwe-rm-2026@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261205
 SUMMARY:33. Rada Ministerialna OBWE w Lugano (przewodnictwo Szwajcarii).
@@ -31,7 +17,7 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:g20-2026@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261216
 SUMMARY:Szczyt przywódców G20 w Miami (Doral)\, gospodarz: prezydent USA
@@ -44,7 +30,7 @@ CATEGORIES:Szczyty
 END:VEVENT
 BEGIN:VEVENT
 UID:rada-europejska-2026-12@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261219
 SUMMARY:Rada Europejska w Brukseli – przywódcy chcą do końca 2026 r.
@@ -61,7 +47,7 @@ CATEGORIES:Szczyty
 END:VEVENT
 BEGIN:VEVENT
 UID:litwa-prezydencja-2027@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Litwa obejmuje prezydencję w Radzie UE (do 30.06.2027)\, po Irla
@@ -75,7 +61,7 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:onz-sekretarz-2027@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nowy sekretarz generalny ONZ obejmuje urząd\; kadencja Antónia 
@@ -89,7 +75,7 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:lng-rosja-2027@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:UE: zakaz importu rosyjskiego LNG obejmuje także kontrakty dług
@@ -105,7 +91,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:rozejm-usa-chiny-2027@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Koniec przedłużonego rozejmu handlowego USA–Chiny (ustalonego
@@ -121,7 +107,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:litwa-art137-2027@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litwa: drugie głosowanie Sejmu nad usunięciem z art. 137 konsty
@@ -137,7 +123,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:estonia-riigikogu-2027@news-26
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261203T180000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i interne

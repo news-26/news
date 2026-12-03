@@ -2021,8 +2021,13 @@
       "kraj": [
         "estonia"
       ],
-      "zweryfikowano": "2026-11-15",
+      "zweryfikowano": "2026-12-03",
       "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
+          "data": "2026-12-03"
+        },
         {
           "nazwa": "ERR",
           "url": "https://news.err.ee/1610196794/estonia-to-close-border-crossings-with-russia-after-gru-linked-sabotage-attacks",
@@ -2037,17 +2042,17 @@
       "kraj": [
         "niemcy"
       ],
-      "zweryfikowano": "2026-11-17",
+      "zweryfikowano": "2026-12-03",
       "zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/17/germany-and-norway-to-buy-more-us-air-defences-for-ukraine-including-patriot-missiles",
-          "data": "2026-11-17"
+          "url": "https://www.euronews.com/2026/12/03/german-defence-minister-warns-putin-after-drone-strike-near-kyiv-embassy",
+          "data": "2026-12-03"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/uk-pledges-over-1-000-short-range-missiles-for-ukraine-in-240-million-pound-air-defense-package-2/",
-          "data": "2026-11-17"
+          "url": "https://kyivindependent.com/provocative-german-defense-minister-rebukes-putin-in-russian-over-damaged-kyiv-embassy/",
+          "data": "2026-12-03"
         }
       ]
     },
@@ -2533,6 +2538,27 @@
         "Rodrigo Duterte",
         "Rodriga Duterte",
         "Duterte"
+      ]
+    },
+    {
+      "id": "johann-wadephul",
+      "imie": "Johann Wadephul",
+      "funkcja": "Minister spraw zagranicznych Niemiec (CDU).",
+      "kraj": [
+        "niemcy"
+      ],
+      "zweryfikowano": "2026-12-03",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/german-defence-minister-warns-putin-after-drone-strike-near-kyiv-embassy",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/osce-summit-convenes-to-elect-new-presidency-amid-improbable-unanimity",
+          "data": "2026-12-03"
+        }
       ]
     }
   ]

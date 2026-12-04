@@ -1,0 +1,592 @@
+{
+  "nr": 77,
+  "data": "2026-12-04",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Komisja Europejska wypłaciła 4 grudnia Ukrainie **1,79 mld euro na drony, amunicję i obronę powietrzną**. Część pieniędzy pójdzie na polskie zestawy przeciwlotnicze Piorun.",
+    "Francja wezwała rosyjskiego dyplomatę w sprawie **sfałszowanego zapisu rozmowy {{o:emmanuel-macron|Emmanuela Macrona}} z {{o:andy-burnham|Andym Burnhamem}}**. Paryż i Londyn wezwały Rosję do zaprzestania gróźb jądrowych.",
+    "Litwa **zawiesiła wysyłanie dodatkowych żołnierzy na granicę z obwodem królewieckim**. Minister obrony {{o:robertas-kaunas|Robertas Kaunas}} powołał się na ocenę danych wywiadowczych.",
+    "Według Reutersa Rosja **rozbudowuje pięć obiektów wojskowych w pobliżu granic Finlandii i Norwegii**.",
+    "W wybuchu w rosyjskim ośrodku jądrowym w Sarowie **zginęło pięciu pracowników**. Władze podały, że promieniowanie jest w normie."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-04",
+      "tagi": [
+        "ue",
+        "ukraina",
+        "uzbrojenie"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "bruksela",
+      "krotko": "1,79 mld euro z UE na obronę Ukrainy",
+      "tekst": "Komisja Europejska wypłaciła 4.12 Ukrainie **1,79 mld euro na drony, amunicję oraz obronę powietrzną i przeciwrakietową**, w tym na system {{p:samp-t-ng|SAMP/T NG}} i polskie przenośne zestawy przeciwlotnicze {{p:piorun|Piorun}}. To dziewiąta wypłata z wojskowej części unijnej pożyczki dla Ukrainy o wartości 90 mld euro; ok. 70 proc. kwoty przypada na sprzęt produkowany w UE.",
+      "zrodla": [
+        {
+          "nazwa": "Komisja Europejska",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-12-03",
+      "tagi": [
+        "niemcy",
+        "ukraina",
+        "uzbrojenie"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "miejsce": "berlin",
+      "krotko": "Niemcy przyspieszą dostawy IRIS-T",
+      "tekst": "Minister obrony Niemiec {{o:boris-pistorius|Boris Pistorius}} ogłosił 3.12, że Niemcy **jak najszybciej przekażą Ukrainie dodatkowe pociski {{p:iris-t-slm|IRIS-T SLM}} z zapasów Bundeswehry**; liczby nie podano. Decyzja zapadła po tym, jak 2.12 rosyjski dron spadł w centrum Kijowa obok ambasady Niemiec, której budynek według niemieckiego MSZ został poważnie uszkodzony.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/germany-will-send-ukraine-more-iris-t-air-defense-missiles-after-a-russian-drone-came-down-near-its-embassy-in-kyiv",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "wojna",
+      "data": "2026-12-04",
+      "tagi": [
+        "francja",
+        "wielka-brytania",
+        "rosja",
+        "hybryda"
+      ],
+      "etap": null,
+      "miejsce": "paryz",
+      "krotko": "Paryż wzywa rosyjskiego dyplomatę",
+      "tekst": "Francja wezwała 4.12 rosyjskiego chargé d'affaires w związku z **sfałszowanym zapisem rzekomej rozmowy prezydenta {{o:emmanuel-macron|Emmanuela Macrona}} z premierem {{o:andy-burnham|Andym Burnhamem}}**. Według Kyiv Independent we wspólnym oświadczeniu Pałac Elizejski i Downing Street nazwali zapis prymitywną dezinformacją i wezwali Rosję do zaprzestania gróźb jądrowych oraz do poważnych rozmów pokojowych.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "instytucje",
+      "data": "2026-12-03",
+      "tagi": [
+        "litwa",
+        "krolewiec"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "granica-lt-krolewiec",
+      "krotko": "Litwa wstrzymuje wzmocnienie granicy",
+      "tekst": "Minister obrony Litwy {{o:robertas-kaunas|Robertas Kaunas}} poinformował 3.12, że Litwa **zawiesiła wysyłanie dodatkowych żołnierzy na granicę z obwodem królewieckim**. Według ministra decyzję podjęto po ocenie danych wywiadowczych, a Litwa nie spodziewa się nowych działań Rosji.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "instytucje",
+      "data": "2026-12-04",
+      "tagi": [
+        "rosja",
+        "nordyckie"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "pietrozawodsk",
+      "krotko": "Rosja rozbudowuje bazy przy Finlandii",
+      "tekst": "Według analizy zdjęć satelitarnych przeprowadzonej przez Reutersa Rosja **rozbudowuje pięć obiektów wojskowych w pobliżu granic z Finlandią i Norwegią** – od obwodu leningradzkiego po Arktykę. Powstają koszary, magazyny i poligony m.in. dla nowego 44. Korpusu Armijnego i rozbudowywanej 69. Dywizji Zmechanizowanej; jeden z poligonów leży ok. 16 km od granicy z Norwegią.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/business/aerospace-defense/russia-expands-military-sites-near-finland-tensions-with-europe-mount-2026-12-04/",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/satellite-images-show-expansion-of-russian-military-facilities-near-finnish-border-reuters-reports/",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/russia-expands-military-infrastructure-near-the-borders-with-finland-and-norway-with-signs-of-construction-at-five-sites",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "wojna",
+      "data": "2026-12-03",
+      "tagi": [
+        "usa",
+        "ukraina",
+        "rozejm"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "waszyngton",
+      "krotko": "Rozmowy USA z doradcami E3",
+      "tekst": "Wysłannicy prezydenta USA {{o:steve-witkoff|Steve Witkoff}} i {{o:jared-kushner|Jared Kushner}} spotkali się 3.12 w Waszyngtonie z **doradcami do spraw bezpieczeństwa narodowego Wielkiej Brytanii, Francji i Niemiec** – {{o:jonathan-powell|Jonathanem Powellem}}, {{o:emmanuel-bonne|Emmanuelem Bonne'em}} i {{o:gunter-sautter|Günterem Sautterem}} – w sprawie zakończenia wojny w Ukrainie. Witkoff nazwał rozmowy produktywnymi, a Kushner konstruktywnymi. Według Radia Wolna Europa w rozmowach uczestniczyli doradcy tylko trzech z pięciu państw grupy E5, czyli bez Polski i Włoch.",
+      "zrodla": [
+        {
+          "nazwa": "Radio Wolna Europa",
+          "url": "https://www.rferl.org/a/washington-putin-commitment-ukraine-peace-rubio/33913103.html",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "instytucje",
+      "data": "2026-12-04",
+      "tagi": [
+        "inne"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "lugano",
+      "krotko": "Rada Ministerialna OBWE",
+      "tekst": "33. Rada Ministerialna {{p:obwe|Organizacji Bezpieczeństwa i Współpracy w Europie (OBWE)}} zakończyła się 4.12 w Lugano; po raz pierwszy od pięciu lat organizacja ma **przyjęty jednolity budżet na 2026 r.**, a porozumienie w sprawie budżetu na 2027 r. zawarto tydzień wcześniej. Państwa nie uzgodniły, kto będzie przewodniczył OBWE od 2027 r.; rozmowy o tym będą kontynuowane w Wiedniu.",
+      "zrodla": [
+        {
+          "nazwa": "OBWE",
+          "url": "https://www.osce.org/chairpersonship/670179",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-04",
+      "tagi": [
+        "rosja"
+      ],
+      "etap": null,
+      "miejsce": "sarow",
+      "krotko": "Pięć ofiar wybuchu w ośrodku w Sarowie",
+      "tekst": "W wybuchu i pożarze w {{p:rfjc-wniief|Rosyjskim Federalnym Centrum Jądrowym w Sarowie}} zginęło 4.12 **pięciu pracowników**. Według kierownictwa ośrodka samoczynnie wybuchł ładunek prochowy w zakładzie produkującym amunicję konwencjonalną; służby ratunkowe podały, że promieniowanie jest w normie, a obiekty z materiałami rozszczepialnymi nie były zagrożone.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z9",
+      "blok": "swiat",
+      "data": "2026-12-04",
+      "tagi": [
+        "inne",
+        "wybory"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "miejsce": "jerozolima",
+      "krotko": "Eisenkot zapowiada rząd",
+      "tekst": "Lider partii Jaszar {{o:gadi-eisenkot|Gadi Eisenkot}}, który ma misję utworzenia rządu Izraela, zapowiedział 4.12, że **w przyszłym tygodniu przedstawi nowy rząd bez {{o:benjamin-netanjahu|Benjamina Netanjahu}}**, a jeśli nie zbierze szerokiej koalicji, podda pod głosowanie w Knesecie nadzwyczajny rząd na czas kryzysu. Jego partia Jaszar odrzuciła ofertę Netanjahu, który proponował rotacyjny urząd premiera i zamrożenie reformy sądownictwa.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag-2026-12-03/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z10",
+      "blok": "swiat",
+      "data": "2026-12-04",
+      "tagi": [
+        "iran",
+        "usa"
+      ],
+      "etap": null,
+      "tekst": "Według Reutersa **powiązana z Iranem grupa hakerów wykradła dane więźniów z kilku stanów USA** i za pomocą ich tabletów rozesłała groźby bombowe do aresztów. Agencja opiera się na deklaracjach samej grupy, rozmowach z kierownictwem aresztów i analizie wykradzionych danych.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z11",
+      "blok": "gospodarka",
+      "data": "2026-12-03",
+      "tagi": [
+        "usa",
+        "chiny"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "waszyngton",
+      "krotko": "Senat USA przesłuchuje Huanga",
+      "tekst": "Senacka Komisja Bankowa USA przesłuchała 3.12 współzałożyciela koncernu Nvidia {{o:jensen-huang|Jensena Huanga}} w sprawie **przemytu zaawansowanych czipów do Chin** i jego relacji z Alice Huang, którą amerykańscy urzędnicy łączą z chińskim wywiadem. Senatorowie zatwierdzili wezwanie sekretarza handlu {{o:howard-lutnick|Howarda Lutnicka}}, jeśli nie stawi się przed komisją 17.12.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+          "data": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "OSW: zaufanie do prezydenta Rumunii Nicușora Dana spada, a nacjonalistyczny AUR prowadzi w sondażach",
+      "autor": "Kamil Całus, OSW, 4.12.2026",
+      "tekst": "Autor przypomina, że według sondaży INSCOP zaufanie do prezydenta {{o:nicusor-dan|Nicușora Dana}} spadło z 47 proc. po objęciu urzędu w maju 2025 r. do 16–18 proc. w połowie listopada 2026 r., a 72,4 proc. Rumunów uważa, że kraj zmierza w złym kierunku. Ocenia, że przyczyną są słaby mandat, decyzje wzmacniające socjaldemokratów i niejasna komunikacja. Nie spodziewa się poprawy notowań, a słabość prezydenta wzmacnia według niego nacjonalistyczny {{p:aur|AUR}}, który prowadzi w sondażach z ok. 34 proc.",
+      "dla_polski": "Rumunia jest kluczowym partnerem Polski na wschodniej flance NATO; osłabienie prezydenta i wzrost poparcia dla AUR mogą utrudnić wspólne stanowiska regionu w sprawie obecności wojsk USA i wsparcia dla Ukrainy.",
+      "tagi": [
+        "rumunia"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-04/prezydentura-zawiedzionych-nadziei-zalamanie-zaufania-do-nicusora",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "tytul": "IISS: NATO obroniłoby Estonię w pierwszych 72 godzinach rosyjskiej inwazji, ale kosztem dużych strat",
+      "autor": "Międzynarodowy Instytut Studiów Strategicznych (IISS), 2.12.2026 (za Meduzą)",
+      "tekst": "Londyński {{p:iiss|IISS}} przeprowadził grę wojenną, w której wojska rosyjskie w 2029 r. przekraczają Narwę i atakują Estonię. Po trzech dniach Estonia z sojusznikami utrzymuje niemal całe terytorium, a Rosja zajmuje ok. 135 km², ale część jednostek sojuszniczych traci dwie trzecie zdolności bojowej. Autorzy kwestionują przyjętą w 2023 r. strategię NATO, która zakłada, że sojusz nie dopuści do zajęcia żadnej części swojego terytorium; według Meduzy, za estońskim portalem Delfi, badanie sfinansowało estońskie MSZ kwotą 86,5 tys. euro, czego raport nie ujawnił.",
+      "dla_polski": "Wnioski dotyczą też Polski: obrona państw bałtyckich zależy od szybkiego wsparcia przez przesmyk suwalski i od sił rozmieszczonych zawczasu, a gra pokazuje wysokie straty już w pierwszych dniach.",
+      "tagi": [
+        "estonia",
+        "nato"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/04/estonia-quietly-paid-86-500-euros-for-a-british-war-game-that-found-nato-would-struggle-to-defend-it-from-russia",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "tytul": "Meduza: według rozmówców z otoczenia Kremla fałszywy zapis rozmowy Macrona z Burnhamem zaproponowała Agencja Projektowania Społecznego",
+      "autor": "Meduza, 4.12.2026",
+      "tekst": "Redakcja opisuje, powołując się na anonimowych rozmówców związanych z Kremlem, że rozpowszechnienie sfałszowanego zapisu rozmowy, w której {{o:emmanuel-macron|Emmanuel Macron}} i {{o:andy-burnham|Andy Burnham}} mieli planować blokadę obwodu królewieckiego i Krymu, zaproponowała {{p:sda|Agencja Projektowania Społecznego}}. Według Meduzy po publikacji zapisu rosyjska telewizja państwowa groziła Francji i Wielkiej Brytanii atakiem jądrowym, a minister spraw zagranicznych {{o:siergiej-lawrow|Siergiej Ławrow}} wykluczył rozmowy z obu przywódcami.",
+      "dla_polski": "Fałszywka uzasadnia rosyjskie oskarżenia o plan blokady obwodu królewieckiego, który graniczy z Polską, i służy wykluczeniu Europejczyków z rozmów o Ukrainie.",
+      "tagi": [
+        "rosja",
+        "krolewiec",
+        "hybryda"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/04/a-fake-transcript-had-macron-and-burnham-plotting-to-blockade-kaliningrad-and-crimea-now-russian-state-tv-is-threatening-france-and-britain-with-nuclear-annihilation",
+          "data": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-06",
+      "tekst": "6.12: Izrael – mija termin na utworzenie rządu przez Gadiego Eisenkota (możliwe przedłużenie o 14 dni).",
+      "tagi": [
+        "inne"
+      ],
+      "poza_kalendarium": "Termin proceduralny, nie spotkanie ani wybory."
+    },
+    {
+      "data": "2026-12-14",
+      "tekst": "14–15.12: Miami – szczyt przywódców G20 pod przewodnictwem USA.",
+      "tagi": [
+        "usa"
+      ]
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-17",
+      "tekst": "Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE 2028–2034",
+      "tagi": [
+        "ue"
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Prezydentura zawiedzionych nadziei: załamanie zaufania do Nicușora Dana",
+        "autor": "Kamil Całus",
+        "data": "2026-12-04",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-04/prezydentura-zawiedzionych-nadziei-zalamanie-zaufania-do-nicusora"
+      },
+      {
+        "tytul": "Rozrost Lewiatana. Nowe uprawnienia Federalnej Służby Bezpieczeństwa FR",
+        "autor": "Mateusz Goliszewski",
+        "data": "2026-12-03",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-03/rozrost-lewiatana-nowe-uprawnienia-federalnej-sluzby-bezpieczenstwa"
+      },
+      {
+        "tytul": "Estonia: zamknięcie przejść drogowych z Rosją",
+        "autor": "Bartosz Chmielewski",
+        "data": "2026-12-02",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-02/estonia-zamkniecie-przejsc-drogowych-z-rosja"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "Estonia i Bałtyk: według Polsat News (za niemieckim RND) minister spraw zagranicznych Estonii Margus Tsahkna powiedział, że państwa nordyckie i bałtyckie, Niemcy i Polska zaapelowały do Ukrainy o szczególną ostrożność przy atakach na rosyjskie cele na Bałtyku.",
+      "sprawdzono": [
+        "Polsat News 4.12 – poziom 3 (za RND)",
+        "Meduza 4.12 – wywiad Tsahkny o zamknięciu Zatoki Fińskiej, bez wzmianki o Polsce",
+        "Kanał RSS Kyiv Independent 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "Arabia Saudyjska i Syria: według nagłówka Reutersa (za syryjskimi urzędnikami) syryjscy oficerowie na misji w Arabii Saudyjskiej zginęli w ataku jemeńskich Huti; według agencji Anadolu syryjskie Ministerstwo Obrony mówi o wypadku podczas wspólnych ćwiczeń.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 4.12 – tylko nagłówek",
+        "Anadolu 4.12 – wersja syryjskiego Ministerstwa Obrony (wypadek)",
+        "Al Jazeera, strona działu 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "Indonezja: według Al Jazeery policja podała, że w zamieszkach w Papui po wiecach niepodległościowych zginęły co najmniej 62 osoby.",
+      "sprawdzono": [
+        "Al Jazeera 4.12 – poziom 3",
+        "Kanał RSS Euronews 4.12: brak wzmianki",
+        "Newsletter Reuters Daily Briefing 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "tekst": "Rosja: według Meduzy ukraińskie drony trafiły w nocy na 4.12 w zakład wojskowy w obwodzie niżnonowogrodzkim i w port w Kraju Krasnodarskim.",
+      "sprawdzono": [
+        "Meduza 4.12 – jedno źródło",
+        "Kanał RSS Kyiv Independent 4.12: brak wzmianki",
+        "Kanał RSS Euronews 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "Irak: według nagłówka Reutersa i Al Jazeery reformatorski polityk zyskuje poparcie zwolenników szyickiego duchownego Muktady as-Sadra, który zwołał w Bagdadzie modlitwy o reformy.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 4.12 – tylko nagłówek",
+        "Al Jazeera 4.12 – poziom 3",
+        "Kanał RSS Euronews 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n6",
+      "prog": "dokumentacja",
+      "tekst": "Wenezuela: według Euronews i Al Jazeery opozycjonista Edmundo González wrócił do kraju po ponad dwóch latach emigracji w Hiszpanii.",
+      "sprawdzono": [
+        "Euronews 4.12 – materiał wideo, jedno źródło z poziomu 2",
+        "Al Jazeera 3.12 – poziom 3",
+        "Newsletter AP Morning Wire 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n7",
+      "prog": "dokumentacja",
+      "tekst": "Rosja i Europa: według Meduzy (za Bloombergiem) europejscy urzędnicy wykorzystują objętego sankcjami Romana Abramowicza jako kanał kontaktu z Władimirem Putinem.",
+      "sprawdzono": [
+        "Meduza 4.12 – za Bloombergiem",
+        "Kanał RSS Kyiv Independent 4.12: brak wzmianki",
+        "Kanał RSS Euronews 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n8",
+      "prog": "dokumentacja",
+      "tekst": "Niemcy i Polska: według Reutersa (za przeglądem AFP i Reutersa w serwisie Yahoo) szef Bundeswehry gen. Carsten Breuer nazwał wtargnięcie rosyjskich pocisków manewrujących do Polski 20.11 „atakiem” i „jasnym sygnałem”.",
+      "sprawdzono": [
+        "Yahoo News 4.12 – przegląd depesz, bez dostępu do tekstu Reutersa",
+        "Kanał RSS Euronews 4.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 4.12: brak wzmianki"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-03#n1",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zapowiedzi ministra Kapitánya o rezygnacji Węgier z rosyjskiego gazu do listopada 2027 r. nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Kanał RSS Euronews 4.12: brak nowych informacji",
+        "Kanał RSS Meduzy 4.12: brak wzmianki",
+        "Newsletter Reuters Daily Briefing 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-03#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Słów Putina o niemożności łączenia członkostwa Armenii w UE i Eurazjatyckiej Unii Gospodarczej nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Kanał RSS Meduzy 4.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 4.12: brak wzmianki",
+        "Newsletter Reuters Daily Briefing 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-03#n3",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wartości umów zawartych podczas wizyty Ilhama Alijewa w Waszyngtonie nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newsletter AP Morning Wire 4.12: brak wzmianki",
+        "Kanał RSS Euronews 4.12: brak wzmianki",
+        "Al Jazeera, strona działu 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-03#n5",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Meduza podała 4.12, że władze USA chcą deportować zatrzymanego korespondenta Pierwszego Kanału Michaiła Akinczenkę, ale sprawy nie opisało drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Meduza 4.12 – jedno źródło",
+        "Wyszukiwarka: brak innych doniesień",
+        "Newsletter AP Morning Wire 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-03#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Decyzji rządu Libanu o wydaniu Francji generała Bassama al-Hassana nie potwierdził komunikat rządu ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 4.12: brak wzmianki",
+        "Al Jazeera, strona działu 4.12: brak wzmianki",
+        "Kanał RSS Euronews 4.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-03#n7",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wypowiedzi Dmitrija Pieskowa o „symetrycznych działaniach” wobec Polski nie potwierdziło drugie źródło z poziomów 1–2; nowych kroków Rosji nie ogłoszono.",
+      "sprawdzono": [
+        "Kanał RSS Meduzy 4.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 4.12: brak wzmianki",
+        "Polsat News, strona działu Świat 4.12: brak nowych informacji"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-03#n8",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Liczby rannych po upadku szczątków rakiety Huti w Rijadzie nie potwierdziło drugie źródło; Reuters 4.12 podaje jedynie nagłówek o innym ataku Huti.",
+      "sprawdzono": [
+        "Reuters Iran Briefing 4.12: brak nowych informacji",
+        "Al Jazeera, strona działu 4.12: brak wzmianki",
+        "Kanał RSS Euronews 4.12: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Izrael – czy Eisenkot przedstawi rząd albo poprosi o przedłużenie terminu 6.12",
+    "OBWE – rozmowy w Wiedniu o przewodnictwie od 2027 r.",
+    "USA – rozmowy Marco Rubio z doradcami E3 (4.12) i głosowanie Senatu nad Ukraine Support Act (7.12)",
+    "Estonia i Polska – apel do Ukrainy w sprawie ataków na Bałtyku (drugie źródło)",
+    "Rumunia – odpowiedź NATO na prośbę o obronę antydronową",
+    "Senat USA – głosowanie nad umową jądrową z Arabią Saudyjską",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy",
+    "Indonezja – zamieszki w Papui (drugie źródło)",
+    "Wenezuela – powrót Edmunda Gonzáleza (AP lub Reuters) i pielgrzymka w Guanare 5.12",
+    "Niemcy – wypowiedź gen. Carstena Breuera o rosyjskich pociskach nad Polską (tekst Reutersa)"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, strona główna w obu adresach i wersja angielska) zwróciły pustą stronę albo błąd 404. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 4.12. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, ABW, Prokuratury Krajowej i Agencji Uzbrojenia z 3–4.12 wyszukiwarka nie zwróciła."
+}

@@ -624,6 +624,48 @@
       "nazwa": "Hezbollah",
       "pelna": "Hezbollah (Partia Boga)",
       "definicja": "Szyickie ugrupowanie zbrojne i partia polityczna w Libanie, wspierane przez Iran; w marcu 2026 r. przyłączyło się do wojny przeciw Izraelowi."
+    },
+    {
+      "id": "samp-t-ng",
+      "nazwa": "SAMP/T NG",
+      "pelna": "Sol-Air Moyenne Portée/Terrestre Nouvelle Génération",
+      "definicja": "Francusko-włoski system obrony powietrznej i przeciwrakietowej średniego zasięgu produkowany przez konsorcjum Eurosam; nowa wersja ma zwalczać także pociski balistyczne."
+    },
+    {
+      "id": "iris-t-slm",
+      "nazwa": "IRIS-T SLM",
+      "pelna": "IRIS-T Surface Launched Medium Range",
+      "definicja": "Niemiecki system obrony powietrznej średniego zasięgu firmy Diehl Defence; Ukraina używa go do zwalczania pocisków manewrujących i dronów."
+    },
+    {
+      "id": "piorun",
+      "nazwa": "Piorun",
+      "pelna": "Przeciwlotniczy przenośny zestaw rakietowy Piorun",
+      "definicja": "Polski przenośny zestaw przeciwlotniczy bardzo krótkiego zasięgu produkowany przez Mesko z Grupy PGZ; używany m.in. przez Ukrainę."
+    },
+    {
+      "id": "obwe",
+      "nazwa": "OBWE",
+      "pelna": "Organizacja Bezpieczeństwa i Współpracy w Europie",
+      "definicja": "Organizacja 57 państw Europy, Ameryki Północnej i Azji Środkowej zajmująca się bezpieczeństwem, kontrolą zbrojeń i obserwacją wyborów; decyzje zapadają w drodze konsensusu, także z udziałem Rosji."
+    },
+    {
+      "id": "rfjc-wniief",
+      "nazwa": "RFJC-WNIIEF",
+      "pelna": "Rosyjskie Federalne Centrum Jądrowe – Wszechrosyjski Instytut Naukowo-Badawczy Fizyki Doświadczalnej",
+      "definicja": "Główny ośrodek rosyjskiego programu broni jądrowej w zamkniętym mieście Sarów, należący do korporacji Rosatom; opracowuje m.in. głowice strategiczne."
+    },
+    {
+      "id": "iiss",
+      "nazwa": "IISS",
+      "pelna": "Międzynarodowy Instytut Studiów Strategicznych (International Institute for Strategic Studies)",
+      "definicja": "Londyński ośrodek analiz bezpieczeństwa, wydawca rocznika „The Military Balance”."
+    },
+    {
+      "id": "sda",
+      "nazwa": "Agencja Projektowania Społecznego",
+      "pelna": "Agencja Projektowania Społecznego (Social Design Agency)",
+      "definicja": "Rosyjska firma związana z administracją prezydenta, objęta sankcjami UE i USA za prowadzenie kampanii dezinformacyjnych w Europie."
     }
   ]
 }

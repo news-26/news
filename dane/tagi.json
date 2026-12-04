@@ -6,20 +6,20 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Rosyjskie drony zaatakowały 3.12 Kijów trzeci dzień z rzędu; uderzenie w centrum handlowe na Obołoni zabiło co najmniej cztery osoby.",
+      "stan": "UE wypłaciła 4.12 Ukrainie 1,79 mld euro na drony, amunicję i obronę powietrzną; Niemcy zapowiedziały 3.12 szybkie dostawy pocisków IRIS-T SLM.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
-          "data": "2026-12-03"
+          "nazwa": "Komisja Europejska",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+          "data": "2026-12-04"
         },
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/03/russian-strike-hits-kyiv-shopping-center-killing-four-and-injuring-seven",
-          "data": "2026-12-03"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "front",
@@ -46,38 +46,43 @@
       "nazwa": "Rozejm",
       "grupa": "temat",
       "opis": "Rozmowy i propozycje zawieszenia broni w wojnie Rosji z Ukrainą.",
-      "stan": "Rozmowy pokojowe w sprawie Ukrainy nie przyniosły rozejmu; 38 kongresmenów chce zastąpienia wysłannika Witkoffa dyplomatą zatwierdzonym przez Senat.",
+      "stan": "Rozmowy USA z doradcami E3 w Waszyngtonie (3.12) bez udziału Polski i Włoch; Witkoff nazwał je produktywnymi.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/",
-          "data": "2026-12-03"
+          "nazwa": "Radio Wolna Europa",
+          "url": "https://www.rferl.org/a/washington-putin-commitment-ukraine-peace-rubio/33913103.html",
+          "data": "2026-12-04"
         },
         {
           "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/03/dozens-of-u-s-lawmakers-urge-trump-to-remove-witkoff-from-russia-ukraine-peace-talks-arguing-that-he-is-loyal-to-the-kremlin",
-          "data": "2026-12-03"
+          "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "rosja",
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Rosja wezwała 3.12 ambasadorów Francji i Wielkiej Brytanii z powodu sfałszowanego zapisu rozmowy o blokadzie obwodu królewieckiego; ukraińskie drony trafiły rafinerię w Niżniekamsku.",
-      "stan_data": "2026-12-03",
+      "stan": "W wybuchu w Rosyjskim Federalnym Centrum Jądrowym w Sarowie zginęło 4.12 pięciu pracowników; według Reutersa Rosja rozbudowuje bazy przy granicy z Finlandią.",
+      "stan_data": "2026-12-04",
       "stan_zrodla": [
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
-          "data": "2026-12-03"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
+          "data": "2026-12-04"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/",
-          "data": "2026-12-03"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -86,20 +91,20 @@
       "nazwa": "Królewiec",
       "grupa": "miejsce",
       "opis": "Obwód królewiecki: militaryzacja, tranzyt, napięcia z NATO.",
-      "stan": "Rosja wykorzystuje sfałszowany zapis rozmowy Macrona z Burnhamem o blokadzie obwodu królewieckiego; resort obrony zapowiedział 3.12 „zdecydowaną” odpowiedź.",
+      "stan": "Litwa zawiesiła 3.12 wzmacnianie granicy z obwodem; Moskwa nadal powołuje się na sfałszowany zapis o rzekomym planie blokady obwodu.",
       "stan_zrodla": [
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
-          "data": "2026-12-03"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/",
+          "data": "2026-12-04"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
-          "data": "2026-12-03"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "bialorus",
@@ -121,35 +126,40 @@
       "nazwa": "Wojna hybrydowa",
       "grupa": "temat",
       "opis": "Działania hybrydowe: drony, sabotaż, dezinformacja, cyberataki, presja migracyjna.",
-      "stan": "Państwa UE uzgodniły 3.12 ograniczenie wiz dla Rosjan w odpowiedzi na sabotaż; Rosja rozpowszechnia sfałszowany zapis rozmowy przywódców Francji i Wielkiej Brytanii.",
+      "stan": "Rosyjscy urzędnicy rozpowszechniają sfałszowany zapis rozmowy Macrona z Burnhamem o blokadzie obwodu królewieckiego; Francja wezwała 4.12 rosyjskiego dyplomatę.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
-          "data": "2026-12-03"
+          "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
+          "data": "2026-12-04"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
-          "data": "2026-12-03"
+          "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "uzbrojenie",
       "nazwa": "Uzbrojenie",
       "grupa": "temat",
       "opis": "Systemy uzbrojenia, zakupy, produkcja i dostawy: nazwy, liczby, jednostki.",
-      "stan": "2. Regionalna Baza Logistyczna zamówiła 3.12 ok. 3 tys. dronów, m.in. Skydio X10, Polaris i drony FPV, za ok. 130 mln zł.",
+      "stan": "UE finansuje dla Ukrainy systemy SAMP/T NG i Piorun (4.12), a Niemcy przekażą dodatkowe pociski IRIS-T SLM z zapasów Bundeswehry (3.12).",
       "stan_zrodla": [
         {
-          "nazwa": "Polska Zbrojna",
-          "url": "https://polska-zbrojna.pl/home/articleshow/47722?title=Wiecej-bezzalogowcow-dla-wojska",
-          "data": "2026-12-03"
+          "nazwa": "Komisja Europejska",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "przemysl-zbrojeniowy",
@@ -221,33 +231,33 @@
       "nazwa": "Iran",
       "grupa": "miejsce",
       "opis": "Iran, Cieśnina Ormuz, rozmowy z USA i mediatorami.",
-      "stan": "Według Reutersa oficer marynarki Strażników Rewolucji zapowiedział 1.12, że Iran wkrótce wykona plany przeciwdziałania amerykańskiej blokadzie morskiej.",
+      "stan": "Według Reutersa (4.12) powiązani z Iranem hakerzy wykradli dane więźniów w USA i rozesłali groźby bombowe do aresztów.",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/iran-will-soon-carry-out-plans-counter-us-blockade-guards-navy-official-says-2026-12-01/",
-          "data": "2026-12-01"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-02"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "usa",
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "38 członków Kongresu zażądało 2.12 odsunięcia Steve'a Witkoffa od rozmów pokojowych w sprawie Ukrainy; Biały Dom wyraził zaufanie do wysłannika.",
-      "stan_data": "2026-12-03",
+      "stan": "Wysłannicy Witkoff i Kushner rozmawiali 3.12 w Waszyngtonie z doradcami ds. bezpieczeństwa Wielkiej Brytanii, Francji i Niemiec o zakończeniu wojny w Ukrainie.",
+      "stan_data": "2026-12-04",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/",
-          "data": "2026-12-03"
+          "nazwa": "Radio Wolna Europa",
+          "url": "https://www.rferl.org/a/washington-putin-commitment-ukraine-peace-rubio/33913103.html",
+          "data": "2026-12-04"
         },
         {
           "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/03/dozens-of-u-s-lawmakers-urge-trump-to-remove-witkoff-from-russia-ukraine-peace-talks-arguing-that-he-is-loyal-to-the-kremlin",
-          "data": "2026-12-03"
+          "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -256,23 +266,23 @@
       "nazwa": "Chiny",
       "grupa": "miejsce",
       "opis": "Chiny w polityce światowej i wobec Europy.",
-      "stan": "Xi Jinping i Kim Dzong Un zapowiedzieli 1–2.12 w Pekinie rozszerzenie współpracy gospodarczej; Pentagon potwierdził niedawny chiński test broni kosmicznej na orbicie.",
-      "stan_data": "2026-12-02",
+      "stan": "Senat USA przesłuchał 3.12 Jensena Huanga w sprawie przemytu czipów Nvidii do Chin.",
+      "stan_data": "2026-12-04",
       "stan_zrodla": [
         {
-          "nazwa": "AP (za WSLS)",
-          "url": "https://www.wsls.com/news/world/2026/12/02/what-to-know-about-north-korean-leader-kims-summit-with-chinese-president-xi/",
-          "data": "2026-12-02"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+          "data": "2026-12-03"
         },
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
-          "data": "2026-12-02"
-        },
-        {
-          "nazwa": "Associated Press",
-          "url": "https://apnews.com/article/china-space-weapon-test-pentagon-trump-80d82579181b38883e91b1d1ccf3b3fa",
-          "data": "2026-12-02"
+          "url": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+          "data": "2026-12-04"
         }
       ]
     },
@@ -306,20 +316,20 @@
       "nazwa": "UE",
       "grupa": "temat",
       "opis": "Unia Europejska: Rada, Komisja, obronność, budżet WRF 2028–2034.",
-      "stan": "Ministrowie spraw wewnętrznych UE uzgodnili 3.12 ograniczenie wiz dla rosyjskich turystów do minimum.",
+      "stan": "Komisja Europejska wypłaciła 4.12 Ukrainie 1,79 mld euro z wojskowej części pożyczki o wartości 90 mld euro, m.in. na systemy SAMP/T NG i Piorun.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
-          "data": "2026-12-03"
+          "nazwa": "Komisja Europejska",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+          "data": "2026-12-04"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/eu-agrees-on-8-steps-to-choke-off-schengen-visas-for-russians/",
-          "data": "2026-12-03"
+          "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "onz",
@@ -357,20 +367,20 @@
       "nazwa": "Niemcy",
       "grupa": "miejsce",
       "opis": "Polityka Niemiec: rząd, koalicja, wybory, obronność.",
-      "stan": "Niemcy wezwały 3.12 ambasadora Rosji po upadku rosyjskiego drona w pobliżu ambasady Niemiec w Kijowie.",
+      "stan": "Minister obrony Boris Pistorius zapowiedział 3.12 jak najszybsze przekazanie Ukrainie pocisków IRIS-T SLM po uszkodzeniu ambasady Niemiec w Kijowie.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/03/german-defence-minister-warns-putin-after-drone-strike-near-kyiv-embassy",
-          "data": "2026-12-03"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+          "data": "2026-12-04"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/provocative-german-defense-minister-rebukes-putin-in-russian-over-damaged-kyiv-embassy/",
-          "data": "2026-12-03"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/germany-will-send-ukraine-more-iris-t-air-defense-missiles-after-a-russian-drone-came-down-near-its-embassy-in-kyiv",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "czechy",
@@ -427,20 +437,20 @@
       "nazwa": "Litwa",
       "grupa": "miejsce",
       "opis": "Polityka Litwy i bezpieczeństwo przesmyku suwalskiego.",
-      "stan": "Prezydent Nausėda zapowiedział 1.12 wysłanie dodatkowych jednostek wojskowych na granicę z obwodem królewieckim.",
+      "stan": "Minister obrony Robertas Kaunas poinformował 3.12 o zawieszeniu wysyłania dodatkowych żołnierzy na granicę z obwodem królewieckim.",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/",
-          "data": "2026-12-02"
+          "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/",
+          "data": "2026-12-04"
         },
         {
           "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/02/lithuania-sends-troops-to-its-border-with-russia-s-kaliningrad-exclave-citing-russian-provocations-and-threats",
-          "data": "2026-12-02"
+          "url": "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-02"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "lotwa",
@@ -492,60 +502,65 @@
       "nazwa": "Nordyckie",
       "grupa": "miejsce",
       "opis": "Szwecja, Finlandia, Norwegia, Dania, Islandia.",
-      "stan": "Szwedzki parlament zatwierdził 30.11 Ulfa Kristerssona na drugą kadencję premiera mniejszościowego rządu centroprawicowego.",
+      "stan": "Według analizy Reutersa (4.12) Rosja rozbudowuje pięć obiektów wojskowych w pobliżu granic Finlandii i Norwegii.",
       "stan_zrodla": [
         {
-          "nazwa": "Riksdag",
-          "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
-          "data": "2026-11-30"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/business/aerospace-defense/russia-expands-military-sites-near-finland-tensions-with-europe-mount-2026-12-04/",
+          "data": "2026-12-04"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister",
-          "data": "2026-11-30"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/satellite-images-show-expansion-of-russian-military-facilities-near-finnish-border-reuters-reports/",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/russia-expands-military-infrastructure-near-the-borders-with-finland-and-norway-with-signs-of-construction-at-five-sites",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-11-30"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "francja",
       "nazwa": "Francja",
       "grupa": "miejsce",
       "opis": "Polityka Francji: rząd, budżet, stanowisko w UE.",
-      "stan": "Rosyjskie MSZ wezwało 3.12 ambasadora Francji w sprawie sfałszowanego zapisu rozmowy Macrona z Burnhamem.",
+      "stan": "Francja wezwała 4.12 rosyjskiego chargé d'affaires w sprawie sfałszowanego zapisu rozmowy Macrona z Burnhamem; Paryż i Londyn wydały wspólne oświadczenie.",
       "stan_zrodla": [
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
-          "data": "2026-12-03"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
+          "data": "2026-12-04"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
-          "data": "2026-12-03"
+          "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "wielka-brytania",
       "nazwa": "WielkaBrytania",
       "grupa": "miejsce",
       "opis": "Polityka Wielkiej Brytanii i jej bezpieczeństwo.",
-      "stan": "Rosyjskie MSZ wezwało 3.12 ambasadora Wielkiej Brytanii; Londyn uznał zapis rozmowy Burnhama z Macronem za fabrykację.",
+      "stan": "Downing Street i Pałac Elizejski uznały 4.12 zapis rzekomej rozmowy Burnhama z Macronem za dezinformację i wezwały Rosję do poważnych rozmów pokojowych.",
       "stan_zrodla": [
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
-          "data": "2026-12-03"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
+          "data": "2026-12-04"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
-          "data": "2026-12-03"
+          "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
+          "data": "2026-12-04"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-04"
     },
     {
       "id": "rumunia",
@@ -592,13 +607,23 @@
       "nazwa": "Wybory",
       "grupa": "temat",
       "opis": "Wybory w Europie i na świecie; wyniki wstępne odróżniane od oficjalnych.",
-      "stan": "Według Reutersa Gadi Eisenkot wrócił 3.12 na drogę do utworzenia rządu w Izraelu; termin mija 6.12.",
-      "stan_data": "2026-12-03",
+      "stan": "Gadi Eisenkot zapowiedział 4.12 przedstawienie nowego rządu Izraela w przyszłym tygodniu.",
+      "stan_data": "2026-12-04",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters",
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
           "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag-2026-12-03/",
           "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
+          "data": "2026-12-04"
         }
       ]
     },

@@ -1110,6 +1110,27 @@
       "lon": 51.82,
       "lat": 55.64,
       "kraj": "rosja"
+    },
+    {
+      "id": "lugano",
+      "nazwa": "Lugano",
+      "lon": 8.95,
+      "lat": 46.0,
+      "kraj": "Szwajcaria"
+    },
+    {
+      "id": "sarow",
+      "nazwa": "Sarów",
+      "lon": 43.33,
+      "lat": 54.93,
+      "kraj": "rosja"
+    },
+    {
+      "id": "pietrozawodsk",
+      "nazwa": "Pietrozawodsk (Karelia)",
+      "lon": 34.35,
+      "lat": 61.78,
+      "kraj": "rosja"
     }
   ]
 }

@@ -8,8 +8,13 @@
       "kraj": [
         "usa"
       ],
-      "zweryfikowano": "2026-11-26",
+      "zweryfikowano": "2026-12-05",
       "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
+          "data": "2026-12-04"
+        },
         {
           "nazwa": "CNBC",
           "url": "https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html",
@@ -19,11 +24,6 @@
           "nazwa": "Meduza",
           "url": "https://meduza.io/en/news/2026/11/20/trump-says-putin-launched-a-couple-of-small-missiles-into-poland-by-accident-a-couple-of-little-missiles",
           "data": "2026-11-20"
-        },
-        {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/china/trump-says-after-talks-with-xi-putin-deal-limiting-nuclear-weapons-will-be-hard-2026-11-19/",
-          "data": "2026-11-19"
         }
       ]
     },
@@ -34,8 +34,13 @@
       "kraj": [
         "ukraina"
       ],
-      "zweryfikowano": "2026-11-28",
+      "zweryfikowano": "2026-12-05",
       "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/",
+          "data": "2026-12-05"
+        },
         {
           "nazwa": "Kyiv Independent",
           "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/",
@@ -45,11 +50,6 @@
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-",
           "data": "2026-11-28"
-        },
-        {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/20/what-does-it-mean-zelenskyy-asks-us-to-clarify-article-5-like-guarantee",
-          "data": "2026-11-20"
         }
       ]
     },
@@ -476,8 +476,13 @@
       "kraj": [
         "rosja"
       ],
-      "zweryfikowano": "2026-10-31",
+      "zweryfikowano": "2026-12-05",
       "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/kremlin-says-foreign-minister-lavrov-will-lead-russia-s-delegation-to-the-g20-summit-in-miami-the-u-s-had-invited-putin",
+          "data": "2026-12-04"
+        },
         {
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/2026/10/31/a-lot-of-lies-kaja-kallas-criticises-russian-fm-lavrov-following-g20-meetings",
@@ -759,8 +764,13 @@
       "kraj": [
         "rosja"
       ],
-      "zweryfikowano": "2026-11-25",
+      "zweryfikowano": "2026-12-05",
       "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/",
+          "data": "2026-12-05"
+        },
         {
           "nazwa": "Meduza",
           "url": "https://meduza.io/en/news/2026/11/25/kremlin-dismisses-meduza-s-estimate-of-720-000-russian-war-dead-tells-public-to-trust-defense-ministry-numbers",
@@ -1068,8 +1078,13 @@
       "kraj": [
         "ue"
       ],
-      "zweryfikowano": "2026-11-13",
+      "zweryfikowano": "2026-12-05",
       "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+          "data": "2026-12-05"
+        },
         {
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/2026/11/13/kallas-says-russians-dont-want-me-as-eu-envoy-for-peace-talks",
@@ -2701,6 +2716,23 @@
         "Howard Lutnick",
         "Howarda Lutnicka",
         "Lutnicka"
+      ]
+    },
+    {
+      "id": "adama-barrow",
+      "imie": "Adama Barrow",
+      "funkcja": "Prezydent Gambii.",
+      "kraj": [
+        "afryka"
+      ],
+      "panstwo": "Gambia",
+      "zweryfikowano": "2026-12-05",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (za The Star)",
+          "url": "https://www.thestar.com.my/news/world/2026/12/01/gambia039s-barrow-security-guard-turned-president-seeks-third-term",
+          "data": "2026-12-01"
+        }
       ]
     }
   ]

@@ -666,6 +666,18 @@
       "nazwa": "Agencja Projektowania Społecznego",
       "pelna": "Agencja Projektowania Społecznego (Social Design Agency)",
       "definicja": "Rosyjska firma związana z administracją prezydenta, objęta sankcjami UE i USA za prowadzenie kampanii dezinformacyjnych w Europie."
+    },
+    {
+      "id": "g20",
+      "nazwa": "G20",
+      "pelna": "Grupa Dwudziestu",
+      "definicja": "Forum 19 największych gospodarek świata oraz Unii Europejskiej i Unii Afrykańskiej; co roku odbywa się szczyt przywódców pod przewodnictwem kolejnego państwa (w 2026 r. – USA)."
+    },
+    {
+      "id": "f-16",
+      "nazwa": "F-16",
+      "pelna": "F-16 Fighting Falcon",
+      "definicja": "Amerykański wielozadaniowy samolot myśliwski produkowany przez koncern Lockheed Martin; używa go m.in. lotnictwo USA i Polski."
     }
   ]
 }

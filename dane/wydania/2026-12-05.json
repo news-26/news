@@ -1,0 +1,488 @@
+{
+  "nr": 78,
+  "data": "2026-12-05",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Według władz ukraińskich w rosyjskich atakach pociskami i dronami **zginęło w ciągu doby co najmniej osiem osób**, w tym dwie w Kijowie. Wysoka przedstawiciel UE {{o:kaja-kallas|Kaja Kallas}} uznała, że ataki mogą być zbrodniami wojennymi.",
+    "Prezydent USA {{o:donald-trump|Donald Trump}} powiedział, że **o zestrzeliwaniu rosyjskich rakiet nad Ukrainą zdecydują Polska i Ukraina**. Rzecznik Kremla zapowiedział 3 grudnia, że Rosja odpowie na to „symetrycznymi działaniami”.",
+    "**Amerykański myśliwiec F-16 spadł nad Cieśniną Ormuz.** Pilota uratowano, a przyczynę katastrofy bada dowództwo USA.",
+    "Na szczyt G20 w Miami **zamiast Władimira Putina pojedzie minister spraw zagranicznych Rosji {{o:siergiej-lawrow|Siergiej Ławrow}}**.",
+    "Ukraińskie drony **trafiły zakłady materiałów wybuchowych w Dzierżyńsku**. Według Meduzy zakłady produkują składniki amunicji i głowic rakiet."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-05",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "kijow",
+      "krotko": "Rosyjski atak: co najmniej 8 zabitych",
+      "tekst": "Według władz ukraińskich w rosyjskich atakach pociskami balistycznymi, manewrującymi i dronami **zginęło w ciągu doby do 5.12 co najmniej osiem osób**, w tym dwie w kijowskiej dzielnicy Dniprowskiej. Wysoka przedstawiciel UE {{o:kaja-kallas|Kaja Kallas}} oświadczyła 5.12, że ataki na cele cywilne mogą być zbrodniami wojennymi.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-12-04",
+      "tagi": [
+        "rosja",
+        "ukraina"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "dzierzynsk",
+      "krotko": "Drony trafiły zakłady im. Swierdłowa",
+      "tekst": "Sztab Generalny Sił Zbrojnych Ukrainy potwierdził 5.12, że w nocy na 4.12 **ukraińskie drony trafiły zakłady im. Swierdłowa w Dzierżyńsku** w obwodzie niżnonowogrodzkim. Według Meduzy to jedyny w Rosji producent materiałów wybuchowych – heksogenu i oktogenu – do amunicji i głowic rakiet; drony uderzyły też w arsenał rosyjskiego Ministerstwa Obrony w Juganiecu.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-strikes-key-russian-explosives-factory-ammunition-depot-general-staff-confirms-2/",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "polska",
+      "data": "2026-12-04",
+      "tagi": [
+        "obronnosc-polski",
+        "usa",
+        "rosja"
+      ],
+      "tekst": "Prezydent USA {{o:donald-trump|Donald Trump}} powiedział 4.12 telewizji NewsNation, że **o zestrzeliwaniu rosyjskich rakiet nad Ukrainą zdecydują Polska i Ukraina**. Polska zabiega w NATO o zgodę na niszczenie rosyjskich rakiet i dronów lecących w jej stronę, zanim przekroczą granicę Ukrainy z Polską. Rzecznik Kremla {{o:dmitrij-pieskow|Dmitrij Pieskow}} nazwał 3.12 ten pomysł krokiem konfrontacyjnym i zapowiedział „symetryczne działania”.",
+      "zrodla": [
+        {
+          "nazwa": "Rzeczpospolita",
+          "url": "https://www.rp.pl/konflikty-zbrojne/art45591001-polska-chce-strzelac-do-rosyjskich-rakiet-nad-ukraina-trump-decyzja-kijowa-i-warszawy",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
+          "data": "2026-12-04"
+        }
+      ],
+      "etap": "PROPOZYCJA"
+    },
+    {
+      "id": "z4",
+      "blok": "swiat",
+      "data": "2026-12-04",
+      "tagi": [
+        "rosja",
+        "usa"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "tekst": "Kreml potwierdził 4.12, że **na szczycie {{p:g20|G20}} w Miami (14–15.12) Rosję będzie reprezentował minister spraw zagranicznych {{o:siergiej-lawrow|Siergiej Ławrow}}**, a nie zaproszony przez USA prezydent {{o:wladimir-putin|Władimir Putin}}. Według Kyiv Independent Ukraina nie dostała zaproszenia na szczyt, choć prezydent {{o:wolodymyr-zelenski|Wołodymyr Zełenski}} deklarował wcześniej gotowość spotkania z Putinem w Miami.",
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/kremlin-says-foreign-minister-lavrov-will-lead-russia-s-delegation-to-the-g20-summit-in-miami-the-u-s-had-invited-putin",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "swiat",
+      "data": "2026-12-04",
+      "tagi": [
+        "iran",
+        "usa"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "ciesnina-ormuz",
+      "krotko": "Amerykański F-16 spadł nad Ormuzem",
+      "tekst": "**Amerykański myśliwiec {{p:f-16|F-16}} spadł 4.12 nad Cieśniną {{p:ormuz|Ormuz}}**; pilot katapultował się u wybrzeży Omanu i został uratowany z pomocą bezzałogowej łodzi. Dowództwo Centralne USA ({{p:centcom|CENTCOM}}) podało, że przyczyna jest badana. Relacje irańskie są sprzeczne: według Reutersa siły zbrojne Iranu twierdzą, że samolot omyłkowo zestrzelił inny amerykański F-16, a agencja Mehr wycofała informację o zestrzeleniu przez irańską obronę przeciwlotniczą.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (za WSJ, newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/business/aerospace-defense/irans-military-blames-friendly-fire-us-f-16-crash-mehr-retracts-claim-iran-2026-12-05/",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/",
+          "data": "2026-12-04"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "swiat",
+      "data": "2026-12-05",
+      "tagi": [
+        "afryka",
+        "wybory"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "bandzul",
+      "krotko": "Wybory prezydenckie w Gambii",
+      "tekst": "Gambijczycy **wybierali 5.12 prezydenta**; urzędujący prezydent {{o:adama-barrow|Adama Barrow}} ubiega się o trzecią kadencję w głosowaniu jednoturowym. Według Reutersa z Gambii pochodzi niemal co piąty migrant docierający na Wyspy Kanaryjskie, a wyborcy oczekują od zwycięzcy nowych miejsc pracy.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/africa/gambias-would-be-migrants-hope-next-president-can-create-jobs-home-2026-12-03/",
+          "data": "2026-12-03"
+        },
+        {
+          "nazwa": "Reuters (za The Star)",
+          "url": "https://www.thestar.com.my/news/world/2026/12/01/gambia039s-barrow-security-guard-turned-president-seeks-third-term",
+          "data": "2026-12-01"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
+          "data": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "Meduza: zdjęcia satelitarne pokazują rosyjskie budowy przy granicach Estonii i Finlandii, ale nie dowodzą planów ataku",
+      "autor": "Meduza (zespół Razbor), 4.12.2026",
+      "tekst": "Redakcja zestawia ustalenia anonimowego konta wywiadu otwartoźródłowego Shells and Steel, które na zdjęciach Sentinel wskazało nowe drogi w zachodniej części obwodu leningradzkiego, wykarczowany plac na lotnisku Smurawjewo koło Gdowa i umocnione brzegi Narwy, z ustaleniami Reutersa o pięciu obiektach przy granicy z Finlandią. Ocenia, że taka infrastruktura może służyć zarówno natarciu, jak i obronie, a zdjęcia są słabej jakości. Zwraca uwagę, że większość wojsk z tego rejonu walczy w Ukrainie i nie widać dużego przerzutu sił, który byłby wyraźniejszym sygnałem zamiarów ofensywnych.",
+      "dla_polski": "Rozbudowa rosyjskiej infrastruktury wojskowej przy granicach państw bałtyckich i Finlandii dotyczy całej wschodniej flanki NATO; według autorów kluczowym wskaźnikiem zagrożenia będzie przerzut wojsk po zakończeniu walk w Ukrainie.",
+      "tagi": [
+        "rosja",
+        "estonia",
+        "nordyckie"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "tytul": "Kyiv Independent: Rosja szkoli dzieci w obsłudze dronów, także na okupowanych terenach Ukrainy",
+      "autor": "Tania Myronyshena, Kyiv Independent, 5.12.2026",
+      "tekst": "Autorka opisuje, że w 2026 r. na polecenie Władimira Putina obniżono minimalny wiek uczestników rosyjskich zawodów dronowych z 10 do 7 lat, a wytyczne rosyjskiego Ministerstwa Edukacji zakładają ponad 4800 szkolnych klubów dronowych do 2030 r. Przywołuje misję ekspertów {{p:obwe|OBWE}} z lipca 2026 r., która uznała, że polityka Rosji wobec dzieci na terenach okupowanych narusza prawo humanitarne i może być zbrodnią przeciwko ludzkości. Cytowani eksperci ukraińskich organizacji praw człowieka uważają, że przygotowywanie tych dzieci do służby w rosyjskim wojsku łamie obowiązki państwa okupującego.",
+      "dla_polski": "Militaryzacja dzieci na okupowanych terenach wydłuża perspektywę konfliktu przy granicy UE i NATO; sprawa może trafić do instytucji, w których Polska wspiera rozliczanie rosyjskich zbrodni.",
+      "tagi": [
+        "rosja",
+        "ukraina"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-is-expanding-military-training-for-children-what-does-it-mean-for-those-in-occupied-ukraine/",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "tytul": "BBC (za Meduzą): po atakach na Most Krymski na Krymie rosną ceny i brakuje prądu",
+      "autor": "Rosyjska sekcja BBC News, 4.12.2026 (za Meduzą)",
+      "tekst": "Reporterzy opisują skutki uszkodzenia przez Ukrainę w połowie listopada przęsła Mostu Krymskiego, po którym wstrzymano ruch drogowy. Według Rosstatu litr benzyny na Krymie kosztował pod koniec listopada 116 rubli wobec ok. 74 rubli średnio w Rosji, a inflacja na półwyspie jest dwukrotnie wyższa niż w całym kraju. Mieszkańcy mówią o przerwach w dostawach prądu, wody i ogrzewania; część z nich szykuje się na zimę z generatorami i zapasami.",
+      "dla_polski": "Odcięcie Krymu od lądowego zaopatrzenia osłabia rosyjskie zaplecze na południu frontu, co wpływa na sytuację militarną Ukrainy i pozycję negocjacyjną Kijowa, wspieranego przez Polskę.",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/04/crimeans-tell-the-bbc-how-life-has-changed-since-ukraine-s-strikes-on-the-crimean-bridge",
+          "data": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-06",
+      "tekst": "6.12: Izrael – mija termin na utworzenie rządu przez Gadiego Eisenkota (możliwe przedłużenie o 14 dni).",
+      "tagi": [
+        "inne"
+      ],
+      "poza_kalendarium": "Termin proceduralny, nie spotkanie ani wybory."
+    },
+    {
+      "data": "2026-12-14",
+      "tekst": "14–15.12: Miami – szczyt przywódców G20 pod przewodnictwem USA; Rosję reprezentuje minister spraw zagranicznych Siergiej Ławrow.",
+      "tagi": [
+        "usa"
+      ]
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-17",
+      "tekst": "Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE 2028–2034",
+      "tagi": [
+        "ue"
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Prezydentura zawiedzionych nadziei: załamanie zaufania do Nicușora Dana",
+        "autor": "Kamil Całus",
+        "data": "2026-12-04",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-04/prezydentura-zawiedzionych-nadziei-zalamanie-zaufania-do-nicusora"
+      },
+      {
+        "tytul": "Rozrost Lewiatana. Nowe uprawnienia Federalnej Służby Bezpieczeństwa FR",
+        "autor": "Mateusz Goliszewski",
+        "data": "2026-12-03",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-03/rozrost-lewiatana-nowe-uprawnienia-federalnej-sluzby-bezpieczenstwa"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina, USA i Europa: według Kyiv Independent przedstawiciele UE, NATO i doradcy bezpieczeństwa narodowego państw E5 (Francja, Niemcy, Włochy, Polska, Wielka Brytania) spotkali się 4.12 online z ukraińskimi negocjatorami oraz wysłannikami USA Steve’em Witkoffem i Jaredem Kushnerem i wezwali Rosję do wyznaczenia daty rozmów pokojowych.",
+      "sprawdzono": [
+        "Kyiv Independent 5.12 – jedno źródło z poziomu 2",
+        "Kyiv Post 5.12 – poziom 3",
+        "Strona główna Meduzy 5.12: brak wzmianki",
+        "Kanał RSS Euronews 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "Iran: według Euronews i Al Jazeery minister spraw zagranicznych Iranu Abbas Arakczi powiedział 5.12 na Forum Doha, że Iran jest gotów zakończyć wojnę z USA w drodze negocjacji, ale przeszkodą jest brak zaufania; według nagłówka Reutersa podobną gotowość zadeklarował 4.12 prezydent Masud Pezeszkian.",
+      "sprawdzono": [
+        "Euronews 5.12 – jedno źródło z poziomu 2",
+        "Al Jazeera 5.12 – poziom 3",
+        "Newsletter Reuters Iran Briefing 5.12 – tylko nagłówek o wypowiedzi prezydenta"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "Arabia Saudyjska i Jemen: według Al Jazeery koalicja pod wodzą Arabii Saudyjskiej zapowiedziała 5.12 „zdecydowaną odpowiedź” i zbombardowała Sanę po kolejnych atakach Huti na Rijad; według nagłówka Reutersa Arabia Saudyjska zniszczyła 4.12 pocisk balistyczny wystrzelony w kierunku Rijadu.",
+      "sprawdzono": [
+        "Al Jazeera 5.12 – poziom 3",
+        "Newsletter Reuters Iran Briefing 5.12 – tylko nagłówek",
+        "Kanał RSS Euronews 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "tekst": "Francja: według Kyiv Independent minister spraw zagranicznych Francji Jean-Noël Barrot ogłosił, że Francja wyda w 2027 r. o połowę mniej wiz turystycznych obywatelom Rosji i zaostrzy kontrolę przemieszczania się rosyjskich dyplomatów w strefie Schengen; plan opisywała już 3.12 Europejska Prawda.",
+      "sprawdzono": [
+        "Kyiv Independent 5.12 – jedno źródło z poziomu 2",
+        "Europejska Prawda 3.12 – poziom 3, bez nazwiska ministra",
+        "Wyszukiwarka (francuskie zapytanie) 5.12: brak komunikatu MSZ Francji"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "Liban: według nagłówka Reutersa zwolennicy Hezbollahu protestowali 4.12 w całym Libanie w ogłoszonym przez tę organizację „dniu gniewu” przeciw rządowi.",
+      "sprawdzono": [
+        "Newsletter Reuters Iran Briefing 5.12 – tylko nagłówek",
+        "Al Jazeera, strona działu 5.12: brak wzmianki",
+        "Kanał RSS Euronews 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n6",
+      "prog": "dokumentacja",
+      "tekst": "Rosja: według Polsat News (za The Moscow Times) Władimir Putin zatwierdził strategię rozwoju rosyjskiej Arktyki do 2050 r.",
+      "sprawdzono": [
+        "Polsat News 5.12 – poziom 3",
+        "Strona główna Meduzy 5.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n7",
+      "prog": "dokumentacja",
+      "tekst": "Pakistan: według Euronews i Al Jazeery napastnicy zabili 5.12 co najmniej pięć osób i wzięli zakładników w kopalni miedzi i złota zarządzanej przez kanadyjską firmę w prowincji Beludżystan.",
+      "sprawdzono": [
+        "Euronews 5.12 – jedno źródło z poziomu 2",
+        "Al Jazeera 5.12 – poziom 3",
+        "Newsletter Reuters Weekend Briefing 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n8",
+      "prog": "dokumentacja",
+      "tekst": "Wenezuela: według Al Jazeery (za Reutersem) zwolennicy rządu obrzucili 5.12 kamieniami i butelkami konwój liderki opozycji Maríi Coriny Machado w stanie Portuguesa; nikt nie został ranny.",
+      "sprawdzono": [
+        "Al Jazeera 5.12 – poziom 3 (za Reutersem)",
+        "Kanał RSS Euronews 5.12: brak wzmianki",
+        "Newsletter Reuters Weekend Briefing 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n9",
+      "prog": "dokumentacja",
+      "tekst": "Polski przemysł zbrojeniowy: według serwisu xyz.pl (za PAP) 4.12 w Warszawie podpisano umowy wykonawcze na zestawy przeciwlotnicze {{p:piorun|Piorun}} produkcji Mesko dla Litwy i Holandii, finansowane z programu {{p:safe|SAFE}}.",
+      "sprawdzono": [
+        "xyz.pl 4.12 – przedruk PAP, poziom 4",
+        "Wyszukiwarka 5.12: komunikaty Agencji Uzbrojenia i PGZ tylko o aneksie z 23.11",
+        "Defence24 – zapowiedź umowy z Holandią, bez daty 4.12"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-04#n1",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Apelu państw nordyckich i bałtyckich, Niemiec i Polski do Ukrainy w sprawie ataków na Bałtyku nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Meduza 4.12 – wypowiedź Estonii o blokadzie dostępu Rosji do Bałtyku, bez wzmianki o apelu",
+        "Kanał RSS Kyiv Independent 5.12: brak wzmianki",
+        "Kanał RSS Euronews 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-04#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Śmierci syryjskich oficerów w Arabii Saudyjskiej nie potwierdziło źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newsletter Reuters Iran Briefing 5.12: brak wzmianki",
+        "Al Jazeera 5.12 (ataki Huti na Arabię Saudyjską): brak wzmianki",
+        "Kanał RSS Euronews 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-04#n3",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Liczby ofiar zamieszek w Papui nie potwierdziło drugie źródło; newsletter Reutersa podaje inną liczbę zabitych w innym zdarzeniu.",
+      "sprawdzono": [
+        "Newsletter Reuters Weekend Briefing 5.12 – wzmianka o sześciu zabitych po podpaleniach",
+        "Al Jazeera, strona działu 5.12: brak wzmianki",
+        "Kanał RSS Euronews 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-04#n4",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z2"
+    },
+    {
+      "dotyczy": "2026-12-04#n5",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Poza nagłówkiem Reutersa brak tekstu źródła z poziomów 1–2 o poparciu zwolenników Muktady as-Sadra dla reformatorskiego polityka.",
+      "sprawdzono": [
+        "Newsletter Reuters Iran Briefing 5.12 – tylko nagłówek",
+        "Al Jazeera, strona działu 5.12: brak wzmianki",
+        "Kanał RSS Euronews 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-04#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Powrotu Edmunda Gonzáleza do Wenezueli nie potwierdził tekst drugiego źródła z poziomów 1–2; Al Jazeera podaje go tylko w podpisie zdjęcia.",
+      "sprawdzono": [
+        "Al Jazeera 5.12 – podpis zdjęcia (poziom 3)",
+        "Kanał RSS Euronews 5.12: brak wzmianki",
+        "Newsletter Reuters Weekend Briefing 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-04#n7",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Doniesień Bloomberga o kontaktach europejskich urzędników z Putinem przez Romana Abramowicza nie potwierdziło drugie źródło.",
+      "sprawdzono": [
+        "Kanał RSS Kyiv Independent 5.12: brak wzmianki",
+        "Kanał RSS Euronews 5.12: brak wzmianki",
+        "Newsletter Reuters Weekend Briefing 5.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-04#n8",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Tekstu Reutersa z wypowiedzią gen. Carstena Breuera nie udało się odczytać, a inne źródła z poziomów 1–2 jej nie podają.",
+      "sprawdzono": [
+        "Kanał RSS Euronews 5.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 5.12: brak wzmianki",
+        "Newsletter Reuters Weekend Briefing 5.12: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Pioruny dla Litwy i Holandii – komunikat MON, Agencji Uzbrojenia lub PGZ o umowach z 4.12",
+    "Gambia – wyniki wyborów prezydenckich z 5.12 (komisja wyborcza, Reuters)",
+    "Wenezuela – powrót Edmunda Gonzáleza (drugie źródło)",
+    "Izrael – czy Eisenkot przedstawi rząd albo poprosi o przedłużenie terminu 6.12",
+    "Spotkanie E5, UE, NATO, Ukrainy i USA z 4.12 – drugie źródło i data rozmów z Rosją",
+    "Francja – komunikat MSZ o ograniczeniu wiz dla Rosjan",
+    "Arabia Saudyjska i Huti – ataki na Rijad i odpowiedź koalicji (agencje)",
+    "USA – głosowanie Senatu nad Ukraine Support Act (7.12)",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, strona główna w obu adresach i wersja angielska) zwróciły pustą stronę. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 5.12. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, ABW, Prokuratury Krajowej i Agencji Uzbrojenia z 4–5.12 wyszukiwarka nie zwróciła."
+}

@@ -1131,6 +1131,20 @@
       "lon": 34.35,
       "lat": 61.78,
       "kraj": "rosja"
+    },
+    {
+      "id": "dzierzynsk",
+      "nazwa": "Dzierżyńsk",
+      "lon": 43.46,
+      "lat": 56.24,
+      "kraj": "rosja"
+    },
+    {
+      "id": "bandzul",
+      "nazwa": "Bandżul",
+      "lon": -16.58,
+      "lat": 13.45,
+      "kraj": "Gambia"
     }
   ]
 }

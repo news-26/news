@@ -678,6 +678,24 @@
       "nazwa": "F-16",
       "pelna": "F-16 Fighting Falcon",
       "definicja": "Amerykański wielozadaniowy samolot myśliwski produkowany przez koncern Lockheed Martin; używa go m.in. lotnictwo USA i Polski."
+    },
+    {
+      "id": "il-20",
+      "nazwa": "Ił-20",
+      "pelna": "Iljuszyn Ił-20 (w wersji Ił-20M)",
+      "definicja": "Rosyjski czterosilnikowy samolot rozpoznania radioelektronicznego, zbudowany na bazie samolotu pasażerskiego Ił-18; regularnie latają nim nad Bałtykiem w pobliżu granic państw NATO."
+    },
+    {
+      "id": "cia",
+      "nazwa": "CIA",
+      "pelna": "Central Intelligence Agency (Centralna Agencja Wywiadowcza)",
+      "definicja": "Wywiad zagraniczny Stanów Zjednoczonych, podlegający dyrektorowi wywiadu narodowego i prezydentowi USA."
+    },
+    {
+      "id": "hamas",
+      "nazwa": "Hamas",
+      "pelna": "Islamski Ruch Oporu (Harakat al-Mukawama al-Islamijja)",
+      "definicja": "Palestyńskie ugrupowanie islamistyczne, które od 2007 r. rządziło Strefą Gazy; jego zbrojne skrzydło to Brygady Izz ad-Dina al-Kassama. Atak Hamasu na Izrael 7.10.2023 r. rozpoczął wojnę w Strefie Gazy."
     }
   ]
 }

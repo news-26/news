@@ -34,8 +34,13 @@
       "kraj": [
         "ukraina"
       ],
-      "zweryfikowano": "2026-12-05",
+      "zweryfikowano": "2026-12-06",
       "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
+          "data": "2026-12-06"
+        },
         {
           "nazwa": "Kyiv Independent",
           "url": "https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/",
@@ -45,11 +50,6 @@
           "nazwa": "Kyiv Independent",
           "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/",
           "data": "2026-11-27"
-        },
-        {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-",
-          "data": "2026-11-28"
         }
       ]
     },
@@ -60,8 +60,13 @@
       "kraj": [
         "rosja"
       ],
-      "zweryfikowano": "2026-11-28",
+      "zweryfikowano": "2026-12-06",
       "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/",
+          "data": "2026-12-06"
+        },
         {
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine",
@@ -198,8 +203,13 @@
       "kraj": [
         "obronnosc-polski"
       ],
-      "zweryfikowano": "2026-12-02",
+      "zweryfikowano": "2026-12-06",
       "zrodla": [
+        {
+          "nazwa": "Rzeczpospolita",
+          "url": "https://www.rp.pl/wojsko/art45594651-akcja-nad-baltykiem-polskie-mysliwce-przechwycily-rosyjski-samolot-rozpoznawczy",
+          "data": "2026-12-06"
+        },
         {
           "nazwa": "PAP (za Gość Niedzielny)",
           "url": "https://www.gosc.pl/doc/9984164.Polskie-mysliwce-przechwycily-nad-Baltykiem-kolejny-rosyjski",
@@ -1589,8 +1599,13 @@
         "inne"
       ],
       "panstwo": "Izrael",
-      "zweryfikowano": "2026-10-25",
+      "zweryfikowano": "2026-12-06",
       "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+          "data": "2026-12-06"
+        },
         {
           "nazwa": "France 24",
           "url": "https://www.france24.com/en/middle-east/20261024-israeli-forces-displace-1-200-palestinians-in-hebron-after-deadly-attack-on-soldiers",
@@ -1852,8 +1867,13 @@
         "inne"
       ],
       "panstwo": "Izrael",
-      "zweryfikowano": "2026-11-04",
+      "zweryfikowano": "2026-12-06",
       "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "data": "2026-12-06"
+        },
         {
           "nazwa": "Associated Press (newsletter)",
           "url": "https://apnews.com/article/israel-election-netanyahu-57aefc6424da937ad2842f6d762631ae",
@@ -1874,8 +1894,13 @@
         "inne"
       ],
       "panstwo": "Izrael",
-      "zweryfikowano": "2026-12-04",
+      "zweryfikowano": "2026-12-06",
       "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "data": "2026-12-06"
+        },
         {
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
@@ -2482,8 +2507,13 @@
         "inne"
       ],
       "panstwo": "Izrael",
-      "zweryfikowano": "2026-11-29",
+      "zweryfikowano": "2026-12-06",
       "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "data": "2026-12-06"
+        },
         {
           "nazwa": "Associated Press (newsletter)",
           "url": "https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb",
@@ -2732,6 +2762,120 @@
           "nazwa": "Reuters (za The Star)",
           "url": "https://www.thestar.com.my/news/world/2026/12/01/gambia039s-barrow-security-guard-turned-president-seeks-third-term",
           "data": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "jean-noel-barrot",
+      "imie": "Jean-Noël Barrot",
+      "funkcja": "Minister spraw zagranicznych Francji.",
+      "kraj": [
+        "francja"
+      ],
+      "zweryfikowano": "2026-12-06",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "john-ratcliffe",
+      "imie": "John Ratcliffe",
+      "funkcja": "Dyrektor Centralnej Agencji Wywiadowczej USA (CIA).",
+      "kraj": [
+        "usa"
+      ],
+      "zweryfikowano": "2026-12-06",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "naim-kasem",
+      "imie": "Naim Kasem",
+      "funkcja": "Sekretarz generalny Hezbollahu.",
+      "kraj": [
+        "inne"
+      ],
+      "panstwo": "Liban",
+      "zweryfikowano": "2026-12-06",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government-2026-12-05/",
+          "data": "2026-12-05"
+        }
+      ],
+      "formy": [
+        "Naim Kasem",
+        "Naima Kasema",
+        "Naimowi Kasemowi",
+        "Kasem",
+        "Kasema"
+      ]
+    },
+    {
+      "id": "joseph-aoun",
+      "imie": "Joseph Aoun",
+      "funkcja": "Prezydent Libanu.",
+      "kraj": [
+        "inne"
+      ],
+      "panstwo": "Liban",
+      "zweryfikowano": "2026-12-06",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/lebanons-aoun-urges-de-escalation-after-days-protests-by-hezbollah-supporters-2026-12-06/",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "blaise-metreweli",
+      "imie": "Blaise Metreweli",
+      "funkcja": "Szefowa brytyjskiego wywiadu zagranicznego MI6.",
+      "kraj": [
+        "wielka-brytania"
+      ],
+      "zweryfikowano": "2026-12-06",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+          "data": "2026-12-06"
         }
       ]
     }

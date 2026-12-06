@@ -1145,6 +1145,27 @@
       "lon": -16.58,
       "lat": 13.45,
       "kraj": "Gambia"
+    },
+    {
+      "id": "ustka",
+      "nazwa": "Ustka",
+      "lon": 16.86,
+      "lat": 54.58,
+      "kraj": "Polska"
+    },
+    {
+      "id": "miedniki",
+      "nazwa": "Miedniki",
+      "lon": 25.65,
+      "lat": 54.54,
+      "kraj": "litwa"
+    },
+    {
+      "id": "reko-diq",
+      "nazwa": "Reko Diq",
+      "lon": 62.15,
+      "lat": 29.13,
+      "kraj": "Pakistan"
     }
   ]
 }

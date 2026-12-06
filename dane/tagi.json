@@ -6,20 +6,20 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Rosja zaatakowała w nocy na 5.12 Ukrainę pociskami i dronami; zginęło co najmniej osiem osób.",
+      "stan": "Rosyjskie ataki zabiły w ciągu doby do 6.12 pięć osób w obwodzie zaporoskim; w Zaporożu dron uderzył w ludzi przy choince.",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/",
-          "data": "2026-12-05"
+          "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
+          "data": "2026-12-06"
         },
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
-          "data": "2026-12-05"
+          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+          "data": "2026-12-06"
         }
       ],
-      "stan_data": "2026-12-05"
+      "stan_data": "2026-12-06"
     },
     {
       "id": "front",
@@ -66,18 +66,18 @@
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Ukraińskie drony trafiły 4.12 zakłady materiałów wybuchowych w Dzierżyńsku; na szczyt G20 w Miami pojedzie Siergiej Ławrow zamiast Władimira Putina.",
-      "stan_data": "2026-12-05",
+      "stan": "Polskie myśliwce przechwyciły 6.12 rosyjski Ił-20 koło Ustki; dyrektor CIA ocenił, że Rosja nie zakończy wojny tej zimy.",
+      "stan_data": "2026-12-06",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-strikes-key-russian-explosives-factory-ammunition-depot-general-staff-confirms-2/",
-          "data": "2026-12-05"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
+          "data": "2026-12-06"
         },
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
-          "data": "2026-12-04"
+          "nazwa": "Rzeczpospolita",
+          "url": "https://www.rp.pl/wojsko/art45594651-akcja-nad-baltykiem-polskie-mysliwce-przechwycily-rosyjski-samolot-rozpoznawczy",
+          "data": "2026-12-06"
         }
       ]
     },
@@ -86,20 +86,15 @@
       "nazwa": "Królewiec",
       "grupa": "miejsce",
       "opis": "Obwód królewiecki: militaryzacja, tranzyt, napięcia z NATO.",
-      "stan": "Litwa zawiesiła 3.12 wzmacnianie granicy z obwodem; Moskwa nadal powołuje się na sfałszowany zapis o rzekomym planie blokady obwodu.",
+      "stan": "Minister spraw zagranicznych Francji zapewnił 6.12 na Litwie, że Europa nie zamierza blokować obwodu królewieckiego.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/",
-          "data": "2026-12-04"
-        },
-        {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border",
-          "data": "2026-12-04"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says",
+          "data": "2026-12-06"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-06"
     },
     {
       "id": "bialorus",
@@ -176,20 +171,20 @@
       "nazwa": "ObronnośćPolski",
       "grupa": "temat",
       "opis": "Siły zbrojne RP, procedury obrony powietrznej, budżet obronny.",
-      "stan": "Donald Trump powiedział 4.12, że o zestrzeliwaniu rosyjskich rakiet nad Ukrainą zdecydują Polska i Ukraina; Kreml grozi „symetrycznymi działaniami”.",
+      "stan": "Polskie myśliwce przechwyciły 6.12 rosyjski samolot rozpoznawczy Ił-20 ok. 20 km od Ustki; samolot nie naruszył przestrzeni powietrznej RP.",
       "stan_zrodla": [
         {
-          "nazwa": "Rzeczpospolita",
-          "url": "https://www.rp.pl/konflikty-zbrojne/art45591001-polska-chce-strzelac-do-rosyjskich-rakiet-nad-ukraina-trump-decyzja-kijowa-i-warszawy",
-          "data": "2026-12-04"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
+          "data": "2026-12-06"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
-          "data": "2026-12-04"
+          "nazwa": "Rzeczpospolita",
+          "url": "https://www.rp.pl/wojsko/art45594651-akcja-nad-baltykiem-polskie-mysliwce-przechwycily-rosyjski-samolot-rozpoznawczy",
+          "data": "2026-12-06"
         }
       ],
-      "stan_data": "2026-12-05"
+      "stan_data": "2026-12-06"
     },
     {
       "id": "dyplomacja-rp",
@@ -251,18 +246,18 @@
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Donald Trump powiedział 4.12, że o zestrzeliwaniu rosyjskich rakiet nad Ukrainą zdecydują Polska i Ukraina; amerykański F-16 spadł 4.12 nad Cieśniną Ormuz.",
-      "stan_data": "2026-12-05",
+      "stan": "Dyrektor CIA John Ratcliffe ocenił 5.12, że Rosja nie zakończy wojny z Ukrainą tej zimy; szczyt G20 w Miami 14–15.12.",
+      "stan_data": "2026-12-06",
       "stan_zrodla": [
         {
-          "nazwa": "Rzeczpospolita",
-          "url": "https://www.rp.pl/konflikty-zbrojne/art45591001-polska-chce-strzelac-do-rosyjskich-rakiet-nad-ukraina-trump-decyzja-kijowa-i-warszawy",
-          "data": "2026-12-04"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247",
+          "data": "2026-12-05"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
-          "data": "2026-12-04"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/",
+          "data": "2026-12-06"
         }
       ]
     },
@@ -532,20 +527,25 @@
       "nazwa": "Francja",
       "grupa": "miejsce",
       "opis": "Polityka Francji: rząd, budżet, stanowisko w UE.",
-      "stan": "Francja wezwała 4.12 rosyjskiego chargé d'affaires w sprawie sfałszowanego zapisu rozmowy Macrona z Burnhamem; Paryż i Londyn wydały wspólne oświadczenie.",
+      "stan": "Francja wyda w 2027 r. o połowę mniej wiz turystycznych Rosjanom i zaostrzy kontrolę podróży rosyjskich dyplomatów w strefie Schengen.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
-          "data": "2026-12-04"
+          "url": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says",
+          "data": "2026-12-06"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
-          "data": "2026-12-04"
+          "url": "https://kyivindependent.com/france-to-halve-number-of-tourist-visas-for-russians-in-2027-foreign-minister-says/",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027",
+          "data": "2026-12-06"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-06"
     },
     {
       "id": "wielka-brytania",
@@ -672,20 +672,20 @@
       "nazwa": "Inne",
       "grupa": "temat",
       "opis": "Wątki rzadkie, bez osobnego hashtagu.",
-      "stan": "Partia Ludowa wygrała wybory w Hiszpanii, a Sánchez ustąpił z kierownictwa socjalistów; Izrael zgodził się na pilotażowy kontyngent sił stabilizacyjnych w Gazie; ruszył proces Duterte przed MTK.",
+      "stan": "Izrael zabił 6.12 dowódcę zbrojnego skrzydła Hamasu; o północy 6.12 mija termin Eisenkota na utworzenie rządu; Hezbollah zapowiada dalsze protesty w Libanie.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
-          "data": "2026-11-30"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/",
+          "data": "2026-12-06"
         },
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
-          "data": "2026-11-29"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
+          "data": "2026-12-06"
         }
       ],
-      "stan_data": "2026-11-30"
+      "stan_data": "2026-12-06"
     },
     {
       "id": "afryka",

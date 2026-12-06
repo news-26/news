@@ -1,0 +1,544 @@
+{
+  "nr": 79,
+  "data": "2026-12-06",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Polskie myśliwce **przechwyciły nad Bałtykiem rosyjski samolot rozpoznawczy Ił-20** ok. 20 km od Ustki. Według ministra obrony narodowej samolot nie naruszył polskiej przestrzeni powietrznej i odleciał w kierunku Rosji.",
+    "W rosyjskich atakach na obwód zaporoski **zginęło w ciągu doby pięć osób, a 40 zostało rannych**. W Zaporożu dron uderzył w ludzi zebranych przy świątecznej choince.",
+    "Armia izraelska podała, że **zabiła w mieście Gaza dowódcę zbrojnego skrzydła Hamasu Nafeza Sabiha**, choć w Strefie Gazy obowiązuje rozejm.",
+    "Francja **wyda w 2027 r. o połowę mniej wiz turystycznych obywatelom Rosji**. Francuski minister spraw zagranicznych {{o:jean-noel-barrot|Jean-Noël Barrot}} zapewnił według Euronews na Litwie, że Europa nie zamierza blokować obwodu królewieckiego.",
+    "Według AP dyrektor CIA {{o:john-ratcliffe|John Ratcliffe}} ocenił, że **Rosja raczej nie zakończy wojny z Ukrainą tej zimy**."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-06",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "zaporoze",
+      "krotko": "Atak drona na ludzi przy choince",
+      "tekst": "W rosyjskich atakach na obwód zaporoski **zginęło w ciągu doby do 6.12 pięć osób, a 40 zostało rannych**. W Zaporożu dron uderzył 5.12 w ludzi zebranych przy świątecznej choince na placu Artystów; według prezydenta {{o:wolodymyr-zelenski|Wołodymyra Zełenskiego}} rannych zostało tam pięć osób, w tym dwuletnia dziewczynka i jej młodszy brat. Według Kyiv Independent w całej Ukrainie zginęło w ciągu doby 13 osób.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "polska",
+      "data": "2026-12-06",
+      "tagi": [
+        "obronnosc-polski",
+        "rosja"
+      ],
+      "miejsce": "ustka",
+      "krotko": "Przechwycenie rosyjskiego Ił-20",
+      "tekst": "Dyżurna para polskich myśliwców z Malborka **przechwyciła 6.12 rosyjski samolot rozpoznawczy {{p:il-20|Ił-20}} ok. 20 km na północny zachód od Ustki**. Wicepremier i minister obrony narodowej {{o:wladyslaw-kosiniak-kamysz|Władysław Kosiniak-Kamysz}} poinformował, że samolot nie naruszył polskiej przestrzeni powietrznej, ale zagrażał innym statkom powietrznym, i odleciał w kierunku Rosji. Według Euronews to czwarte takie przechwycenie nad Bałtykiem od 1.12.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Rzeczpospolita",
+          "url": "https://www.rp.pl/wojsko/art45594651-akcja-nad-baltykiem-polskie-mysliwce-przechwycily-rosyjski-samolot-rozpoznawczy",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "instytucje",
+      "data": "2026-12-05",
+      "tagi": [
+        "francja",
+        "rosja",
+        "krolewiec"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "miejsce": "miedniki",
+      "krotko": "Barrot na granicy Litwy z Białorusią",
+      "tekst": "Minister spraw zagranicznych Francji Jean-Noël Barrot ogłosił 5.12, że **Francja wyda w 2027 r. o połowę mniej wiz turystycznych obywatelom Rosji** niż w 2025 r. i zaostrzy kontrolę podróży rosyjskich dyplomatów w strefie Schengen. Według Euronews Barrot oświadczył podczas wizyty w Miednikach na Litwie, przy granicy z Białorusią, że Europa nie zamierza blokować obwodu królewieckiego.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/france-to-halve-number-of-tourist-visas-for-russians-in-2027-foreign-minister-says/",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "wojna",
+      "data": "2026-12-05",
+      "tagi": [
+        "usa",
+        "rosja",
+        "ukraina"
+      ],
+      "tekst": "Według AP dyrektor {{p:cia|CIA}} John Ratcliffe powiedział 5.12 w Bibliotece Prezydenckiej Ronalda Reagana w Kalifornii, że **Rosja raczej nie zakończy wojny z Ukrainą tej zimy**. Według Kyiv Independent (za Reutersem) ocenił, że prezydent Rosji {{o:wladimir-putin|Władimir Putin}} może zgodzić się na rozmowy, jeśli zimowa ofensywa nie złamie Ukrainy.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "swiat",
+      "data": "2026-12-06",
+      "tagi": [
+        "inne"
+      ],
+      "kraje": [
+        "Izrael"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "gaza",
+      "krotko": "Izrael zabił dowódcę skrzydła Hamasu",
+      "tekst": "Armia izraelska podała 6.12, że **w nocnym ataku na miasto Gaza zabiła Nafeza Sabiha, dowódcę zbrojnego skrzydła {{p:hamas|Hamasu}}** – Brygad al-Kassama. Minister obrony Izraela {{o:israel-katz|Israel Kac}} zapowiedział, że takie działania będą trwać do rozbicia Hamasu. W Strefie Gazy formalnie obowiązuje rozejm.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "swiat",
+      "data": "2026-12-06",
+      "tagi": [
+        "inne"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "jerozolima",
+      "krotko": "Mija termin Eisenkota na utworzenie rządu",
+      "tekst": "O północy 6.12 **mija termin, w którym {{o:gadi-eisenkot|Gadi Eisenkot}} ma przedstawić nowy rząd Izraela**, który odsunąłby od władzy premiera {{o:benjamin-netanjahu|Benjamina Netanjahu}}. Według Al Jazeery przywódcy ugrupowań ultraortodoksyjnych naradzali się nad propozycją koalicyjną Eisenkota. Prezydent {{o:icchak-herzog|Icchak Herzog}} może przedłużyć termin o 14 dni.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "swiat",
+      "data": "2026-12-05",
+      "tagi": [
+        "inne"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "liban",
+      "krotko": "Protesty zwolenników Hezbollahu",
+      "tekst": "Przywódca {{p:hezbollah|Hezbollahu}} {{o:naim-kasem|Naim Kasem}} zapowiedział 5.12, że **protesty przeciw rządowi Libanu będą trwać bez ograniczeń czasowych**. Zwolennicy ugrupowania od kilku dni blokują drogi w Bejrucie, odkąd rząd przekazał Radzie Sądowniczej sprawę przejętego w październiku transportu broni Hezbollahu. Według Reutersa prezydent Libanu {{o:joseph-aoun|Joseph Aoun}} wezwał 6.12 do deeskalacji.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government-2026-12-05/",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/lebanons-aoun-urges-de-escalation-after-days-protests-by-hezbollah-supporters-2026-12-06/",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-05",
+      "tagi": [
+        "inne"
+      ],
+      "kraje": [
+        "Pakistan"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "reko-diq",
+      "krotko": "Atak separatystów na kopalnię Reko Diq",
+      "tekst": "Według Reutersa separatyści **zaatakowali kopalnię miedzi i złota Reko Diq w prowincji Beludżystan w Pakistanie** i wzięli zakładników; po około dobie siły bezpieczeństwa uwolniły ponad 950 osób, w tym cudzoziemców. Do ataku przyznał się Front Wyzwolenia Beludżystanu. Kanadyjski koncern Barrick, operator kopalni, wstrzymał całe wydobycie.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (za The Star)",
+          "url": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
+          "data": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "OSW: prezydent Rumunii Nicușor Dan stracił blisko dwie trzecie zaufania wyborców",
+      "autor": "Kamil Całus, OSW, 4.12.2026",
+      "tekst": "Autor przytacza sondaż ośrodka INSCOP, według którego prezydentowi ufa obecnie 16–18% Rumunów wobec 47% tuż po zaprzysiężeniu. Uważa, że proeuropejscy wyborcy oczekiwali od Dana przeciwstawienia się socjaldemokratom z PSD, a jego decyzje, m.in. nominacja prokuratora generalnego, wzmocniły tę partię. Ocenia, że odbudowa notowań prezydenta jest mało prawdopodobna, a jego słabość sprzyja PSD i prowadzącemu w sondażach nacjonalistycznemu {{p:aur|AUR}}.",
+      "dla_polski": "Słabnąca prezydentura w Rumunii, kluczowym państwie wschodniej flanki NATO i sojuszniku Polski w regionie, zwiększa szanse eurosceptycznych nacjonalistów w kolejnych wyborach.",
+      "tagi": [
+        "rumunia"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-04/prezydentura-zawiedzionych-nadziei-zalamanie-zaufania-do-nicusora",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "tytul": "Al Jazeera: Eisenkotowi brakuje 13 głosów do większości w Knesecie, a wyjściem może być rząd mniejszościowy",
+      "autor": "Mohammed R. Mhawish, Al Jazeera, 5.12.2026",
+      "tekst": "Autor wylicza, że blok Eisenkota ma 48 mandatów w 120-osobowym Knesecie, a blok Netanjahu 53. Większość dałoby poparcie partii arabskich lub ultraortodoksyjnych, ale odrzuca je część sojuszników Eisenkota, w tym Naftali Bennett. Rezerwowym planem jest „rząd narodowego ratunku”, który potrzebuje tylko większej liczby głosów za niż przeciw. Jeśli Eisenkot przegra, misję może dostać Netanjahu, a w razie kolejnej porażki dojdzie do nowych wyborów.",
+      "dla_polski": "Skutek pośredni: zmiana rządu w Izraelu wpłynie na rozejm w Gazie i na wojnę USA z Iranem, od których zależą ceny ropy i bezpieczeństwo żeglugi ważne dla Europy.",
+      "tagi": [
+        "inne"
+      ],
+      "kraje": [
+        "Izrael"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+          "data": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "tytul": "Szefowa MI6 Blaise Metreweli: świat wchodzi w okres „nie-pokoju”, a Rosja eskaluje w Europie sabotażem i cyberatakami",
+      "autor": "Blaise Metreweli, szefowa brytyjskiego wywiadu zagranicznego MI6, przemówienie na Forum Doha, 5.12.2026",
+      "tekst": "{{o:blaise-metreweli|Blaise Metreweli}} określiła rok 2027 jako czas „nie-pokoju” – złożonego, spornego i grożącego eskalacją. Oceniła, że Rosja poniosła w Ukrainie ponad 1,6 mln strat w ludziach, a w tym roku zdobyła tylko 0,3% terytorium tego państwa. Zarzuciła Moskwie sabotaż, szpiegostwo, cyberataki i wojnę informacyjną w Europie, w tym fałszywy zapis rozmowy przywódców Wielkiej Brytanii i Francji. Ostrzegła też przed okresem rozległych zakłóceń w cyberprzestrzeni i przed wykorzystaniem sztucznej inteligencji do budowy broni.",
+      "dla_polski": "Ocena brytyjskiego wywiadu potwierdza zagrożenie sabotażem i cyberatakami, których Polska doświadcza jako państwo frontowe NATO i główny węzeł pomocy dla Ukrainy.",
+      "tagi": [
+        "wielka-brytania",
+        "rosja"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+          "data": "2026-12-05"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+          "data": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-06",
+      "tekst": "6.12: Izrael – mija termin na utworzenie rządu przez Gadiego Eisenkota (możliwe przedłużenie o 14 dni).",
+      "tagi": [
+        "inne"
+      ],
+      "poza_kalendarium": "Termin proceduralny, nie spotkanie ani wybory."
+    },
+    {
+      "data": "2026-12-14",
+      "tekst": "14–15.12: Miami – szczyt przywódców G20 pod przewodnictwem USA; Rosję reprezentuje minister spraw zagranicznych Siergiej Ławrow.",
+      "tagi": [
+        "usa"
+      ]
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-17",
+      "tekst": "Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE 2028–2034",
+      "tagi": [
+        "ue"
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Prezydentura zawiedzionych nadziei: załamanie zaufania do Nicușora Dana",
+        "autor": "Kamil Całus",
+        "data": "2026-12-04",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-04/prezydentura-zawiedzionych-nadziei-zalamanie-zaufania-do-nicusora"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina: według Kyiv Independent premier Ukrainy Serhij Koreckyj ogłosił 6.12 porozumienie z Międzynarodowym Funduszem Walutowym w sprawie transzy 1,6 mld dolarów z czteroletniego programu wartego 8,1 mld dolarów; wypłatę musi jeszcze zatwierdzić Rada Wykonawcza MFW.",
+      "sprawdzono": [
+        "Kyiv Independent 6.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 6.12: brak wzmianki",
+        "Newslettery Reuters Iran Briefing i AP Morning Wire 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina: według Kyiv Independent Międzynarodowa Agencja Energii Atomowej ogłosiła 5.12 lokalny rozejm wokół Zaporoskiej Elektrowni Jądrowej, który ma umożliwić przywrócenie zewnętrznego zasilania elektrowni.",
+      "sprawdzono": [
+        "Kyiv Independent 5.12 – jedno źródło z poziomu 2",
+        "Wyszukiwarka 6.12: brak komunikatu MAEA z grudnia",
+        "Kanał RSS Euronews 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "Wielka Brytania i Polska: według Kyiv Independent (za The i Paper) minister obrony Wielkiej Brytanii Wes Streeting poparł propozycję, by państwa NATO mogły zestrzeliwać nad Ukrainą rosyjskie pociski zagrażające ich przestrzeni powietrznej.",
+      "sprawdzono": [
+        "Kyiv Independent 5.12 – jedno źródło z poziomu 2 (za The i Paper)",
+        "Polsat News 5.12 – poziom 3",
+        "Kanał RSS Euronews 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina i Wielka Brytania: według Kyiv Independent prezydent Wołodymyr Zełenski przyleciał 6.12 z niezapowiedzianą wizytą do Wielkiej Brytanii i zapowiedział „bardzo ważne wspólne decyzje”; 7.12 w Londynie ma się odbyć szczyt parlamentarny Platformy Krymskiej.",
+      "sprawdzono": [
+        "Kyiv Independent 6.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 6.12: brak wzmianki",
+        "Newslettery Reuters Iran Briefing i AP Morning Wire 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina i USA: według Kyiv Independent prezydent Wołodymyr Zełenski powiedział 6.12 telewizji Newsmax, że USA nie zaprosiły go na szczyt G20 w Miami, i wezwał prezydenta Donalda Trumpa do zmiany taktyki wobec Władimira Putina.",
+      "sprawdzono": [
+        "Kyiv Independent 6.12 – jedno źródło z poziomu 2",
+        "Polsat News 6.12 – poziom 3",
+        "Kanał RSS Euronews 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n6",
+      "prog": "dokumentacja",
+      "tekst": "Cypr Północny: według Euronews Turcy cypryjscy wybierali 6.12 parlament i władze lokalne; sondaże dawały prowadzenie opozycyjnej, centrolewicowej Republikańskiej Partii Tureckiej.",
+      "sprawdzono": [
+        "Euronews 6.12 – jedno źródło z poziomu 2",
+        "Wyszukiwarka 6.12: brak wyników",
+        "Al Jazeera, strona działu 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n7",
+      "prog": "dokumentacja",
+      "tekst": "Demokratyczna Republika Konga: według Al Jazeery (za AP i Reutersem) walki armii z rebeliantami Frontu Odbudowy Narodu zbliżają się do Uviry w prowincji Kiwu Południowe; Światowa Organizacja Zdrowia ostrzegła 6.12, że przemoc utrudnia opanowanie epidemii eboli.",
+      "sprawdzono": [
+        "Al Jazeera 6.12 – poziom 3",
+        "Euronews 6.12 – jedno źródło z poziomu 2 (ostrzeżenie WHO)",
+        "Newslettery Reuters Iran Briefing i AP Morning Wire 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n8",
+      "prog": "dokumentacja",
+      "tekst": "Arabia Saudyjska: według Al Jazeery koalicja pod wodzą Arabii Saudyjskiej podała 6.12, że pocisk trafił w biurowiec w Rijadzie; nikt nie został ranny.",
+      "sprawdzono": [
+        "Al Jazeera 6.12 – poziom 3",
+        "Newsletter Reuters Iran Briefing 6.12: brak wzmianki",
+        "Kanał RSS Euronews 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n9",
+      "prog": "dokumentacja",
+      "tekst": "Iran i Zatoka Perska: według AFP (za Al Jazeerą) brytyjskie centrum bezpieczeństwa żeglugi UKMTO odnotowało 4–5.12 cztery ataki na tankowce u wybrzeży Zjednoczonych Emiratów Arabskich, a marynarka Korpusu Strażników Rewolucji Islamskiej twierdzi, że 5.12 w Cieśninie Ormuz zapaliło się pięć tankowców.",
+      "sprawdzono": [
+        "Al Jazeera 5.12 – tekst z AFP, poziom 3",
+        "Wyszukiwarka 6.12: brak komunikatu UKMTO z grudnia",
+        "Newsletter Reuters Iran Briefing 6.12: brak wzmianki"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-05#n1",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Spotkania doradców państw E5, UE, NATO, Ukrainy i USA z 4.12 nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Kanał RSS Kyiv Independent 6.12: brak wzmianki",
+        "Kanał RSS Euronews 6.12: brak wzmianki",
+        "Newslettery Reuters Iran Briefing i AP Morning Wire 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-05#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Deklaracji Abbasa Arakcziego o gotowości do zakończenia wojny w drodze negocjacji nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Euronews 5.12 (wystąpienie na Forum Doha) – bez nowych szczegółów",
+        "Al Jazeera 6.12 – wywiad o bezpieczeństwie w Zatoce, poziom 3",
+        "Newslettery Reuters Iran Briefing i AP Morning Wire 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-05#n3",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Odpowiedzi koalicji saudyjskiej na ataki Huti nie potwierdziło źródło z poziomów 1–2; nowy komunikat koalicji z 6.12 – w „W obserwacji”.",
+      "sprawdzono": [
+        "Al Jazeera 6.12 – poziom 3",
+        "Newsletter Reuters Iran Briefing 6.12: brak wzmianki",
+        "Kanał RSS Euronews 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-05#n4",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z3"
+    },
+    {
+      "dotyczy": "2026-12-05#n5",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z7"
+    },
+    {
+      "dotyczy": "2026-12-05#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zatwierdzenia przez Władimira Putina strategii rozwoju Arktyki nie potwierdziło źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Polsat News 5.12 – poziom 3 (za The Moscow Times)",
+        "Kanał RSS Kyiv Independent 6.12: brak wzmianki",
+        "Kanał RSS Euronews 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-05#n7",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z8"
+    },
+    {
+      "dotyczy": "2026-12-05#n8",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Ataku na konwój Maríi Coriny Machado nie potwierdziło źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Al Jazeera, strona działu 6.12: brak wzmianki",
+        "Newslettery Reuters Iran Briefing i AP Morning Wire 6.12: brak wzmianki",
+        "Kanał RSS Euronews 6.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-05#n9",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Umów wykonawczych na Pioruny dla Litwy i Holandii z 4.12 nie potwierdził komunikat MON, Agencji Uzbrojenia ani PGZ.",
+      "sprawdzono": [
+        "Wyszukiwarka 6.12 (Agencja Uzbrojenia, PGZ): brak komunikatu z grudnia",
+        "xyz.pl – przedruk PAP, poziom 4",
+        "gov.pl/web/obrona-narodowa – komunikat o Piorunach dla polskiej armii, bez umów z Litwą i Holandią"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Izrael – czy Eisenkot przedstawił rząd, czy Herzog przedłużył termin",
+    "Gambia – wyniki wyborów prezydenckich z 5.12 (komisja wyborcza, agencje)",
+    "Cypr Północny – wyniki wyborów parlamentarnych z 6.12",
+    "Ukraina – transza MFW 1,6 mld dolarów (komunikat MFW)",
+    "Zełenski w Wielkiej Brytanii – wspólne decyzje (komunikat rządu brytyjskiego)",
+    "Zaporoska Elektrownia Jądrowa – komunikat MAEA o lokalnym rozejmie",
+    "DR Konga – walki pod Uvirą (agencje)",
+    "USA – głosowanie Senatu nad Ukraine Support Act (7.12)",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, strona główna w obu adresach) zwróciły pustą stronę, a wersja angielska – błąd 404. Wyszukiwarka wskazała Biuletyn PISM nr 89 (3223) z 4.12 („Ewolucja stosunków Rosji z państwami Afryki”, Jędrzej Czerep), ale jego strona również się nie otworzyła. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 6.12. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, Prokuratury Krajowej, ABW i Agencji Uzbrojenia z 5–6.12 wyszukiwarka nie zwróciła."
+}

@@ -6,20 +6,20 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Rosyjskie ataki zabiły w ciągu doby do 6.12 pięć osób w obwodzie zaporoskim; w Zaporożu dron uderzył w ludzi przy choince.",
+      "stan": "Zełenski wystąpił 7.12 w Londynie na szczycie Platformy Krymskiej; według Kyiv Independent Wielka Brytania przekaże Ukrainie od stycznia nowe pociski Storm Shadow.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
-          "data": "2026-12-06"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
+          "data": "2026-12-07"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
-          "data": "2026-12-06"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+          "data": "2026-12-07"
         }
       ],
-      "stan_data": "2026-12-06"
+      "stan_data": "2026-12-07"
     },
     {
       "id": "front",
@@ -226,38 +226,48 @@
       "nazwa": "Iran",
       "grupa": "miejsce",
       "opis": "Iran, Cieśnina Ormuz, rozmowy z USA i mediatorami.",
-      "stan": "Amerykański myśliwiec F-16 spadł 4.12 nad Cieśniną Ormuz; pilota uratowano, przyczyna jest badana.",
+      "stan": "Wojsko USA podało 6.12, że F-16 spadł 4.12 w rejonie Cieśniny Ormuz po błędnym namierzeniu przez inny samolot USA; według AP USA ostrzelały tankowiec omijający blokadę irańskich portów.",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
-          "data": "2026-12-04"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+          "data": "2026-12-06"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
-          "data": "2026-12-05"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50",
+          "data": "2026-12-06"
         }
       ],
-      "stan_data": "2026-12-05"
+      "stan_data": "2026-12-07"
     },
     {
       "id": "usa",
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Dyrektor CIA John Ratcliffe ocenił 5.12, że Rosja nie zakończy wojny z Ukrainą tej zimy; szczyt G20 w Miami 14–15.12.",
-      "stan_data": "2026-12-06",
+      "stan": "Wojsko USA podało 6.12, że F-16 spadł w rejonie Ormuzu po błędnym namierzeniu przez inny samolot USA; według AP USA wykluczyły RPA ze szczytu G20 w Miami 14–15.12.",
+      "stan_data": "2026-12-07",
       "stan_zrodla": [
         {
           "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247",
-          "data": "2026-12-05"
+          "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+          "data": "2026-12-06"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/",
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
           "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
+          "data": "2026-12-07"
         }
       ]
     },
@@ -266,23 +276,18 @@
       "nazwa": "Chiny",
       "grupa": "miejsce",
       "opis": "Chiny w polityce światowej i wobec Europy.",
-      "stan": "Senat USA przesłuchał 3.12 Jensena Huanga w sprawie przemytu czipów Nvidii do Chin.",
-      "stan_data": "2026-12-04",
+      "stan": "USA i Filipiny potępiły użycie chińskiej armatki wodnej wobec statku filipińskiej straży przybrzeżnej; Tajwan współpracuje z USA w śledztwie w sprawie przerzutu serwerów AI do Chin.",
+      "stan_data": "2026-12-07",
       "stan_zrodla": [
         {
           "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
-          "data": "2026-12-04"
+          "url": "https://apnews.com/article/south-china-sea-philippines-coast-guard-us-334856ac8c7ea6da778720b4235db90d",
+          "data": "2026-12-07"
         },
         {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
-          "data": "2026-12-03"
-        },
-        {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
-          "data": "2026-12-04"
+          "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+          "data": "2026-12-06"
         }
       ]
     },
@@ -552,20 +557,20 @@
       "nazwa": "WielkaBrytania",
       "grupa": "miejsce",
       "opis": "Polityka Wielkiej Brytanii i jej bezpieczeństwo.",
-      "stan": "Downing Street i Pałac Elizejski uznały 4.12 zapis rzekomej rozmowy Burnhama z Macronem za dezinformację i wezwały Rosję do poważnych rozmów pokojowych.",
+      "stan": "Premier Andy Burnham przyjął 7.12 Zełenskiego w Londynie; według Kyiv Independent Wielka Brytania dostarczy Ukrainie od stycznia pakiet pocisków Storm Shadow.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
-          "data": "2026-12-04"
+          "url": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
+          "data": "2026-12-07"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
-          "data": "2026-12-04"
+          "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+          "data": "2026-12-07"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-07"
     },
     {
       "id": "rumunia",
@@ -612,18 +617,18 @@
       "nazwa": "Wybory",
       "grupa": "temat",
       "opis": "Wybory w Europie i na świecie; wyniki wstępne odróżniane od oficjalnych.",
-      "stan": "Gambia wybierała 5.12 prezydenta w głosowaniu jednoturowym; Adama Barrow ubiega się o trzecią kadencję.",
-      "stan_data": "2026-12-05",
+      "stan": "Według AP Adama Barrow wygrał wybory prezydenckie w Gambii z 5.12; Słoweńcy odrzucili w referendum pakiet reform gospodarczych.",
+      "stan_data": "2026-12-07",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/africa/gambias-would-be-migrants-hope-next-president-can-create-jobs-home-2026-12-03/",
-          "data": "2026-12-03"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f",
+          "data": "2026-12-07"
         },
         {
-          "nazwa": "Reuters (za The Star)",
-          "url": "https://www.thestar.com.my/news/world/2026/12/01/gambia039s-barrow-security-guard-turned-president-seeks-third-term",
-          "data": "2026-12-01"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/slovenia-referendum-economic-social-reforms-70308e5344f892217abb6ec3ac7cc6c8",
+          "data": "2026-12-07"
         }
       ]
     },
@@ -672,40 +677,60 @@
       "nazwa": "Inne",
       "grupa": "temat",
       "opis": "Wątki rzadkie, bez osobnego hashtagu.",
-      "stan": "Izrael zabił 6.12 dowódcę zbrojnego skrzydła Hamasu; o północy 6.12 mija termin Eisenkota na utworzenie rządu; Hezbollah zapowiada dalsze protesty w Libanie.",
+      "stan": "Eisenkot ogłosił 6.12 rząd mniejszościowy w Izraelu, a Kneset ma głosować nad wotum zaufania w ciągu tygodnia; dron Huti trafił 6.12 w wieżowiec w Rijadzie; Słoweńcy odrzucili w referendum reformy gospodarcze.",
       "stan_zrodla": [
         {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "data": "2026-12-06"
+        },
+        {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+          "data": "2026-12-07"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/",
           "data": "2026-12-06"
         },
         {
           "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
-          "data": "2026-12-06"
+          "url": "https://apnews.com/article/slovenia-referendum-economic-social-reforms-70308e5344f892217abb6ec3ac7cc6c8",
+          "data": "2026-12-07"
         }
       ],
-      "stan_data": "2026-12-06"
+      "stan_data": "2026-12-07"
     },
     {
       "id": "afryka",
       "nazwa": "Afryka",
       "grupa": "miejsce",
       "opis": "Wojny, przewroty i kryzysy w Afryce (Róg Afryki, Sudan, Sahel, Kongo).",
-      "stan": "Gambia wybierała 5.12 prezydenta; Adama Barrow ubiega się o trzecią kadencję.",
+      "stan": "Według AP Adama Barrow zapewnił sobie trzecią kadencję w Gambii, a USA wykluczyły RPA ze szczytu G20; według Reutersa HRW zarzuca ZEA szkolenie najemników dla RSF w Sudanie.",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/africa/gambias-would-be-migrants-hope-next-president-can-create-jobs-home-2026-12-03/",
-          "data": "2026-12-03"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f",
+          "data": "2026-12-07"
         },
         {
-          "nazwa": "Reuters (za The Star)",
-          "url": "https://www.thestar.com.my/news/world/2026/12/01/gambia039s-barrow-security-guard-turned-president-seeks-third-term",
-          "data": "2026-12-01"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
+          "data": "2026-12-07"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/",
+          "data": "2026-12-07"
         }
       ],
-      "stan_data": "2026-12-05"
+      "stan_data": "2026-12-07"
     },
     {
       "id": "ameryki",

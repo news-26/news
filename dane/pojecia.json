@@ -696,6 +696,36 @@
       "nazwa": "Hamas",
       "pelna": "Islamski Ruch Oporu (Harakat al-Mukawama al-Islamijja)",
       "definicja": "Palestyńskie ugrupowanie islamistyczne, które od 2007 r. rządziło Strefą Gazy; jego zbrojne skrzydło to Brygady Izz ad-Dina al-Kassama. Atak Hamasu na Izrael 7.10.2023 r. rozpoczął wojnę w Strefie Gazy."
+    },
+    {
+      "id": "storm-shadow",
+      "nazwa": "Storm Shadow",
+      "pelna": "Storm Shadow / SCALP-EG",
+      "definicja": "Brytyjsko-francuski pocisk manewrujący odpalany z samolotów, o zasięgu ponad 250 km, produkowany przez koncern MBDA."
+    },
+    {
+      "id": "platforma-krymska",
+      "nazwa": "Platforma Krymska",
+      "pelna": "Międzynarodowa Platforma Krymska",
+      "definicja": "Format międzynarodowy zainicjowany przez Ukrainę w 2021 r., którego celem jest przywrócenie ukraińskiej kontroli nad anektowanym przez Rosję Krymem; obejmuje m.in. szczyty przywódców i parlamentarzystów."
+    },
+    {
+      "id": "kneset",
+      "nazwa": "Kneset",
+      "pelna": "Kneset",
+      "definicja": "Jednoizbowy parlament Izraela liczący 120 posłów; zatwierdza rząd w głosowaniu nad wotum zaufania."
+    },
+    {
+      "id": "hrw",
+      "nazwa": "HRW",
+      "pelna": "Human Rights Watch",
+      "definicja": "Międzynarodowa organizacja pozarządowa z siedzibą w Nowym Jorku, dokumentująca łamanie praw człowieka."
+    },
+    {
+      "id": "rsf",
+      "nazwa": "RSF",
+      "pelna": "Siły Szybkiego Wsparcia (Rapid Support Forces)",
+      "definicja": "Sudańska formacja paramilitarna, która od kwietnia 2023 r. prowadzi wojnę z armią Sudanu o władzę w państwie."
     }
   ]
 }

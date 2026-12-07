@@ -1,0 +1,561 @@
+{
+  "nr": 80,
+  "data": "2026-12-07",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Gadi Eisenkot **poinformował 6.12 prezydenta Izraela, że utworzył rząd mniejszościowy**, który ma zastąpić gabinet Benjamina Netanjahu. Kneset ma w ciągu tygodnia głosować nad wotum zaufania dla nowego rządu.",
+    "Prezydent Ukrainy Wołodymyr Zełenski **wystąpił w Londynie na szczycie parlamentarnym Platformy Krymskiej** i wezwał USA do nacisku na Rosję. Według Kyiv Independent Wielka Brytania zacznie w styczniu dostarczać Ukrainie nowe pociski Storm Shadow.",
+    "Wojsko USA podało, że **amerykański myśliwiec F-16 spadł 4.12 w rejonie Cieśniny Ormuz po omyłkowym trafieniu przez inny samolot USA**.",
+    "Według AP **Republika Południowej Afryki nie weźmie udziału w szczycie G20 w Miami**, z którego wykluczyła ją administracja Donalda Trumpa. Prezydent Ukrainy Wołodymyr Zełenski powiedział, że on również nie dostał zaproszenia na ten szczyt."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-07",
+      "tagi": [
+        "ukraina",
+        "wielka-brytania"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "miejsce": "londyn",
+      "krotko": "Zełenski na Platformie Krymskiej",
+      "tekst": "Prezydent Ukrainy {{o:wolodymyr-zelenski|Wołodymyr Zełenski}} **wystąpił 7.12 w Londynie na piątym szczycie parlamentarnym {{p:platforma-krymska|Platformy Krymskiej}}**, wezwał USA do nacisku na Rosję i powiedział, że nie dostał zaproszenia na szczyt {{p:g20|G20}} w Miami. Według Kyiv Independent premier Wielkiej Brytanii {{o:andy-burnham|Andy Burnham}} zapowiedział tego dnia, że od stycznia 2027 r. Wielka Brytania będzie dostarczać Ukrainie „znaczący pakiet” pocisków manewrujących {{p:storm-shadow|Storm Shadow}}; liczby pocisków nie podano.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
+          "data": "2026-12-07"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+          "data": "2026-12-07"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/07/zelensky-says-he-hasn-t-been-invited-to-the-g20-summit-in-miami-putin-was-invited-but-he-isn-t-going",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "instytucje",
+      "data": "2026-12-06",
+      "tagi": [
+        "inne"
+      ],
+      "miejsce": "lublana",
+      "krotko": "Referendum odrzuca reformy",
+      "tekst": "Według AP **Słoweńcy odrzucili w referendum pakiet szerokich reform gospodarczych i społecznych**, który według krytyków sprzyjał najbogatszym. Wynik oznacza, że reformy rządu nie wejdą w życie.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/slovenia-referendum-economic-social-reforms-70308e5344f892217abb6ec3ac7cc6c8",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "swiat",
+      "data": "2026-12-06",
+      "tagi": [
+        "inne"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "jerozolima",
+      "krotko": "Eisenkot ma rząd mniejszościowy",
+      "tekst": "Lider opozycji {{o:gadi-eisenkot|Gadi Eisenkot}} **poinformował 6.12 prezydenta Izraela {{o:icchak-herzog|Icchaka Herzoga}}, że utworzył rząd mniejszościowy**, który ma zastąpić tymczasowy gabinet {{o:benjamin-netanjahu|Benjamina Netanjahu}}. {{p:kneset|Kneset}} ma w ciągu tygodnia głosować nad wotum zaufania; do zatwierdzenia rządu wystarczy, by więcej posłów głosowało za niż przeciw.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "swiat",
+      "data": "2026-12-06",
+      "tagi": [
+        "usa",
+        "iran"
+      ],
+      "miejsce": "ciesnina-ormuz",
+      "krotko": "F-16 trafiony przez swoich",
+      "tekst": "Wojsko USA podało 6.12, że **myśliwiec {{p:f-16|F-16}} amerykańskich sił powietrznych spadł 4.12 w rejonie {{p:ormuz|Cieśniny Ormuz}} po omyłkowym trafieniu przez inny amerykański samolot**. To pierwsze oficjalne wyjaśnienie przyczyny utraty tej maszyny.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+          "data": "2026-12-06"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "swiat",
+      "data": "2026-12-06",
+      "tagi": [
+        "usa",
+        "iran"
+      ],
+      "kraje": [
+        "Iran"
+      ],
+      "tekst": "Według AP **wojsko USA ostrzelało tankowiec, który próbował ominąć amerykańską blokadę irańskich portów**. Blokada ma odciąć Iran od dochodów z eksportu ropy drogą morską.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "swiat",
+      "data": "2026-12-07",
+      "tagi": [
+        "usa",
+        "afryka"
+      ],
+      "miejsce": "waszyngton",
+      "kraje": [
+        "Republika Południowej Afryki"
+      ],
+      "krotko": "RPA bez udziału w G20",
+      "tekst": "Według AP **Republika Południowej Afryki, jedyny afrykański członek G20, nie weźmie udziału w szczycie grupy w Miami 14–15.12**, bo wykluczyła ją administracja prezydenta {{o:donald-trump|Donalda Trumpa}}. Agencja wiąże tę decyzję z trwającym blisko dwa lata sporem obu państw, w tym z bezpodstawnym zarzutem USA, że RPA dopuszcza do ludobójstwa białych farmerów.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "swiat",
+      "data": "2026-12-06",
+      "tagi": [
+        "inne"
+      ],
+      "miejsce": "rijad",
+      "krotko": "Dron Huti trafił w wieżowiec",
+      "tekst": "Według Reutersa **dron jemeńskich rebeliantów {{p:huti|Huti}} trafił 6.12 w wieżowiec Al-Faisaliah w Rijadzie**, jeden z najbardziej znanych budynków stolicy Arabii Saudyjskiej. Atak to część walk Huti z koalicją pod wodzą Arabii Saudyjskiej.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/",
+          "data": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-07",
+      "tagi": [
+        "afryka",
+        "wybory"
+      ],
+      "miejsce": "bandzul",
+      "krotko": "Barrow wygrywa trzeci raz",
+      "tekst": "Według AP **prezydent Gambii {{o:adama-barrow|Adama Barrow}} zapewnił sobie trzecią kadencję** w wyborach z 5.12.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "z9",
+      "blok": "swiat",
+      "data": "2026-12-07",
+      "tagi": [
+        "chiny",
+        "usa"
+      ],
+      "miejsce": "morze-poludniowochinskie",
+      "kraje": [
+        "Filipiny"
+      ],
+      "krotko": "Armatka wodna wobec Filipin",
+      "tekst": "Według AP **USA i Filipiny potępiły użycie przez Chiny armatki wodnej przeciw statkowi filipińskiej straży przybrzeżnej** na Morzu Południowochińskim. Filipiny są sojusznikiem USA związanym traktatem o wzajemnej obronie.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/south-china-sea-philippines-coast-guard-us-334856ac8c7ea6da778720b4235db90d",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "z10",
+      "blok": "swiat",
+      "data": "2026-12-07",
+      "tagi": [
+        "afryka"
+      ],
+      "kraje": [
+        "Sudan",
+        "Zjednoczone Emiraty Arabskie",
+        "Kolumbia"
+      ],
+      "tekst": "Według Reutersa organizacja {{p:hrw|Human Rights Watch}} podała 7.12, że **Zjednoczone Emiraty Arabskie szkoliły kolumbijskich najemników i bojowników {{p:rsf|Sił Szybkiego Wsparcia}}, walczących w wojnie domowej w Sudanie**.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "z11",
+      "blok": "gospodarka",
+      "data": "2026-12-06",
+      "tagi": [
+        "chiny",
+        "usa"
+      ],
+      "miejsce": "tajpej",
+      "krotko": "Śledztwo w sprawie serwerów AI",
+      "tekst": "Według Reutersa **Tajwan współpracuje z władzami USA w śledztwie w sprawie możliwego nielegalnego przerzutu serwerów sztucznej inteligencji do Chin przez państwa trzecie**. Poinformował o tym 6.12 tajwański minister gospodarki.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+          "data": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "OSW: Litwa i Estonia blokują tranzyt rosyjskiego zboża, Łotwa go nie ogranicza",
+      "autor": "Bartosz Chmielewski, Joanna Hyndle-Hussein, Iwona Wiśniewska, OSW, 7.12.2026",
+      "tekst": "Autorzy podają, że tranzyt rosyjskiego zboża przez Łotwę wzrósł w 2026 r. prawie trzykrotnie, do 1,343 mln ton do 1.12, po tym jak ukraińskie ataki zatrzymały załadunek w rosyjskich portach czarnomorskich. Litwa i Estonia wprowadziły krajowe ograniczenia i chcą zaostrzenia sankcji UE, a rząd Łotwy uznaje tranzyt za kompetencję Unii i obawia się sporów prawnych. Autorzy oceniają, że rozbieżne interesy gospodarcze uniemożliwiają wspólną politykę państw bałtyckich, a główną przeszkodą jest stanowisko Łotwy.",
+      "dla_polski": "Przeniesienie sprawy na poziom UE, za którym opowiadają się Litwa i Estonia, objęłoby także Polskę jako państwo z portami bałtyckimi i granicą z obwodem królewieckim; wspólne sankcje zmniejszają ryzyko rosyjskiego odwetu wobec pojedynczych państw.",
+      "tagi": [
+        "litwa",
+        "lotwa",
+        "estonia",
+        "sankcje"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-07/brak-jednosci-panstwa-baltyckie-wobec-tranzytu-rosyjskiego-zboza",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "tytul": "Mat Whatley: OBWE bez przewodnictwa traci wiarygodność wobec wojny w Ukrainie",
+      "autor": "Mat Whatley, były oficer armii brytyjskiej i p.o. szefa Specjalnej Misji Monitorującej OBWE w Doniecku, Euronews, 7.12.2026",
+      "tekst": "Autor przypomina, że 57 państw {{p:obwe|OBWE}} nie uzgodniło na spotkaniu ministrów w Lugano następcy Szwajcarii, której przewodnictwo kończy się 31.12. Ocenia, że organizacja bez przewodniczącego nie może ustalać agendy ani prowadzić negocjacji. Opowiada się za kandydaturą Azerbejdżanu, który utrzymuje kanały kontaktu z Kijowem i Moskwą.",
+      "dla_polski": "OBWE jest jednym z nielicznych forów, na których państwa europejskie i Rosja nadal rozmawiają o bezpieczeństwie; jej paraliż osłabia narzędzia, które mogłyby nadzorować ewentualny rozejm w Ukrainie.",
+      "tagi": [
+        "azerbejdzan"
+      ],
+      "kraje": [
+        "Szwajcaria"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/lugano-was-a-missed-opportunity-the-osce-needs-a-chair-and-azerbaijan-deserves-a-hearing",
+          "data": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "tytul": "Meduza: rosyjskie regiony tną świadczenia dla rodzin poległych, by finansować werbunek",
+      "autor": "Meduza (śledztwo redakcji), 7.12.2026",
+      "tekst": "Redakcja ustaliła, że od początku pełnoskalowej inwazji regiony Rosji ponad 350 razy podnosiły premie za podpisanie kontraktu wojskowego, a co najmniej 19 obniżyło lub zlikwidowało własne wypłaty dla rodzin poległych. Według Meduzy od stycznia do października 2026 r. podpisano ok. 297 tys. kontraktów, o 11% mniej niż rok wcześniej. Redakcja ocenia, że oparty na limitach dla gubernatorów system werbunku drożeje i jest coraz trudniejszy do utrzymania.",
+      "dla_polski": "Malejący napływ ochotników mimo rosnących wydatków ogranicza zdolność Rosji do uzupełniania strat bez mobilizacji, co wpływa na tempo wojny i na zagrożenie dla wschodniej flanki NATO.",
+      "tagi": [
+        "rosja"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/07/russia-s-regions-keep-raising-and-slashing-bonuses-for-signing-up-to-fight-in-ukraine-meduza-investigates-the-recruitment-quotas-and-budget-crises-driving-the-chaos",
+          "data": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-14",
+      "tekst": "14–15.12: Miami – szczyt przywódców G20 pod przewodnictwem USA; Rosję reprezentuje minister spraw zagranicznych Siergiej Ławrow, Republika Południowej Afryki nie została zaproszona.",
+      "tagi": [
+        "usa"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "17–18.12: Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE na lata 2028–2034.",
+      "tagi": [
+        "ue"
+      ]
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Brak jedności: państwa bałtyckie wobec tranzytu rosyjskiego zboża",
+        "autor": "Bartosz Chmielewski, Joanna Hyndle-Hussein, Iwona Wiśniewska",
+        "data": "2026-12-07",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-07/brak-jednosci-panstwa-baltyckie-wobec-tranzytu-rosyjskiego-zboza"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "Niemcy i Ukraina: według Kyiv Independent (za Tagesschau) niemiecki wywiad BND ma pomagać Ukrainie we wskazywaniu celów w Rosji i wysłać do Ukrainy zespół specjalistów od dronów i cyberbezpieczeństwa.",
+      "sprawdzono": [
+        "Kyiv Independent 7.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "UE i Rosja: według Euronews główna rzeczniczka Komisji Europejskiej Paula Pinho powiedziała 7.12, że UE jest gotowa do rozmów z Rosją i wzywa ją do ustalenia terminu; państwa europejskie odstąpiły od warunku, by o architekturze bezpieczeństwa rozmawiać dopiero po zawieszeniu broni.",
+      "sprawdzono": [
+        "Euronews 7.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Kyiv Independent 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "Rosja: według Meduzy w ośrodku jądrowym w Sarowie w obwodzie niżnonowogrodzkim po samozapłonie ładunku prochowego wybuchł pożar, w którym zginęło pięć osób; ośrodek podał, że strefy z materiałami jądrowymi nie zostały naruszone.",
+      "sprawdzono": [
+        "Meduza 7.12 – jedno źródło z poziomu 2",
+        "Polsat News 4.12 – poziom 3",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina i Rosja: według Kyiv Independent Ukraina chce do końca tygodnia przeprowadzić wymianę jeńców obejmującą ponad 1000 osób.",
+      "sprawdzono": [
+        "Kyiv Independent 7.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Kanał RSS Meduzy 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina: według Kyiv Independent rosyjskie ataki zabiły w ciągu doby do 7.12 siedem osób i raniły 47; bomba szybująca trafiła 7.12 w Izium w obwodzie charkowskim.",
+      "sprawdzono": [
+        "Kyiv Independent 7.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n6",
+      "prog": "dokumentacja",
+      "tekst": "Liban: według Euronews zwolennicy Hezbollahu szósty dzień z rzędu blokowali 7.12 główne drogi w Bejrucie w proteście przeciw decyzji rządu w sprawie przejętego transportu broni; według Reutersa Iran ocenił, że wewnętrzne podziały nie leżą w interesie Libanu.",
+      "sprawdzono": [
+        "Euronews 7.12 – jedno źródło z poziomu 2 dla blokad",
+        "Newsletter Reuters Iran Briefing 7.12 – tylko nagłówek o stanowisku Iranu",
+        "Kanał RSS Kyiv Independent 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n7",
+      "prog": "dokumentacja",
+      "tekst": "USA i Wielka Brytania: według Meduzy amerykański samolot rozpoznania radiacyjnego WC-135R przyleciał 6.12 do brytyjskiej bazy RAF Mildenhall.",
+      "sprawdzono": [
+        "Meduza 7.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n8",
+      "prog": "dokumentacja",
+      "tekst": "Cieśnina Ormuz: według Al Jazeery brytyjskie centrum bezpieczeństwa żeglugi UKMTO podało 7.12, że tankowiec został trafiony nieznanym pociskiem; Iran twierdzi, że statek wpadł na minę.",
+      "sprawdzono": [
+        "Al Jazeera 7.12 – poziom 3",
+        "Wyszukiwarka 7.12: brak komunikatu UKMTO",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n9",
+      "prog": "dokumentacja",
+      "tekst": "Polska: według TVN24 prezydent Karol Nawrocki spotkał się z wicepremierem i ministrem obrony narodowej Władysławem Kosiniakiem-Kamyszem oraz szefem Sztabu Generalnego gen. Wiesławem Kukułą w sprawie listu generała do sojuszników z NATO i operacji Eastern Sentry.",
+      "sprawdzono": [
+        "TVN24 7.12 – poziom 3",
+        "Wyszukiwarka 7.12: brak komunikatu Kancelarii Prezydenta i MON",
+        "Kanał RSS Polsat News Świat 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "prog": "następstwo",
+      "tekst": "Rosja i USA: według Reutersa (za Polsat News) rządowy Boeing 757 używany przez Departament Sprawiedliwości USA przyleciał 6.12 wieczorem z Rygi na moskiewskie lotnisko Wnukowo i po około godzinie wrócił; pasażerowie i cel lotu nie są znani."
+    },
+    {
+      "prog": "następstwo",
+      "tekst": "Tajlandia: według AP premier Tajlandii stanie przed głosowaniem nad wotum nieufności w związku z zarzutami korupcyjnymi."
+    },
+    {
+      "prog": "następstwo",
+      "tekst": "USA: według AP ambasador USA przy ONZ Mike Waltz zostanie 1.01 sekretarzem prasowym Białego Domu."
+    },
+    {
+      "prog": "następstwo",
+      "tekst": "Świat: według Reutersa cyberataki zakłóciły 7.12 działalność firm w kilku państwach, m.in. wstrzymały produkcję u południowokoreańskiego producenta baterii i pracę operatora portowego w RPA; sprawców nie wskazano."
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-06#n1",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Porozumienia z MFW w sprawie transzy 1,6 mld dolarów nie potwierdził komunikat MFW ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Wyszukiwarka 7.12: brak komunikatu MFW z grudnia",
+        "Kanał RSS Kyiv Independent 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-06#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Lokalnego rozejmu wokół Zaporoskiej Elektrowni Jądrowej nie potwierdził komunikat MAEA ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Wyszukiwarka 7.12: brak komunikatu MAEA",
+        "Kanał RSS Kyiv Independent 7.12: brak wzmianki",
+        "Kanał RSS Euronews 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-06#n3",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Poparcia Wesa Streetinga dla zestrzeliwania rosyjskich pocisków nad Ukrainą przez państwa NATO nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Kyiv Independent 7.12 – spotkanie Streetinga z Zełenskim 6.12 bez tej wypowiedzi",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-06#n4",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z1"
+    },
+    {
+      "dotyczy": "2026-12-06#n5",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z1"
+    },
+    {
+      "dotyczy": "2026-12-06#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wyników wyborów parlamentarnych na Cyprze Północnym nie podało źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Wyszukiwarka 7.12: brak wyników",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-06#n7",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Walk pod Uvirą nie potwierdziło nowe źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Wyszukiwarka 7.12: tylko relacje AllAfrica z 1–2.12",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 7.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-06#n8",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z7"
+    },
+    {
+      "dotyczy": "2026-12-06#n9",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Ataków na tankowce u wybrzeży Zjednoczonych Emiratów Arabskich z 4–5.12 nie potwierdziło źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newsletter Reuters Iran Briefing 7.12: brak wzmianki",
+        "Kanał RSS Euronews 7.12: brak wzmianki",
+        "Wyszukiwarka 7.12: brak komunikatu UKMTO"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Izrael – termin głosowania Knesetu nad wotum zaufania dla rządu Eisenkota",
+    "USA – głosowanie Senatu nad Ukraine Support Act",
+    "Wielka Brytania – komunikat rządu o pociskach Storm Shadow dla Ukrainy",
+    "Niemcy – BND i wskazywanie celów w Rosji (komunikat rządu)",
+    "Rosja – Sarów, komunikat Rosatomu",
+    "Ukraina i Rosja – wymiana jeńców",
+    "Gambia – oficjalne wyniki komisji wyborczej",
+    "Słowenia – wyniki referendum (komisja wyborcza)",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, strona główna pod oboma adresami, wersja angielska) zwróciły pustą stronę; wyszukiwarka wskazała jako najnowszy Komentarz PISM nr 63 z 1.12, spoza okna trzech dni. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 7.12. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, Prokuratury Krajowej, ABW i Agencji Uzbrojenia z 6–7.12 wyszukiwarka nie zwróciła. Kontrola niezależna przeprowadzona przed publikacją."
+}

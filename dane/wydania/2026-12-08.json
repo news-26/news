@@ -1,0 +1,560 @@
+{
+  "nr": 81,
+  "data": "2026-12-08",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Według Reutersa **Pentagon przygotował projekt rozkazu, który przewiduje wstrzymanie pomocy USA dla Ukrainy i wycofanie amerykańskich żołnierzy z Europy**, jeśli Kongres nie uchwali finansowania rządu. Termin na porozumienie budżetowe mija 12.12.",
+    "Premier Donald Tusk **spotkał się w Pekinie z przewodniczącym Chin Xi Jinpingiem** podczas trzydniowej oficjalnej wizyty w Chinach.",
+    "**Ulrich Siegmund z Alternatywy dla Niemiec został premierem Saksonii-Anhaltu.** Skrajna prawica po raz pierwszy od II wojny światowej kieruje rządem niemieckiego kraju związkowego.",
+    "Prezydent Ukrainy Wołodymyr Zełenski **uzyskał w Helsinkach finansowanie schronów dla ludności cywilnej**. Według Euronews koalicja 25 państw i organizacji przeznaczyła na ten cel ponad 100 mln euro.",
+    "Prezydent USA Donald Trump **powiedział, że nie myślał o zaproszeniu Wołodymyra Zełenskiego na szczyt G20 w Miami**. Dodał, że Zełenski dostanie zaproszenie, jeśli zakończy wojnę."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-08",
+      "tagi": [
+        "usa",
+        "ukraina",
+        "nato"
+      ],
+      "etap": "PROPOZYCJA",
+      "miejsce": "waszyngton",
+      "krotko": "Projekt rozkazu Pentagonu",
+      "tekst": "Według Reutersa sekretarz obrony USA {{o:pete-hegseth|Pete Hegseth}} ma gotowy, niepodpisany projekt rozkazu, który **przewiduje wstrzymanie całego wsparcia USA dla Ukrainy i wycofanie amerykańskich żołnierzy z Europy, jeśli Kongres nie uchwali finansowania rządu federalnego**. Według Meduzy (za „Wall Street Journal”) termin na porozumienie budżetowe mija 12.12, a rzecznik Pentagonu zapowiedział podpisanie rozkazu natychmiast po wstrzymaniu finansowania. Według Meduzy prezydent {{o:donald-trump|Donald Trump}} zapowiedział, że w razie paraliżu budżetowego USA wstrzymają pomoc zagraniczną, także dla Ukrainy.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/08/wsj-us-to-halt-intelligence-sharing-with-ukraine-if-government-shuts-down",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-12-08",
+      "tagi": [
+        "usa",
+        "ukraina"
+      ],
+      "tekst": "Prezydent USA Donald Trump **powiedział, że „nigdy nawet nie pomyślał” o zaproszeniu prezydenta Ukrainy {{o:wolodymyr-zelenski|Wołodymyra Zełenskiego}} na szczyt {{p:g20|G20}} w Miami 14–15.12**, choć zaprosił prezydenta Rosji {{o:wladimir-putin|Władimira Putina}}. Dodał, że Zełenski dostanie zaproszenie, „jeśli zakończy wojnę”.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/trump-says-zelenskyy-will-get-g20-invitation-if-he-ends-the-war",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/trump-says-he-never-even-thought-of-inviting-zelensky-to-g20-as-tensions-mount/",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/08/trump-on-inviting-zelensky-to-the-g20-summit-if-he-ends-that-war-he-will-be-the-first-one-that-gets-invited",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "wojna",
+      "data": "2026-12-08",
+      "tagi": [
+        "ukraina",
+        "nordyckie"
+      ],
+      "kraje": [
+        "Finlandia"
+      ],
+      "miejsce": "helsinki",
+      "krotko": "Zełenski w Helsinkach",
+      "tekst": "Prezydent Ukrainy Wołodymyr Zełenski **uzyskał 8.12 w Helsinkach finansowanie schronów dla ludności cywilnej Ukrainy**. Według Euronews premier Finlandii {{o:petteri-orpo|Petteri Orpo}} ogłosił, że koalicja 25 państw i organizacji, w tym Finlandii, Estonii i Europejskiego Banku Inwestycyjnego, przeznaczyła ponad 100 mln euro na mobilne schrony i ochronę ludności cywilnej.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/european-coalition-pledges-100mn-for-ukraine-civil-protection-finnish-pm-says",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "wojna",
+      "data": "2026-12-08",
+      "tagi": [
+        "ukraina",
+        "rosja"
+      ],
+      "miejsce": "winnica",
+      "krotko": "Atak na Winnicę",
+      "tekst": "Rosyjski atak w nocy na 8.12 **zabił co najmniej trzy osoby i ranił 13 na przedmieściach Winnicy**, podała szefowa obwodowej administracji wojskowej Natalia Zabołotna. Premier Ukrainy {{o:serhij-koreckyj|Serhij Koreckyj}} podał, że Rosja zaatakowała tej nocy 11 obwodów, przede wszystkim infrastrukturę energetyczną.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "polska",
+      "data": "2026-12-08",
+      "tagi": [
+        "dyplomacja-rp",
+        "chiny"
+      ],
+      "miejsce": "pekin",
+      "krotko": "Tusk u Xi Jinpinga",
+      "tekst": "Premier {{o:donald-tusk|Donald Tusk}} **spotkał się 8.12 w Pekinie z przewodniczącym Chińskiej Republiki Ludowej {{o:xi-jinping|Xi Jinpingiem}}** podczas trzydniowej oficjalnej wizyty w Chinach. Według komunikatu chińskiego rządu Xi wezwał Polskę do wspólnego zabiegania o „wielobiegunowy świat” i nazwał różnice między Chinami a Europą przejściowymi, a Tusk opowiedział się za rozwiązywaniem sporów w dialogu.",
+      "zrodla": [
+        {
+          "nazwa": "Rząd ChRL (gov.cn)",
+          "url": "https://english.www.gov.cn/news/202612/08/content_WS6b18060bc6d00ca5f9a0ecdf.html",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "instytucje",
+      "data": "2026-12-08",
+      "tagi": [
+        "niemcy"
+      ],
+      "miejsce": "magdeburg",
+      "krotko": "AfD rządzi Saksonią-Anhaltem",
+      "tekst": "Parlament Saksonii-Anhaltu **wybrał 8.12 na premiera kraju związkowego {{o:ulrich-siegmund|Ulricha Siegmunda}} z {{p:afd|Alternatywy dla Niemiec (AfD)}}**, co daje skrajnej prawicy pierwszy rząd w niemieckim kraju związkowym od II wojny światowej. Według AP Siegmund przegrał pierwsze głosowanie jednym głosem, a w drugim dostał 44 głosy, choć AfD ma 39 z 83 mandatów. Kanclerz {{o:friedrich-merz|Friedrich Merz}} nazwał wynik głębokim punktem zwrotnym dla Niemiec.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/germany-far-right-alternative-for-germany-afd-85c284538c12f85fe6049dab4bfa8ac2",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/08/merz-calls-afds-win-in-saxony-anhalt-a-profound-turning-point-for-germany",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "instytucje",
+      "data": "2026-12-08",
+      "tagi": [
+        "balkany"
+      ],
+      "kraje": [
+        "Serbia"
+      ],
+      "miejsce": "bruksela",
+      "krotko": "EPL zawiesza SNS",
+      "tekst": "Zgromadzenie polityczne {{p:epl|Europejskiej Partii Ludowej (EPL)}} **zawiesiło 8.12 w Brukseli na rok członkostwo stowarzyszone rządzącej w Serbii {{p:sns-rs|Serbskiej Partii Postępowej (SNS)}}** prezydenta {{o:aleksandar-vucic|Aleksandra Vučicia}}. Powodem są bliskie związki partii z Rosją i Chinami oraz tłumienie protestów i mediów; SNS może wrócić po roku, jeśli spełni siedem warunków, w tym zerwie współpracę z partią Jedna Rosja.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/epp-suspends-vucics-sns-over-ties-with-russia-and-china",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Radio Wolna Europa",
+          "url": "https://www.slobodnaevropa.org/a/srpska-napredna-stranka-epp-suspenzija/33915561.html",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-06",
+      "tagi": [
+        "rosja",
+        "usa",
+        "wielka-brytania"
+      ],
+      "miejsce": "mildenhall",
+      "krotko": "WC-135R w Mildenhall",
+      "tekst": "Amerykański **samolot rozpoznania radiacyjnego WC-135R Constant Phoenix wylądował 6.12 w brytyjskiej bazie RAF Mildenhall**, dwa dni po tym, jak rosyjski ośrodek broni jądrowej {{p:rfjc-wniief|RFJC-WNIIEF}} w Sarowie poinformował o wybuchu, w którym zginęło pięciu pracowników. Ośrodek podał, że samoczynnie zdetonował ładunek prochowy w zakładzie produkcji amunicji konwencjonalnej, a strefom z materiałami jądrowymi nic nie grozi; nie wiadomo, czy przelot samolotu ma związek z wybuchem.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/us-radiation-detection-aircraft-arrives-in-uk-after-deadly-explosion-at-russian-nuclear-center/",
+          "data": "2026-12-08"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/07/us-sends-radiation-reconnaissance-plane-to-europe-after-abnormal-situation-at-russian-nuclear-center",
+          "data": "2026-12-07"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/russia-s-top-nuclear-weapons-lab-says-the-blast-that-killed-five-workers-was-a-gunpowder-charge-that-self-detonated",
+          "data": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "z9",
+      "blok": "swiat",
+      "data": "2026-12-08",
+      "tagi": [
+        "chiny",
+        "iran",
+        "sankcje"
+      ],
+      "tekst": "Według Reutersa **chińscy specjaliści pomogli zainstalować zaawansowane maszyny w irańskiej fabryce należącej do objętej sankcjami USA firmy lotniczej**, powiązanej z irańskimi siłami zbrojnymi. Agencja powołuje się na dokumenty firmy i osoby znające sprawę.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "z10",
+      "blok": "swiat",
+      "data": "2026-12-07",
+      "tagi": [
+        "inne"
+      ],
+      "kraje": [
+        "Izrael"
+      ],
+      "miejsce": "jerozolima",
+      "krotko": "Eisenkot szuka poparcia",
+      "tekst": "Według Reutersa kandydat na premiera {{o:gadi-eisenkot|Gadi Eisenkot}}, który 6.12 ogłosił utworzenie mniejszościowego rządu, **zabiega o poszerzenie poparcia przed głosowaniem w {{p:kneset|Knesecie}} nad wotum zaufania**, które może wygrać minimalną większością. Wygrana odsunęłaby od władzy premiera {{o:benjamin-netanjahu|Benjamina Netanjahu}}.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-seeks-expand-support-after-announcing-new-government-2026-12-07/",
+          "data": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "OSW: Ukraińcy nacierają na pograniczu obwodów dniepropetrowskiego, donieckiego i zaporoskiego",
+      "autor": "Andrzej Wilk, Mateusz Goliszewski, Jacek Tarociński, OSW, 8.12.2026",
+      "tekst": "Autorzy podają, że siły ukraińskie kontynuują natarcie na styku obwodów dniepropetrowskiego, donieckiego i zaporoskiego, z największymi postępami w rejonie Komaru, a Rosjanie odbili Raj-Ołeksandriwkę na wschód od Słowiańska i tracą pozycje pod Kupiańskiem. Odnotowują też nasilone rosyjskie ataki dronów i rakiet na Kijów oraz ukraińskie uderzenia w rosyjskie porty, infrastrukturę paliwową i zakład zbrojeniowy. Oceniają, że ukraińskie postępy w kierunku Komaru i Wielkiej Nowosiłki zmuszą Rosję do wzmocnienia tego odcinka, a braki dronów pod Łymanem stawiają Rosjan w niekorzystnym położeniu.",
+      "dla_polski": "Autorzy odnotowują, że ukraińskie służby rozbiły rosyjską siatkę dywersyjno-szpiegowską we współpracy z Polską; ukraińskie postępy na froncie zmniejszają presję rosyjską przed zimą, a skuteczność Ukrainy w obronie pozostaje warunkiem bezpieczeństwa wschodniej flanki NATO.",
+      "tagi": [
+        "ukraina",
+        "rosja",
+        "front"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-08/ukraincy-nacieraja-na-pograniczu-obwodow-dniepropetrowskiego",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "tytul": "Euronews: Komisja Europejska nieformalnie kieruje negocjacjami budżetu UE na lata 2028–2034",
+      "autor": "Luca Bertuzzi, Euronews, 8.12.2026",
+      "tekst": "Autor podaje, że przewodniczący Rady Europejskiej {{o:antonio-costa|António Costa}} formalnie prowadzi negocjacje wieloletniego budżetu UE, ale propozycje kompromisów piszą urzędnicy Komisji Europejskiej. Cytowani anonimowo dyplomaci z państw oszczędnych zarzucają Coście, że nie jest w pełni neutralny i sprzyja grupie Przyjaciół Spójności. Autor ocenia, że po wyjściu państw oszczędnych z rozmów na szczycie 27.11 nikt nie przejął roli pośrednika przed grudniową Radą Europejską.",
+      "dla_polski": "Polska należy do grupy Przyjaciół Spójności, więc oparcie negocjacji na propozycjach Komisji sprzyja utrzymaniu elastyczności wydatków na politykę spójności; spór z państwami oszczędnymi może jednak opóźnić porozumienie na Radzie Europejskiej 17–18.12.",
+      "tagi": [
+        "ue"
+      ],
+      "kraje": [
+        "Polska"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/how-the-european-commission-is-quietly-steering-the-eu-budget-talks",
+          "data": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "tytul": "Kyiv Independent: rozmowy pokojowe w sprawie Ukrainy nie przynoszą postępu",
+      "autor": "Ivona Olofsson, publicystka, Kyiv Independent, 8.12.2026",
+      "tekst": "Autorka ocenia, że rozmowy pokojowe, prowadzone na zmianę w Waszyngtonie, Moskwie, Brukseli, Paryżu i Abu Zabi, stały się „turystyką dyplomatyczną”, w której strony od lat powtarzają te same stanowiska o terytoriach, rozejmie i NATO. Proponuje, by oceniać je po tym, czy poprawiają bezpieczeństwo cywilów, i opisuje alarmy lotnicze oraz ewakuacje pociągów, których była świadkiem w październiku 2026 r.",
+      "dla_polski": "Skutek pośredni: brak postępu w rozmowach oznacza dalsze rosyjskie ataki na zachodnią Ukrainę, a z nimi ryzyko pocisków i dronów w polskiej przestrzeni powietrznej.",
+      "tagi": [
+        "ukraina",
+        "rozejm"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-peace-talks-have-become-an-all-inclusive-tour-with-no-destination/",
+          "data": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-12",
+      "tekst": "12.12: Waszyngton – upływa termin uchwalenia przez Kongres finansowania rządu federalnego USA; od wyniku zależy projekt rozkazu Pentagonu o wstrzymaniu pomocy dla Ukrainy.",
+      "tagi": [
+        "usa"
+      ],
+      "poza_kalendarium": "Krajowa procedura budżetowa USA – poza grupami kalendarium; termin podaje Meduza za „Wall Street Journal”."
+    },
+    {
+      "data": "2026-12-14",
+      "tekst": "14–15.12: Miami – szczyt przywódców G20 pod przewodnictwem USA; Rosję reprezentuje minister spraw zagranicznych Siergiej Ławrow, prezydent Ukrainy nie został zaproszony.",
+      "tagi": [
+        "usa"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "17–18.12: Bruksela – Rada Europejska; przywódcy chcą porozumienia w sprawie budżetu UE na lata 2028–2034.",
+      "tagi": [
+        "ue"
+      ]
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Ukraińcy nacierają na pograniczu obwodów dniepropetrowskiego, donieckiego i zaporoskiego. 1749. dzień wojny",
+        "autor": "Andrzej Wilk, Mateusz Goliszewski, Jacek Tarociński",
+        "data": "2026-12-08",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-08/ukraincy-nacieraja-na-pograniczu-obwodow-dniepropetrowskiego"
+      },
+      {
+        "tytul": "Brak jedności: państwa bałtyckie wobec tranzytu rosyjskiego zboża",
+        "autor": "Bartosz Chmielewski, Joanna Hyndle-Hussein, Iwona Wiśniewska",
+        "data": "2026-12-07",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-07/brak-jednosci-panstwa-baltyckie-wobec-tranzytu-rosyjskiego-zboza"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina i Polska: według Kyiv Independent prezydent Ukrainy Wołodymyr Zełenski wezwał 8.12 państwa partnerskie do zestrzeliwania samolotami rosyjskich pocisków nad zachodnią Ukrainą, zanim dotrą do Polski; według Meduzy wicepremier i minister obrony narodowej {{o:wladyslaw-kosiniak-kamysz|Władysław Kosiniak-Kamysz}} powiedział, że Polska nie zamierza zestrzeliwać rosyjskich pocisków i dronów nad Ukrainą.",
+      "sprawdzono": [
+        "Kyiv Independent 8.12 – jedno źródło z poziomu 2 dla wezwania Zełenskiego",
+        "Meduza 8.12 – wypowiedź ministra bez daty i bez wezwania Zełenskiego",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "USA, Ukraina i Europa: według Kyiv Independent wysłannicy USA {{o:steve-witkoff|Steve Witkoff}} i {{o:jared-kushner|Jared Kushner}} poruszyli 4.12 w rozmowach z Ukraińcami i Europejczykami sfałszowany zapis rozmowy prezydenta Francji i premiera Wielkiej Brytanii o blokadzie obwodu królewieckiego; rosyjska Duma Państwowa wezwała 8.12 parlamenty europejskie do zbadania tego zapisu.",
+      "sprawdzono": [
+        "Kyiv Independent 7.12 – jedno źródło z poziomu 2; Meduza i Polsat News tylko za Kyiv Independent",
+        "Meduza 8.12 – apel Dumy, jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "UE i Ukraina: według Kyiv Independent Komisja Europejska w piśmie z 4.12 skrytykowała Ukrainę za powolne reformy praworządności i ostrzegła, że cierpliwość UE się kończy.",
+      "sprawdzono": [
+        "Kyiv Independent 8.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Kanał RSS Meduzy 8.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "tekst": "Belgia i Rosja: według Kyiv Independent do terminalu w Zeebrugge przypłynął z rosyjskim LNG tankowiec floty cieni, kilka dni przed wejściem w życie unijnego zakazu importu.",
+      "sprawdzono": [
+        "Kyiv Independent 7.12 – jedno źródło z poziomu 2",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "USA i Iran: według Euronews sekretarz skarbu USA {{o:scott-bessent|Scott Bessent}} zagroził Iranowi „niszczycielską odpowiedzią” i zapowiedział upadek irańskiej gospodarki w związku z działaniami przeciw siatce handlu irańską ropą.",
+      "sprawdzono": [
+        "Euronews 8.12 – jedno źródło z poziomu 2",
+        "Wyszukiwarka 8.12: brak komunikatu Departamentu Skarbu USA z grudnia",
+        "Newsletter Reuters Iran Briefing 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n6",
+      "prog": "dokumentacja",
+      "tekst": "Grecja i Bahrajn: według nagłówka Reutersa oba państwa ogłosiły utworzenie w ONZ „grupy przyjaciół” wolności żeglugi.",
+      "sprawdzono": [
+        "Newsletter Reuters Iran Briefing 8.12 – sam nagłówek",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n7",
+      "prog": "dokumentacja",
+      "tekst": "USA i Chiny: według AP władze USA podały, że chiński menedżer działający na rzecz firmy Megaspeed przekierował chipy firmy Nvidia.",
+      "sprawdzono": [
+        "Alert AP 8.12 – nagłówek i jedno zdanie",
+        "Newsletter Reuters Daily Briefing 8.12: brak wzmianki",
+        "Kanał RSS Euronews 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n8",
+      "prog": "dokumentacja",
+      "tekst": "Australia i Chiny: według AP australijska policja federalna zatrzymała mężczyznę, któremu zarzuca zbieranie dla Chin teczek z informacjami o ludziach.",
+      "sprawdzono": [
+        "Newsletter AP Morning Wire 8.12 – sam nagłówek",
+        "Newsletter Reuters Daily Briefing 8.12: brak wzmianki",
+        "Kanał RSS Euronews 8.12: brak wzmianki"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-07#n1",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Udziału niemieckiego wywiadu BND we wskazywaniu celów w Rosji nie potwierdził komunikat rządu Niemiec ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Kanał RSS Kyiv Independent 8.12: brak wzmianki",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-07#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wypowiedzi rzeczniczki Komisji Europejskiej o gotowości UE do rozmów z Rosją nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Kanał RSS Kyiv Independent 8.12: brak wzmianki",
+        "Kanał RSS Meduzy 8.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-07#n3",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z8"
+    },
+    {
+      "dotyczy": "2026-12-07#n4",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Planu wymiany ponad 1000 jeńców do końca tygodnia nie potwierdził komunikat władz Ukrainy ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Kanał RSS Kyiv Independent 8.12: brak nowych informacji",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Kanał RSS Meduzy 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-07#n5",
+      "wynik": "ODPADA",
+      "powod": "Bilans ofiar z 7.12 zastąpiły nowsze dane o atakach z nocy na 8.12 (pozycja z4)."
+    },
+    {
+      "dotyczy": "2026-12-07#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Blokad dróg w Bejrucie nadal nie potwierdziło drugie źródło z poziomów 1–2; Euronews 8.12 pokazało tylko nagranie starć z policją.",
+      "sprawdzono": [
+        "Euronews 8.12 – nagranie, to samo źródło",
+        "Kanał RSS Kyiv Independent 8.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 8.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-07#n7",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z8"
+    },
+    {
+      "dotyczy": "2026-12-07#n8",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Trafienia tankowca w Cieśninie Ormuz 7.12 nie potwierdził komunikat UKMTO ani źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newsletter Reuters Iran Briefing 8.12: brak wzmianki",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Wyszukiwarka 8.12: brak komunikatu UKMTO"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-07#n9",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Spotkania prezydenta z szefem MON i szefem Sztabu Generalnego nie potwierdził komunikat Kancelarii Prezydenta ani źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Kanał RSS Polsat News Świat 8.12: brak wzmianki",
+        "Kanał RSS Euronews 8.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 8.12: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "USA – czy Kongres uchwalił finansowanie rządu do 12.12; czy Pete Hegseth podpisał rozkaz o wstrzymaniu pomocy dla Ukrainy",
+    "Polska – reakcja MON na projekt rozkazu Pentagonu i na wezwanie Zełenskiego do zestrzeliwania pocisków nad Ukrainą",
+    "Chiny i Polska – wyniki wizyty Donalda Tuska (umowy, komunikat KPRM)",
+    "Izrael – data głosowania Knesetu nad wotum zaufania dla rządu Eisenkota",
+    "USA – głosowanie Senatu nad Ukraine Support Act",
+    "Ukraina i Rosja – wymiana jeńców",
+    "Gambia – oficjalne wyniki komisji wyborczej",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "PISM – lista publikacji, jeśli się otworzy",
+    "Rada Europejska 17.12 – budżet 2028–2034 i pożyczka dla Ukrainy"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, strona główna pod oboma adresami, wersja angielska) zwróciły pustą stronę lub błąd 404; wyszukiwarka wskazała jako najnowszy Komentarz PISM nr 63 z 1.12, spoza okna trzech dni. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 8.12. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, Prokuratury Krajowej, ABW i Agencji Uzbrojenia z 7–8.12 wyszukiwarka nie zwróciła. Kontrola niezależna przeprowadzona przed publikacją."
+}

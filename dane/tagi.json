@@ -6,20 +6,20 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Zełenski wystąpił 7.12 w Londynie na szczycie Platformy Krymskiej; według Kyiv Independent Wielka Brytania przekaże Ukrainie od stycznia nowe pociski Storm Shadow.",
+      "stan": "Zełenski uzyskał 8.12 w Helsinkach finansowanie schronów dla ludności cywilnej; rosyjski atak w nocy na 8.12 zabił co najmniej trzy osoby w Winnicy.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
-          "data": "2026-12-07"
+          "url": "https://www.euronews.com/2026/12/08/european-coalition-pledges-100mn-for-ukraine-civil-protection-finnish-pm-says",
+          "data": "2026-12-08"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-          "data": "2026-12-07"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine",
+          "data": "2026-12-08"
         }
       ],
-      "stan_data": "2026-12-07"
+      "stan_data": "2026-12-08"
     },
     {
       "id": "front",
@@ -66,18 +66,18 @@
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Polskie myśliwce przechwyciły 6.12 rosyjski Ił-20 koło Ustki; dyrektor CIA ocenił, że Rosja nie zakończy wojny tej zimy.",
-      "stan_data": "2026-12-06",
+      "stan": "Rosyjski atak w nocy na 8.12 objął 11 obwodów Ukrainy; po wybuchu w ośrodku jądrowym w Sarowie amerykański samolot rozpoznania radiacyjnego WC-135R wylądował 6.12 w Wielkiej Brytanii.",
+      "stan_data": "2026-12-08",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
-          "data": "2026-12-06"
+          "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine",
+          "data": "2026-12-08"
         },
         {
-          "nazwa": "Rzeczpospolita",
-          "url": "https://www.rp.pl/wojsko/art45594651-akcja-nad-baltykiem-polskie-mysliwce-przechwycily-rosyjski-samolot-rozpoznawczy",
-          "data": "2026-12-06"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/us-radiation-detection-aircraft-arrives-in-uk-after-deadly-explosion-at-russian-nuclear-center/",
+          "data": "2026-12-08"
         }
       ]
     },
@@ -191,13 +191,13 @@
       "nazwa": "DyplomacjaRP",
       "grupa": "temat",
       "opis": "Polityka zagraniczna Polski, wizyty, spory kompetencyjne.",
-      "stan": "Według PAP budżet Niemiec na 2027 r., przyjęty 27.11 przez Bundestag, nie przewiduje pomocy dla żyjących polskich ofiar niemieckiej okupacji.",
-      "stan_data": "2026-11-28",
+      "stan": "Premier Donald Tusk spotkał się 8.12 w Pekinie z przewodniczącym ChRL Xi Jinpingiem podczas trzydniowej wizyty w Chinach.",
+      "stan_data": "2026-12-08",
       "stan_zrodla": [
         {
-          "nazwa": "PAP (za Polsat News)",
-          "url": "https://www.polsatnews.pl/wiadomosc/2026-11-27/niemcy-zdecydowali-ws-polskich-ofiar-jestesmy-gleboko-zasmuceni/",
-          "data": "2026-11-27"
+          "nazwa": "Rząd ChRL (gov.cn)",
+          "url": "https://english.www.gov.cn/news/202612/08/content_WS6b18060bc6d00ca5f9a0ecdf.html",
+          "data": "2026-12-08"
         }
       ]
     },
@@ -206,68 +206,48 @@
       "nazwa": "Sankcje",
       "grupa": "temat",
       "opis": "Sankcje UE, USA i innych państw oraz ich omijanie.",
-      "stan": "Wielka Brytania objęła 2.12 sankcjami twórcę rosyjskiej konstelacji satelitarnej Rassvet i dostawcę sprzętu do filtrowania internetu.",
+      "stan": "Według Reutersa chińscy specjaliści pracowali w irańskiej fabryce firmy lotniczej objętej sankcjami USA.",
       "stan_zrodla": [
         {
-          "nazwa": "Rząd Wielkiej Brytanii (gov.uk)",
-          "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
-          "data": "2026-12-02"
-        },
-        {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/02/uk-sanctions-developer-of-russia-s-starlink-equivalent-and-supplier-of-equipment-for-filtering-internet-traffic",
-          "data": "2026-12-02"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
+          "data": "2026-12-08"
         }
       ],
-      "stan_data": "2026-12-02"
+      "stan_data": "2026-12-08"
     },
     {
       "id": "iran",
       "nazwa": "Iran",
       "grupa": "miejsce",
       "opis": "Iran, Cieśnina Ormuz, rozmowy z USA i mediatorami.",
-      "stan": "Wojsko USA podało 6.12, że F-16 spadł 4.12 w rejonie Cieśniny Ormuz po błędnym namierzeniu przez inny samolot USA; według AP USA ostrzelały tankowiec omijający blokadę irańskich portów.",
+      "stan": "Według Reutersa chińscy specjaliści pomogli zainstalować maszyny w irańskiej fabryce objętej sankcjami USA firmy lotniczej powiązanej z wojskiem.",
       "stan_zrodla": [
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
-          "data": "2026-12-06"
-        },
-        {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
-          "data": "2026-12-06"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50",
-          "data": "2026-12-06"
+          "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
+          "data": "2026-12-08"
         }
       ],
-      "stan_data": "2026-12-07"
+      "stan_data": "2026-12-08"
     },
     {
       "id": "usa",
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Wojsko USA podało 6.12, że F-16 spadł w rejonie Ormuzu po błędnym namierzeniu przez inny samolot USA; według AP USA wykluczyły RPA ze szczytu G20 w Miami 14–15.12.",
-      "stan_data": "2026-12-07",
+      "stan": "Według Reutersa Pentagon przygotował projekt rozkazu o wstrzymaniu pomocy dla Ukrainy i wycofaniu żołnierzy z Europy na wypadek paraliżu budżetowego; Trump powiedział, że Zełenski dostanie zaproszenie na G20 jeśli zakończy wojnę.",
+      "stan_data": "2026-12-08",
       "stan_zrodla": [
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
-          "data": "2026-12-06"
-        },
-        {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
-          "data": "2026-12-06"
+          "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/",
+          "data": "2026-12-08"
         },
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
-          "data": "2026-12-07"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/trump-says-zelenskyy-will-get-g20-invitation-if-he-ends-the-war",
+          "data": "2026-12-08"
         }
       ]
     },
@@ -276,18 +256,18 @@
       "nazwa": "Chiny",
       "grupa": "miejsce",
       "opis": "Chiny w polityce światowej i wobec Europy.",
-      "stan": "USA i Filipiny potępiły użycie chińskiej armatki wodnej wobec statku filipińskiej straży przybrzeżnej; Tajwan współpracuje z USA w śledztwie w sprawie przerzutu serwerów AI do Chin.",
-      "stan_data": "2026-12-07",
+      "stan": "Xi Jinping przyjął 8.12 w Pekinie premiera Polski Donalda Tuska; według Reutersa chińscy specjaliści instalowali maszyny w objętej sankcjami USA irańskiej fabryce lotniczej.",
+      "stan_data": "2026-12-08",
       "stan_zrodla": [
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/south-china-sea-philippines-coast-guard-us-334856ac8c7ea6da778720b4235db90d",
-          "data": "2026-12-07"
+          "nazwa": "Rząd ChRL (gov.cn)",
+          "url": "https://english.www.gov.cn/news/202612/08/content_WS6b18060bc6d00ca5f9a0ecdf.html",
+          "data": "2026-12-08"
         },
         {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
-          "data": "2026-12-06"
+          "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
+          "data": "2026-12-08"
         }
       ]
     },
@@ -296,23 +276,18 @@
       "nazwa": "NATO",
       "grupa": "temat",
       "opis": "Sojusz Północnoatlantycki: decyzje, szczyty, wschodnia flanka.",
-      "stan": "Ministrowie spraw zagranicznych NATO spotkali się 2.12 w Brukseli; Rutte mówi, że nie ma zgody na zestrzeliwanie rosyjskich rakiet nad Ukrainą, a Rubio uważa polski pomysł za niekontrowersyjny przy koordynacji z Kijowem. Rumunia prosi sojuszników o systemy antydronowe.",
-      "stan_data": "2026-12-02",
+      "stan": "Według Reutersa projekt rozkazu Pentagonu przewiduje wycofanie żołnierzy USA z Europy, jeśli Kongres nie uchwali finansowania rządu do 12.12.",
+      "stan_data": "2026-12-08",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine",
-          "data": "2026-12-02"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/",
+          "data": "2026-12-08"
         },
         {
-          "nazwa": "Radio Wolna Europa",
-          "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
-          "data": "2026-12-02"
-        },
-        {
-          "nazwa": "Reuters (za United24 Media)",
-          "url": "https://united24media.com/world/romania-asks-nato-for-more-counter-drone-defenses-after-repeated-russian-airspace-breaches-24895",
-          "data": "2026-12-02"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/08/wsj-us-to-halt-intelligence-sharing-with-ukraine-if-government-shuts-down",
+          "data": "2026-12-08"
         }
       ]
     },
@@ -372,20 +347,20 @@
       "nazwa": "Niemcy",
       "grupa": "miejsce",
       "opis": "Polityka Niemiec: rząd, koalicja, wybory, obronność.",
-      "stan": "Minister obrony Boris Pistorius zapowiedział 3.12 jak najszybsze przekazanie Ukrainie pocisków IRIS-T SLM po uszkodzeniu ambasady Niemiec w Kijowie.",
+      "stan": "Ulrich Siegmund z AfD został 8.12 premierem Saksonii-Anhaltu – pierwszy rząd skrajnej prawicy w niemieckim kraju związkowym od II wojny światowej.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
-          "data": "2026-12-04"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/germany-far-right-alternative-for-germany-afd-85c284538c12f85fe6049dab4bfa8ac2",
+          "data": "2026-12-08"
         },
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/04/germany-will-send-ukraine-more-iris-t-air-defense-missiles-after-a-russian-drone-came-down-near-its-embassy-in-kyiv",
-          "data": "2026-12-04"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/",
+          "data": "2026-12-08"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-08"
     },
     {
       "id": "czechy",
@@ -507,25 +482,20 @@
       "nazwa": "Nordyckie",
       "grupa": "miejsce",
       "opis": "Szwecja, Finlandia, Norwegia, Dania, Islandia.",
-      "stan": "Według analizy Reutersa (4.12) Rosja rozbudowuje pięć obiektów wojskowych w pobliżu granic Finlandii i Norwegii.",
+      "stan": "Premier Finlandii Petteri Orpo ogłosił 8.12 w Helsinkach ponad 100 mln euro od koalicji 25 państw i organizacji na ochronę ludności cywilnej Ukrainy.",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/business/aerospace-defense/russia-expands-military-sites-near-finland-tensions-with-europe-mount-2026-12-04/",
-          "data": "2026-12-04"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/european-coalition-pledges-100mn-for-ukraine-civil-protection-finnish-pm-says",
+          "data": "2026-12-08"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/satellite-images-show-expansion-of-russian-military-facilities-near-finnish-border-reuters-reports/",
-          "data": "2026-12-04"
-        },
-        {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/04/russia-expands-military-infrastructure-near-the-borders-with-finland-and-norway-with-signs-of-construction-at-five-sites",
-          "data": "2026-12-04"
+          "url": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/",
+          "data": "2026-12-08"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-08"
     },
     {
       "id": "francja",
@@ -557,20 +527,20 @@
       "nazwa": "WielkaBrytania",
       "grupa": "miejsce",
       "opis": "Polityka Wielkiej Brytanii i jej bezpieczeństwo.",
-      "stan": "Premier Andy Burnham przyjął 7.12 Zełenskiego w Londynie; według Kyiv Independent Wielka Brytania dostarczy Ukrainie od stycznia pakiet pocisków Storm Shadow.",
+      "stan": "Amerykański samolot rozpoznania radiacyjnego WC-135R wylądował 6.12 w bazie RAF Mildenhall po wybuchu w rosyjskim ośrodku jądrowym w Sarowie.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
-          "data": "2026-12-07"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/us-radiation-detection-aircraft-arrives-in-uk-after-deadly-explosion-at-russian-nuclear-center/",
+          "data": "2026-12-08"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/07/us-sends-radiation-reconnaissance-plane-to-europe-after-abnormal-situation-at-russian-nuclear-center",
           "data": "2026-12-07"
         }
       ],
-      "stan_data": "2026-12-07"
+      "stan_data": "2026-12-08"
     },
     {
       "id": "rumunia",
@@ -597,20 +567,20 @@
       "nazwa": "Bałkany",
       "grupa": "miejsce",
       "opis": "Serbia, Bośnia i Hercegowina, Kosowo i inne państwa regionu.",
-      "stan": "W Tiranie tysiące demonstrantów zażądały 28.11 dymisji premiera Albanii Ediego Ramy; osiem osób zostało rannych.",
+      "stan": "Europejska Partia Ludowa zawiesiła 8.12 na rok członkostwo serbskiej SNS za związki z Rosją i Chinami oraz tłumienie protestów.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs",
-          "data": "2026-11-28"
+          "url": "https://www.euronews.com/2026/12/08/epp-suspends-vucics-sns-over-ties-with-russia-and-china",
+          "data": "2026-12-08"
         },
         {
-          "nazwa": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
-          "data": "2026-11-28"
+          "nazwa": "Radio Wolna Europa",
+          "url": "https://www.slobodnaevropa.org/a/srpska-napredna-stranka-epp-suspenzija/33915561.html",
+          "data": "2026-12-08"
         }
       ],
-      "stan_data": "2026-11-28"
+      "stan_data": "2026-12-08"
     },
     {
       "id": "wybory",

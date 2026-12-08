@@ -726,6 +726,18 @@
       "nazwa": "RSF",
       "pelna": "Siły Szybkiego Wsparcia (Rapid Support Forces)",
       "definicja": "Sudańska formacja paramilitarna, która od kwietnia 2023 r. prowadzi wojnę z armią Sudanu o władzę w państwie."
+    },
+    {
+      "id": "afd",
+      "nazwa": "AfD",
+      "pelna": "Alternatywa dla Niemiec (Alternative für Deutschland)",
+      "definicja": "Skrajnie prawicowa, antyimigracyjna partia niemiecka założona w 2013 r.; największa partia opozycyjna w Bundestagu. Część jej oddziałów regionalnych, w tym w Saksonii-Anhalcie, niemiecki kontrwywiad uznał za ugrupowania skrajnie prawicowe (AP, 8.12.2026)."
+    },
+    {
+      "id": "epl",
+      "nazwa": "EPL",
+      "pelna": "Europejska Partia Ludowa (European People's Party, EPP)",
+      "definicja": "Ogólnoeuropejska federacja partii chadeckich i centroprawicowych, tworząca największą frakcję w Parlamencie Europejskim; należą do niej m.in. niemiecka CDU, polska Koalicja Obywatelska i PSL."
     }
   ]
 }

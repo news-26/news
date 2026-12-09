@@ -2931,6 +2931,50 @@
         "Koreckiemu",
         "Koreckim"
       ]
+    },
+    {
+      "id": "walerij-gierasimow",
+      "imie": "Walerij Gierasimow",
+      "funkcja": "Szef Sztabu Generalnego Sił Zbrojnych Federacji Rosyjskiej.",
+      "kraj": [
+        "rosja"
+      ],
+      "zweryfikowano": "2026-12-09",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks",
+          "data": "2026-12-09"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/09/russian-general-staff-chief-valery-gerasimov-says-his-troops-are-about-to-reach-the-ukrainian-city-of-zaporizhzhia-front-line-videos-tell-a-different-story",
+          "data": "2026-12-09"
+        }
+      ],
+      "formy": [
+        "Walerija Gierasimowa",
+        "Walerijowi Gierasimowowi",
+        "Walerijem Gierasimowem",
+        "Gierasimow",
+        "Gierasimowa"
+      ]
+    },
+    {
+      "id": "jurij-slusar",
+      "imie": "Jurij Slusar",
+      "funkcja": "Gubernator obwodu rostowskiego (Rosja).",
+      "kraj": [
+        "rosja"
+      ],
+      "zweryfikowano": "2026-12-09",
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says",
+          "data": "2026-12-09"
+        }
+      ]
     }
   ]
 }

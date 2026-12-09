@@ -6,38 +6,38 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Zełenski uzyskał 8.12 w Helsinkach finansowanie schronów dla ludności cywilnej; rosyjski atak w nocy na 8.12 zabił co najmniej trzy osoby w Winnicy.",
+      "stan": "Rosyjskie ataki zabiły w ciągu doby do 9.12 cztery osoby w Ukrainie; wojskowi USA, UE, NATO, Ukrainy i E5 mają rozmawiać w Brukseli o bezpieczeństwie po wojnie.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/european-coalition-pledges-100mn-for-ukraine-civil-protection-finnish-pm-says",
-          "data": "2026-12-08"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
+          "data": "2026-12-09"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine",
-          "data": "2026-12-08"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-us-europe-to-discuss-peace-efforts-today-kyiv-says/",
+          "data": "2026-12-09"
         }
       ],
-      "stan_data": "2026-12-08"
+      "stan_data": "2026-12-09"
     },
     {
       "id": "front",
       "nazwa": "Front",
       "grupa": "temat",
       "opis": "Działania na linii frontu w Ukrainie; oceny ISW zawsze jako ocena think tanku.",
-      "stan": "8.11 rosyjskie ataki na sieć energetyczną w obwodach dniepropetrowskim i charkowskim; ponad 850 tysięcy odbiorców bez prądu.",
-      "stan_data": "2026-11-08",
+      "stan": "Gierasimow ogłosił 9.12 zdobycie Orichiwa; ukraiński Sztab Generalny i niezależne mapy pokazują miasto pod kontrolą Ukrainy.",
+      "stan_data": "2026-12-09",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/08/russian-strikes-on-ukraine-leave-850000-without-power-as-zelenskyy-reports-drone-attack-on",
-          "data": "2026-11-08"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+          "data": "2026-12-09"
         },
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/russia-ukraine-war-strike-bomb-humanitarian-aid-e64dd583955f11e4cf08ef5af6eaf35b",
-          "data": "2026-11-08"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks",
+          "data": "2026-12-09"
         }
       ]
     },
@@ -46,38 +46,33 @@
       "nazwa": "Rozejm",
       "grupa": "temat",
       "opis": "Rozmowy i propozycje zawieszenia broni w wojnie Rosji z Ukrainą.",
-      "stan": "Rozmowy USA z doradcami E3 w Waszyngtonie (3.12) bez udziału Polski i Włoch; Witkoff nazwał je produktywnymi.",
+      "stan": "Wojskowi USA, UE, NATO, Ukrainy i E5 mają rozmawiać w Brukseli o podziale obowiązków i kosztów bezpieczeństwa Ukrainy po wojnie.",
       "stan_zrodla": [
         {
-          "nazwa": "Radio Wolna Europa",
-          "url": "https://www.rferl.org/a/washington-putin-commitment-ukraine-peace-rubio/33913103.html",
-          "data": "2026-12-04"
-        },
-        {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine",
-          "data": "2026-12-04"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-us-europe-to-discuss-peace-efforts-today-kyiv-says/",
+          "data": "2026-12-09"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-09"
     },
     {
       "id": "rosja",
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Rosyjski atak w nocy na 8.12 objął 11 obwodów Ukrainy; po wybuchu w ośrodku jądrowym w Sarowie amerykański samolot rozpoznania radiacyjnego WC-135R wylądował 6.12 w Wielkiej Brytanii.",
-      "stan_data": "2026-12-08",
+      "stan": "Putin zapowiedział 9.12 zajęcie całego obwodu zaporoskiego i reszty obwodu donieckiego; ukraiński atak na Taganrog zabił osiem osób.",
+      "stan_data": "2026-12-09",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine",
-          "data": "2026-12-08"
+          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks",
+          "data": "2026-12-09"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/us-radiation-detection-aircraft-arrives-in-uk-after-deadly-explosion-at-russian-nuclear-center/",
-          "data": "2026-12-08"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says",
+          "data": "2026-12-09"
         }
       ]
     },
@@ -136,33 +131,28 @@
       "nazwa": "Uzbrojenie",
       "grupa": "temat",
       "opis": "Systemy uzbrojenia, zakupy, produkcja i dostawy: nazwy, liczby, jednostki.",
-      "stan": "UE finansuje dla Ukrainy systemy SAMP/T NG i Piorun (4.12), a Niemcy przekażą dodatkowe pociski IRIS-T SLM z zapasów Bundeswehry (3.12).",
+      "stan": "Wojsko podpisało 9.12 w Świdwinie pięć umów na 360 platform bezzałogowych za około 100 mln zł, z dostawami jeszcze w 2026 r.",
       "stan_zrodla": [
         {
-          "nazwa": "Komisja Europejska",
-          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
-          "data": "2026-12-04"
-        },
-        {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
-          "data": "2026-12-04"
+          "nazwa": "Polska Zbrojna",
+          "url": "https://polska-zbrojna.pl/home/articleshow/47757",
+          "data": "2026-12-09"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-09"
     },
     {
       "id": "przemysl-zbrojeniowy",
       "nazwa": "PrzemysłZbrojeniowy",
       "grupa": "temat",
       "opis": "Polski przemysł zbrojeniowy: kontrakty, targi, prezentacje nowego sprzętu, dostawy, eksport i współprodukcja.",
-      "stan": "Polskie firmy Aeromind, FlyFocus i UMO oraz litewska RSI Europe dostarczą wojsku ok. 3 tys. dronów na mocy umów z 3.12 wartych ok. 130 mln zł.",
-      "stan_data": "2026-12-03",
+      "stan": "Wojsko podpisało 9.12 w Świdwinie pięć umów na 360 platform bezzałogowych za około 100 mln zł, z dostawami jeszcze w 2026 r.",
+      "stan_data": "2026-12-09",
       "stan_zrodla": [
         {
           "nazwa": "Polska Zbrojna",
-          "url": "https://polska-zbrojna.pl/home/articleshow/47722?title=Wiecej-bezzalogowcow-dla-wojska",
-          "data": "2026-12-03"
+          "url": "https://polska-zbrojna.pl/home/articleshow/47757",
+          "data": "2026-12-09"
         }
       ]
     },
@@ -171,20 +161,15 @@
       "nazwa": "ObronnośćPolski",
       "grupa": "temat",
       "opis": "Siły zbrojne RP, procedury obrony powietrznej, budżet obronny.",
-      "stan": "Polskie myśliwce przechwyciły 6.12 rosyjski samolot rozpoznawczy Ił-20 ok. 20 km od Ustki; samolot nie naruszył przestrzeni powietrznej RP.",
+      "stan": "Wojsko podpisało 9.12 w Świdwinie pięć umów na 360 platform bezzałogowych za około 100 mln zł, z dostawami jeszcze w 2026 r.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
-          "data": "2026-12-06"
-        },
-        {
-          "nazwa": "Rzeczpospolita",
-          "url": "https://www.rp.pl/wojsko/art45594651-akcja-nad-baltykiem-polskie-mysliwce-przechwycily-rosyjski-samolot-rozpoznawczy",
-          "data": "2026-12-06"
+          "nazwa": "Polska Zbrojna",
+          "url": "https://polska-zbrojna.pl/home/articleshow/47757",
+          "data": "2026-12-09"
         }
       ],
-      "stan_data": "2026-12-06"
+      "stan_data": "2026-12-09"
     },
     {
       "id": "dyplomacja-rp",
@@ -206,15 +191,20 @@
       "nazwa": "Sankcje",
       "grupa": "temat",
       "opis": "Sankcje UE, USA i innych państw oraz ich omijanie.",
-      "stan": "Według Reutersa chińscy specjaliści pracowali w irańskiej fabryce firmy lotniczej objętej sankcjami USA.",
+      "stan": "Tankowiec Melicertes, zdjęty z unijnej listy sankcyjnej, dostarczył 8.12 rosyjskie LNG do Zeebrugge; USA oskarżyły chińskiego biznesmena o obchodzenie kontroli eksportu chipów.",
       "stan_zrodla": [
         {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/eu-sanctions-under-scrutiny-as-delisted-tanker-delivers-russian-gas-to-belgium",
+          "data": "2026-12-09"
+        },
+        {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
+          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
           "data": "2026-12-08"
         }
       ],
-      "stan_data": "2026-12-08"
+      "stan_data": "2026-12-09"
     },
     {
       "id": "iran",
@@ -236,17 +226,17 @@
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Według Reutersa Pentagon przygotował projekt rozkazu o wstrzymaniu pomocy dla Ukrainy i wycofaniu żołnierzy z Europy na wypadek paraliżu budżetowego; Trump powiedział, że Zełenski dostanie zaproszenie na G20 jeśli zakończy wojnę.",
-      "stan_data": "2026-12-08",
+      "stan": "Kushner zapowiedział rozmowy wojskowych o bezpieczeństwie Ukrainy w Brukseli; Departament Sprawiedliwości oskarżył chińskiego biznesmena o przemyt serwerów Nvidii do Chin.",
+      "stan_data": "2026-12-09",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/",
-          "data": "2026-12-08"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-us-europe-to-discuss-peace-efforts-today-kyiv-says/",
+          "data": "2026-12-09"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/trump-says-zelenskyy-will-get-g20-invitation-if-he-ends-the-war",
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
           "data": "2026-12-08"
         }
       ]
@@ -256,18 +246,18 @@
       "nazwa": "Chiny",
       "grupa": "miejsce",
       "opis": "Chiny w polityce światowej i wobec Europy.",
-      "stan": "Xi Jinping przyjął 8.12 w Pekinie premiera Polski Donalda Tuska; według Reutersa chińscy specjaliści instalowali maszyny w objętej sankcjami USA irańskiej fabryce lotniczej.",
-      "stan_data": "2026-12-08",
+      "stan": "Departament Sprawiedliwości USA oskarżył chińskiego biznesmena o przekierowanie serwerów Nvidii do Chin; według Bloomberga Rosja kupuje od chińskiego dostawcy roboty głębinowe o możliwym zastosowaniu wojskowym.",
+      "stan_data": "2026-12-09",
       "stan_zrodla": [
         {
-          "nazwa": "Rząd ChRL (gov.cn)",
-          "url": "https://english.www.gov.cn/news/202612/08/content_WS6b18060bc6d00ca5f9a0ecdf.html",
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
           "data": "2026-12-08"
         },
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
-          "data": "2026-12-08"
+          "nazwa": "Bloomberg (za Meduzą)",
+          "url": "https://meduza.io/en/news/2026/12/09/russia-is-buying-deep-sea-robots-from-china-that-could-also-be-used-for-military-purposes-bloomberg-reports",
+          "data": "2026-12-09"
         }
       ]
     },
@@ -607,20 +597,15 @@
       "nazwa": "Energia",
       "grupa": "temat",
       "opis": "Ropa, gaz, infrastruktura energetyczna, ceny paliw.",
-      "stan": "Ukraińskie drony trafiły w nocy na 3.12 rafinerię Taneco w Niżniekamsku, jedną z największych w Rosji.",
+      "stan": "Rosyjskie LNG z Jamału trafiło 8.12 do Zeebrugge; unijny zakaz importu w umowach długoterminowych obowiązuje od 1.01.2027.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/",
-          "data": "2026-12-03"
-        },
-        {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
-          "data": "2026-12-03"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/eu-sanctions-under-scrutiny-as-delisted-tanker-delivers-russian-gas-to-belgium",
+          "data": "2026-12-09"
         }
       ],
-      "stan_data": "2026-12-03"
+      "stan_data": "2026-12-09"
     },
     {
       "id": "gospodarka",
@@ -647,35 +632,15 @@
       "nazwa": "Inne",
       "grupa": "temat",
       "opis": "Wątki rzadkie, bez osobnego hashtagu.",
-      "stan": "Eisenkot ogłosił 6.12 rząd mniejszościowy w Izraelu, a Kneset ma głosować nad wotum zaufania w ciągu tygodnia; dron Huti trafił 6.12 w wieżowiec w Rijadzie; Słoweńcy odrzucili w referendum reformy gospodarcze.",
+      "stan": "Huti zaatakowali 9.12 wieżowiec Kingdom Tower w Rijadzie, raniąc co najmniej 13 osób.",
       "stan_zrodla": [
         {
           "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
-          "data": "2026-12-06"
-        },
-        {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
-          "data": "2026-12-06"
-        },
-        {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
-          "data": "2026-12-07"
-        },
-        {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/",
-          "data": "2026-12-06"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/slovenia-referendum-economic-social-reforms-70308e5344f892217abb6ec3ac7cc6c8",
-          "data": "2026-12-07"
+          "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
+          "data": "2026-12-09"
         }
       ],
-      "stan_data": "2026-12-07"
+      "stan_data": "2026-12-09"
     },
     {
       "id": "afryka",

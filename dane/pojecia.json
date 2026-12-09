@@ -738,6 +738,18 @@
       "nazwa": "EPL",
       "pelna": "Europejska Partia Ludowa (European People's Party, EPP)",
       "definicja": "Ogólnoeuropejska federacja partii chadeckich i centroprawicowych, tworząca największą frakcję w Parlamencie Europejskim; należą do niej m.in. niemiecka CDU, polska Koalicja Obywatelska i PSL."
+    },
+    {
+      "id": "e5",
+      "nazwa": "E5",
+      "pelna": "Grupa E5",
+      "definicja": "Nieformalny format pięciu największych państw europejskich w sprawach obronności: Wielkiej Brytanii, Francji, Niemiec, Włoch i Polski. Jego przedstawiciele uczestniczą w rozmowach o gwarancjach bezpieczeństwa dla Ukrainy."
+    },
+    {
+      "id": "local-content",
+      "nazwa": "local content",
+      "pelna": "Zasada udziału krajowego (local content)",
+      "definicja": "Wymóg, by w zamówieniach lub inwestycjach określona część wartości, dostaw lub pracy pochodziła od krajowych firm. Polska stosuje go m.in. w energetyce i przetargach infrastrukturalnych."
     }
   ]
 }

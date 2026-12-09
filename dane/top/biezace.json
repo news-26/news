@@ -1,12 +1,12 @@
 {
- "od": "2026-12-01",
- "do": "2026-12-07",
- "opublikowano": "2026-12-08",
+ "od": "2026-12-02",
+ "do": "2026-12-08",
+ "opublikowano": "2026-12-09",
  "godzina": "06:00",
- "tytul": "Top 10: ostatnie 7 dni (1–7.12.2026)",
+ "tytul": "Top 10: ostatnie 7 dni (2–8.12.2026)",
  "wstep": [
-  "Najważniejsze sprawy z ostatnich 7 dni (1–7.12.2026) – kryteria spełniają w tym tygodniu cztery sprawy. Każda pozycja ma przebieg z datami i źródłami oraz wniosek „Dla Polski”; starsze sprawy są w archiwum miesięcznym.",
-  "Oś tygodnia to **wschodnia flanka NATO po rosyjskich pociskach nad Polską**: 2.12 sekretarz stanu USA Marco Rubio powiedział na spotkaniu ministrów spraw zagranicznych NATO, że zestrzeliwanie rosyjskich rakiet nad Ukrainą przez Polskę nie byłoby kontrowersyjne, jeśli Polska uzgodni je z Kijowem, a 4.12 prezydent Donald Trump powiedział, że zdecydują o tym Polska i Ukraina; sekretarz generalny NATO Mark Rutte powtórzył, że w sojuszu nie ma na to zgody, a Kreml zapowiedział „symetryczne działania”. 1.12 Estonia zablokowała betonowymi blokami przejścia graniczne z Rosją, zamknięte dzień wcześniej na co najmniej pół roku po próbie podpalenia zakładu produkującego drony, a 2.12 tamtejsza prokuratura poinformowała o kolejnej próbie sabotażu w tym zakładzie. Rosja trzy dni z rzędu atakowała Kijów w ciągu dnia: 2.12 drony zabiły w centrum miasta co najmniej osiem osób, a atak na dworzec w Charkowie – co najmniej sześć; 3.12 uderzenie w centrum handlowe na Obołoni zabiło co najmniej cztery osoby, a Niemcy zapowiedziały szybkie przekazanie Ukrainie dodatkowych pocisków IRIS-T SLM po upadku drona przy swojej ambasadzie; w ciągu doby do 5.12 rosyjskie ataki zabiły co najmniej osiem osób, a Kaja Kallas oceniła, że mogą być zbrodniami wojennymi; w ciągu doby do 6.12 w obwodzie zaporoskim zginęło pięć osób, a w Zaporożu dron uderzył w ludzi przy świątecznej choince. Ukraina uderzała w rosyjskie zaplecze: w nocy na 3.12 drony trafiły rafinerię Taneco w Tatarstanie, w nocy na 4.12 – zakłady materiałów wybuchowych w Dzierżyńsku, a według Reutersa produkcja benzyny w Rosji spadła w listopadzie o ok. 24%."
+  "Najważniejsze sprawy z ostatnich 7 dni (2–8.12.2026) – kryteria spełniają w tym tygodniu cztery sprawy. Każda pozycja ma przebieg z datami i źródłami oraz wniosek „Dla Polski”; starsze sprawy są w archiwum miesięcznym.",
+  "Oś tygodnia to **wschodnia flanka NATO po rosyjskich pociskach nad Polską**: 2.12 sekretarz stanu USA Marco Rubio powiedział na spotkaniu ministrów spraw zagranicznych NATO, że zestrzeliwanie rosyjskich rakiet nad Ukrainą przez Polskę nie byłoby kontrowersyjne, jeśli Polska uzgodni je z Kijowem, a 4.12 prezydent Donald Trump powiedział, że zdecydują o tym Polska i Ukraina; sekretarz generalny NATO Mark Rutte powtórzył, że w sojuszu nie ma na to zgody, a Kreml zapowiedział „symetryczne działania”. 2.12 estońska prokuratura poinformowała o kolejnej próbie sabotażu w zakładzie produkującym drony, po którego pierwszej próbie podpalenia Estonia zamknęła przejścia graniczne z Rosją na co najmniej pół roku. Rosja trzy dni z rzędu atakowała Kijów w ciągu dnia: 2.12 drony zabiły w centrum miasta co najmniej osiem osób, a atak na dworzec w Charkowie – co najmniej sześć; 3.12 uderzenie w centrum handlowe na Obołoni zabiło co najmniej cztery osoby, a Niemcy zapowiedziały szybkie przekazanie Ukrainie dodatkowych pocisków IRIS-T SLM po upadku drona przy swojej ambasadzie; w ciągu doby do 5.12 rosyjskie ataki zabiły co najmniej osiem osób, w ciągu doby do 6.12 w obwodzie zaporoskim zginęło pięć osób, a w nocy na 8.12 atak pod Winnicą zabił co najmniej trzy osoby, gdy Rosja uderzała w energetykę 11 obwodów. Ukraina uderzała w rosyjskie zaplecze: w nocy na 3.12 drony trafiły rafinerię Taneco w Tatarstanie, w nocy na 4.12 – zakłady materiałów wybuchowych w Dzierżyńsku, a według Reutersa produkcja benzyny w Rosji spadła w listopadzie o ok. 24%."
  ],
  "kryteria": "Do zestawienia trafia wydarzenie, które spełnia trzy warunki: zmieniło stan rzeczy w ostatnich 7 dniach (zapadła decyzja, zmieniła się władza, powstała nowa zdolność wojskowa albo incydent miał realne następstwo – retoryka i zapowiedzi bez terminu nie wystarczą), ma konkretny skutek dla Polski lub Europy albo dla sytuacji międzynarodowej i jest udokumentowane w wydaniach dziennych z tego okresu. Przy wątkach trwających miesiącami liczy się zmiana w tygodniu, a nie sam wątek; tytuł opisuje najnowszy fakt. Gdy kryteria spełnia mniej niż dziesięć spraw, lista jest krótsza. Kolejność ustala autor według wpływu na bezpieczeństwo i interesy Polski, potem skali, potem trwałości skutków. Ranking jest więc oceną, a nie faktem; fakty mają źródła, oceny – autora.",
  "pozycje": [
@@ -225,10 +225,10 @@
   },
   {
    "id": "wojna-powietrzna",
-   "tytul": "Rosyjskie ataki zabijają w obwodzie zaporoskim w ciągu doby do 6.12 pięć osób, a w Zaporożu dron uderza w ludzi przy świątecznej choince; 2.12 i 3.12 rosyjskie drony zabijają w Kijowie co najmniej osiem i cztery osoby w dziennych atakach",
+   "tytul": "Rosyjski atak zabija w nocy na 8.12 co najmniej trzy osoby pod Winnicą i uderza w infrastrukturę energetyczną 11 obwodów; 2.12 i 3.12 rosyjskie drony zabijają w Kijowie co najmniej osiem i cztery osoby w dziennych atakach",
    "data": [
     "2026-12-02",
-    "2026-12-06"
+    "2026-12-08"
    ],
    "tagi": [
     "front",
@@ -236,7 +236,7 @@
     "rosja",
     "energia"
    ],
-   "lead": "W rosyjskich atakach na obwód zaporoski **zginęło w ciągu doby do 6.12 pięć osób, a 40 zostało rannych**; w Zaporożu dron uderzył 5.12 w ludzi zebranych przy świątecznej choince, raniąc pięć osób, w tym dwoje małych dzieci. Według Kyiv Independent w całej Ukrainie zginęło w ciągu tej doby 13 osób. Dobę wcześniej, według władz ukraińskich, w rosyjskich atakach pociskami balistycznymi, manewrującymi i dronami **zginęło co najmniej osiem osób**, w tym dwie w kijowskiej dzielnicy Dniprowskiej; wysoka przedstawiciel UE {{o:kaja-kallas|Kaja Kallas}} oświadczyła 5.12, że ataki na cele cywilne mogą być zbrodniami wojennymi. Wcześniej Rosja trzy dni z rzędu atakowała Kijów w ciągu dnia. 2.12 rosyjskie drony **zabiły w centrum Kijowa co najmniej osiem osób**, a rosyjski atak na dworzec autobusowy w Charkowie **zabił co najmniej sześć osób**. 3.12 **uderzenie drona w centrum handlowe w kijowskiej dzielnicy Obołoń zabiło co najmniej cztery osoby**, a władze miasta ogłosiły 4.12 dniem żałoby. Jeden z dronów spadł 2.12 w pobliżu ambasady Niemiec – 3.12 minister spraw zagranicznych Niemiec {{o:johann-wadephul|Johann Wadephul}} wezwał w tej sprawie ambasadora Rosji, a minister obrony {{o:boris-pistorius|Boris Pistorius}} ogłosił, że Niemcy **jak najszybciej przekażą Ukrainie dodatkowe pociski {{p:iris-t-slm|IRIS-T SLM}} z zapasów Bundeswehry**. 1.12 Rosja zaatakowała Kijów i Czerkasy pociskami manewrującymi i balistycznymi; według Kyiv Independent w Kijowie zginęło co najmniej pięć osób, a według OSW pociski zniszczyły w Czerkasach **fragment mostu na Dnieprze**. W nocy na 30.11 rosyjskie drony i rakiety trafiły w **obiekty energetyczne w kilku obwodach Ukrainy**. **Ukraina od 22.11 nie eksportuje energii elektrycznej.**",
+   "lead": "Rosyjski atak w nocy na 8.12 **zabił co najmniej trzy osoby i ranił 13 na przedmieściach Winnicy**; według premiera Ukrainy {{o:serhij-koreckyj|Serhija Koreckiego}} Rosja zaatakowała tej nocy 11 obwodów, przede wszystkim infrastrukturę energetyczną. W rosyjskich atakach na obwód zaporoski **zginęło w ciągu doby do 6.12 pięć osób, a 40 zostało rannych**; w Zaporożu dron uderzył 5.12 w ludzi zebranych przy świątecznej choince, raniąc pięć osób, w tym dwoje małych dzieci. Według Kyiv Independent w całej Ukrainie zginęło w ciągu tej doby 13 osób. Dobę wcześniej, według władz ukraińskich, w rosyjskich atakach pociskami balistycznymi, manewrującymi i dronami **zginęło co najmniej osiem osób**, w tym dwie w kijowskiej dzielnicy Dniprowskiej; wysoka przedstawiciel UE {{o:kaja-kallas|Kaja Kallas}} oświadczyła 5.12, że ataki na cele cywilne mogą być zbrodniami wojennymi. Wcześniej Rosja trzy dni z rzędu atakowała Kijów w ciągu dnia. 2.12 rosyjskie drony **zabiły w centrum Kijowa co najmniej osiem osób**, a rosyjski atak na dworzec autobusowy w Charkowie **zabił co najmniej sześć osób**. 3.12 **uderzenie drona w centrum handlowe w kijowskiej dzielnicy Obołoń zabiło co najmniej cztery osoby**, a władze miasta ogłosiły 4.12 dniem żałoby. Jeden z dronów spadł 2.12 w pobliżu ambasady Niemiec – 3.12 minister spraw zagranicznych Niemiec {{o:johann-wadephul|Johann Wadephul}} wezwał w tej sprawie ambasadora Rosji, a minister obrony {{o:boris-pistorius|Boris Pistorius}} ogłosił, że Niemcy **jak najszybciej przekażą Ukrainie dodatkowe pociski {{p:iris-t-slm|IRIS-T SLM}} z zapasów Bundeswehry**. 1.12 Rosja zaatakowała Kijów i Czerkasy pociskami manewrującymi i balistycznymi; według Kyiv Independent w Kijowie zginęło co najmniej pięć osób, a według OSW pociski zniszczyły w Czerkasach **fragment mostu na Dnieprze**. W nocy na 30.11 rosyjskie drony i rakiety trafiły w **obiekty energetyczne w kilku obwodach Ukrainy**. **Ukraina od 22.11 nie eksportuje energii elektrycznej.**",
    "omowienie": [
     "Według mera Charkowa Ihora Terechowa, cytowanego przez Kyiv Independent, w ataku na dworzec autobusowy 2.12 Rosja użyła odrzutowej amunicji krążącej {{p:banderol|Banderol}}; ponad dziesięć osób zostało rannych. W ataku na Kijów 1.12 rannych zostały 62 osoby.",
     "Odłamki pocisków uszkodziły 1.12 w Kijowie rezydencję ambasadora Wielkiej Brytanii. Według ukraińskich Sił Powietrznych Rosja wystrzeliła tego ranka 36 pocisków manewrujących i 4 balistyczne, z których zestrzelono 23.",
@@ -773,6 +773,23 @@
        "data": "2026-12-06"
       }
      ]
+    },
+    {
+     "data": "2026-12-08",
+     "tekst": "Rosyjski atak w nocy na 8.12 **zabił co najmniej trzy osoby i ranił 13 na przedmieściach Winnicy**, podała szefowa obwodowej administracji wojskowej Natalia Zabołotna. Premier Ukrainy {{o:serhij-koreckyj|Serhij Koreckyj}} podał, że Rosja zaatakowała tej nocy 11 obwodów, przede wszystkim infrastrukturę energetyczną.",
+     "etap": "W TOKU",
+     "zrodla": [
+      {
+       "nazwa": "Euronews",
+       "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine",
+       "data": "2026-12-08"
+      },
+      {
+       "nazwa": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
+       "data": "2026-12-08"
+      }
+     ]
     }
    ],
    "oceny": [],
@@ -803,16 +820,14 @@
     "2026-12-03#z2",
     "2026-12-04#z2",
     "2026-12-05#z1",
-    "2026-12-06#z1"
+    "2026-12-06#z1",
+    "2026-12-08#z4"
    ]
   },
   {
    "id": "estonia-granica",
-   "tytul": "Estonia blokuje 1.12 betonowymi blokami i drutem żyletkowym przejścia graniczne z Rosją, zamknięte na co najmniej sześć miesięcy po próbie podpalenia zakładu zbrojeniowego Threod Systems; estońska prokuratura informuje 2.12 o kolejnej próbie sabotażu w tych zakładach",
-   "data": [
-    "2026-12-01",
-    "2026-12-02"
-   ],
+   "tytul": "Estońska prokuratura informuje 2.12 o kolejnej próbie sabotażu w zakładach producenta dronów Threod Systems, po których pierwszej próbie podpalenia Estonia zamknęła przejścia graniczne z Rosją na co najmniej sześć miesięcy",
+   "data": "2026-12-02",
    "tagi": [
     "estonia",
     "rosja",
@@ -1332,20 +1347,12 @@
  ],
  "czego_nie_ma": [
   {
-   "tekst": "Sprawy z poprzednich tygodni bez nowych faktów w tym tygodniu (m.in. umowa Polski i Wielkiej Brytanii o pocisku CAMM-MR, wyrok Europejskiego Trybunału Praw Człowieka w sprawie Usnarza Górnego i atak na statek Sparta II w Zatoce Fińskiej – wszystkie z 24.11, propozycja nowych ceł USA z 24.11, doniesienia o rosyjskim satelicie z głowicą jądrową z 23–24.11, wydalenie pracownika zakładu Enefit z Estonii z 25.11) są w archiwum za listopad 2026; z pozycji o pociskach nad Polską i o granicy Estonii w oknie są tylko fakty od 1.12, z pozycji o ukraińskich uderzeniach w Rosji – od 2.12. Z okna wypadły podpisanie przez Władimira Putina budżetu Rosji na lata 2027–2029 z rekordowymi wydatkami na obronność (30.11) oraz sprawy z wydania z 30.11 (m.in. wybory w Hiszpanii, druga kadencja premiera Szwecji Ulfa Kristerssona, umowa serwisowa na czołgi Abrams i początek procesu byłego prezydenta Filipin Rodrigo Duterte). Ataki Iranu i amerykańska blokada irańskich portów w rejonie Cieśniny Ormuz (w archiwum za listopad, ostatni fakt z 26.11) mają w oknie tylko pojedyncze incydenty: groźbę oficera Korpusu Strażników Rewolucji z 1.12, katastrofę myśliwca F-16 z 4.12 i ostrzelanie tankowca 6.12 (wpisy niżej) – bez nowej decyzji którejkolwiek ze stron.",
+   "tekst": "Sprawy z poprzednich tygodni bez nowych faktów w tym tygodniu (m.in. umowa Polski i Wielkiej Brytanii o pocisku CAMM-MR, wyrok Europejskiego Trybunału Praw Człowieka w sprawie Usnarza Górnego i atak na statek Sparta II w Zatoce Fińskiej – wszystkie z 24.11, propozycja nowych ceł USA z 24.11, doniesienia o rosyjskim satelicie z głowicą jądrową z 23–24.11, wydalenie pracownika zakładu Enefit z Estonii z 25.11) są w archiwum za listopad 2026; z pozycji o pociskach nad Polską, o granicy Estonii i o ukraińskich uderzeniach w Rosji w oknie są tylko fakty od 2.12. Z okna wypadły sprawy z wydania z 1.12 (m.in. rozmowy naczelnego dowódcy sił NATO w Europie gen. Alexusa Grynkewicha w Kijowie o gwarancjach bezpieczeństwa dla Ukrainy z 30.11, raport Biura Wysokiego Komisarza ONZ ds. Praw Człowieka o prawdopodobnych zbrodniach wojennych Izraela w Libanie i podpalenie kościołów na Zachodnim Brzegu z 1.12 oraz sprawy odrzucone wtedy z braku drugiego źródła). Ataki Iranu i amerykańska blokada irańskich portów w rejonie Cieśniny Ormuz (w archiwum za listopad, ostatni fakt z 26.11) mają w oknie tylko pojedyncze incydenty: groźbę oficera Korpusu Strażników Rewolucji z 1.12, katastrofę myśliwca F-16 z 4.12 i ostrzelanie tankowca 6.12 (wpisy niżej) – bez nowej decyzji którejkolwiek ze stron.",
    "prog": "następstwo"
   },
   {
    "tekst": "Wizyta państwowa przywódcy Korei Północnej Kim Dzong Una w Chinach (od 1.12 w Pekinie, pierwsza od 44 lat), zakończona zapowiedzią Xi Jinpinga i Kima z 1–2.12 rozszerzenia współpracy gospodarczej i handlowej oraz rozbudowy infrastruktury przygranicznej – zapowiedzi bez konkretnych umów.",
    "prog": "następstwo"
-  },
-  {
-   "tekst": "Rozmowy naczelnego dowódcy sił NATO w Europie gen. Alexusa Grynkewicha w Kijowie z ukraińskimi władzami i delegacją UE o gwarancjach bezpieczeństwa dla Ukrainy (30.11), które według Wołodymyra Zełenskiego „nabierają konkretnego kształtu”, umowy koalicyjne Gadiego Eisenkota z kluczowymi partnerami w Izraelu (1.12), raport Biura Wysokiego Komisarza ONZ ds. Praw Człowieka z 1.12 o prawdopodobnych zbrodniach wojennych Izraela w Libanie i podpalenie przez izraelskich osadników kościołów w palestyńskich wsiach Tajba i Abud na Zachodnim Brzegu (1.12, według Reutersa) – rozmowy bez porozumienia, rząd jeszcze nie powstał, raport bez nowej decyzji i skutek regionalny.",
-   "prog": "następstwo"
-  },
-  {
-   "tekst": "Atak dronem Huti na stację gazu w Chamis Muszajt w Arabii Saudyjskiej według Al Jazeery, próby wznowienia przez Katar i Pakistan rozmów USA z Iranem, limity sprzedaży benzyny na stacjach Gazprom Nieft, odłożenie przez OPEC+ decyzji o limitach wydobycia na 2027 r. do czerwca, kolejna partia celowników EOTech dla wojska według Milmagu i umowa dziewięciu państw o utworzeniu Banku Obrony, Bezpieczeństwa i Odporności (DSRB) według Meduzy (29.11–1.12) – w wydaniu z 1.12 w „Czego tu nie ma” z braku drugiego źródła z poziomów 1–2.",
-   "prog": "dokumentacja"
   },
   {
    "tekst": "Przechwycenie przez polskie myśliwce MiG-29 rosyjskiego samolotu rozpoznawczego Ił-20 nad Bałtykiem 1.12, 2.12 i 6.12 (6.12 ok. 20 km od Ustki) (lot nad wodami międzynarodowymi bez transpondera i planu lotu, bez naruszenia polskiej przestrzeni powietrznej), zapowiedź prezydenta Litwy Gitanasa Nausėdy z 1.12 wysłania dodatkowych jednostek wojskowych na granicę z obwodem królewieckim i prośba ministra spraw zagranicznych Rumunii z 2.12 o dodatkowe systemy antydronowe NATO (według Reutersa) – rutynowe przechwycenie bez naruszenia granicy, zapowiedź bez skali i terminu oraz prośba bez decyzji sojuszu.",
@@ -1412,9 +1419,21 @@
    "prog": "następstwo"
   },
   {
-   "tekst": "Pomoc niemieckiego wywiadu BND dla Ukrainy we wskazywaniu celów w Rosji według Kyiv Independent (za Tagesschau), gotowość UE do rozmów z Rosją według Euronews, planowana wymiana ponad 1000 jeńców i ofiary rosyjskich ataków z doby do 7.12 według Kyiv Independent, blokady dróg w Bejrucie przez zwolenników Hezbollahu według Euronews, przylot amerykańskiego samolotu rozpoznania radiacyjnego WC-135R do bazy RAF Mildenhall według Meduzy, trafienie tankowca w Cieśninie Ormuz według Al Jazeery i spotkanie prezydenta Karola Nawrockiego z ministrem obrony narodowej i szefem Sztabu Generalnego według TVN24 (6–7.12) – w wydaniu z 7.12 w „Czego tu nie ma” z braku drugiego źródła z poziomów 1–2.",
+   "tekst": "Pomoc niemieckiego wywiadu BND dla Ukrainy we wskazywaniu celów w Rosji według Kyiv Independent (za Tagesschau), gotowość UE do rozmów z Rosją według Euronews, planowana wymiana ponad 1000 jeńców i ofiary rosyjskich ataków z doby do 7.12 według Kyiv Independent, blokady dróg w Bejrucie przez zwolenników Hezbollahu według Euronews, trafienie tankowca w Cieśninie Ormuz według Al Jazeery i spotkanie prezydenta Karola Nawrockiego z ministrem obrony narodowej i szefem Sztabu Generalnego według TVN24 (6–7.12) – w wydaniu z 7.12 w „Czego tu nie ma” z braku drugiego źródła z poziomów 1–2.",
+   "prog": "dokumentacja"
+  },
+  {
+   "tekst": "Projekt rozkazu sekretarza obrony USA Pete'a Hegsetha o wstrzymaniu całego wsparcia USA dla Ukrainy i wycofaniu amerykańskich żołnierzy z Europy, jeśli Kongres nie uchwali do 12.12 finansowania rządu federalnego (8.12, według Reutersa), spotkanie premiera Donalda Tuska z przewodniczącym Chin Xi Jinpingiem w Pekinie (8.12) i słowa prezydenta USA Donalda Trumpa, że nie myślał o zaproszeniu Wołodymyra Zełenskiego na szczyt G20 w Miami (8.12) – projekt niepodpisany, zależny od głosowania w Kongresie (wróci do oceny po 12.12), rozmowy bez umów oraz retoryka bez decyzji.",
+   "prog": "następstwo"
+  },
+  {
+   "tekst": "Wybór Ulricha Siegmunda z Alternatywy dla Niemiec na premiera Saksonii-Anhaltu – pierwszy rząd skrajnej prawicy w niemieckim kraju związkowym od II wojny światowej (8.12), zawieszenie przez Europejską Partię Ludową na rok członkostwa rządzącej w Serbii Serbskiej Partii Postępowej (8.12), ponad 100 mln euro od koalicji 25 państw i organizacji na schrony dla ludności cywilnej Ukrainy ogłoszone w Helsinkach (8.12), lądowanie amerykańskiego samolotu rozpoznania radiacyjnego WC-135R w bazie RAF Mildenhall po wybuchu w Sarowie (6.12), pomoc chińskich specjalistów przy instalacji maszyn w irańskiej fabryce objętej sankcjami USA (8.12, według Reutersa) i zabiegi Gadiego Eisenkota o poparcie przed głosowaniem nad wotum zaufania w Knesecie (7.12, według Reutersa) – zmiana władzy na szczeblu kraju związkowego bez wpływu na politykę zagraniczną Niemiec, decyzja partyjna bez skutku dla państwa, wsparcie niewielkiej skali, przelot bez ustalonego związku z wybuchem, doniesienie bez decyzji i rząd jeszcze bez wotum zaufania.",
+   "prog": "następstwo"
+  },
+  {
+   "tekst": "Wezwanie Wołodymyra Zełenskiego do zestrzeliwania przez państwa partnerskie rosyjskich pocisków nad zachodnią Ukrainą i słowa ministra obrony narodowej Władysława Kosiniaka-Kamysza, że Polska nie zamierza tego robić, sfałszowany zapis rozmowy o blokadzie obwodu królewieckiego w rozmowach Steve'a Witkoffa i Jareda Kushnera oraz apel Dumy Państwowej, krytyka reform praworządności na Ukrainie przez Komisję Europejską, rosyjskie LNG w Zeebrugge, groźby sekretarza skarbu USA Scotta Bessenta wobec Iranu, grecko-bahrajńska „grupa przyjaciół” wolności żeglugi w ONZ, przekierowanie chipów Nvidii przez menedżera firmy Megaspeed i zatrzymanie w Australii mężczyzny podejrzanego o zbieranie informacji dla Chin (4–8.12) – w wydaniu z 8.12 w „Czego tu nie ma” z braku drugiego źródła z poziomów 1–2.",
    "prog": "dokumentacja"
   }
  ],
- "nota": "Zestawienie kroczące za 1–7.12.2026. Z okna wypadło podpisanie przez Władimira Putina budżetu Rosji na lata 2027–2029 (ostatni fakt z 30.11, bez nowego faktu w oknie) – wpis w „Czego tu nie ma”. Pozycja o granicy Estonii dostała nowy tytuł i datę, bo zamknięcie przejść 30.11 jest już poza oknem; tytuł opisuje zablokowanie przejść 1.12 i kolejną próbę sabotażu 2.12. Nowych spraw nie dodano; lista ma cztery pozycje, kolejność bez zmian. Sprawy z „W skrócie” i zarysu z 7.12 (szczyt Platformy Krymskiej i zapowiedź dostaw Storm Shadow, rząd mniejszościowy Eisenkota, przyczyna katastrofy F-16, ostrzelanie tankowca, RPA i szczyt G20, wynik wyborów w Gambii i pozostałe) są w „Czego tu nie ma”; usunięto wpisy o sprawach z wydania z 30.11, które wypadło z okna. Wpisy „Czego tu nie ma” z wydania z 7.12 przejrzano bez korekt: dla żadnej z odrzuconych spraw nie znaleziono drugiego niezależnego źródła z poziomów 1–2. Fakty pochodzą z wydań dziennych i ich źródeł; kolejność to ocena autora."
+ "nota": "Zestawienie kroczące za 2–8.12.2026. Z okna wypadło wydanie z 1.12; pozycja o granicy Estonii dostała nowy tytuł i datę, bo zablokowanie przejść 1.12 jest już poza oknem – tytuł opisuje próbę sabotażu z 2.12. Do pozycji o rosyjskich atakach na Ukrainę dopisano atak z nocy na 8.12 (Winnica, energetyka w 11 obwodach) i zmieniono jej tytuł oraz datę. Nowych spraw nie dodano; lista ma cztery pozycje, kolejność bez zmian. Projekt rozkazu Pentagonu o wstrzymaniu pomocy dla Ukrainy i wycofaniu żołnierzy z Europy jest w „Czego tu nie ma”, bo pozostaje niepodpisany i zależy od głosowania w Kongresie do 12.12. Pozostałe sprawy z „W skrócie” i zarysu z 8.12 (wizyta Donalda Tuska w Pekinie, premier z AfD w Saksonii-Anhalcie, schrony dla Ukrainy, G20, zawieszenie SNS w EPL i inne) są w „Czego tu nie ma”; usunięto wpisy o sprawach z wydania z 1.12. Wpisy „Czego tu nie ma” z wydania z 8.12 przejrzano bez korekt: dla żadnej z odrzuconych spraw nie znaleziono drugiego niezależnego źródła z poziomów 1–2. Fakty pochodzą z wydań dziennych i ich źródeł; kolejność to ocena autora."
 }

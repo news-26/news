@@ -6,37 +6,57 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Rosyjskie ataki zabiły w ciągu doby do 9.12 cztery osoby w Ukrainie; wojskowi USA, UE, NATO, Ukrainy i E5 mają rozmawiać w Brukseli o bezpieczeństwie po wojnie.",
+      "stan": "Putin nazwał 10.12 zajęcie całego Donbasu nieuniknionym; Rubio nazwał Zełenskiego „niewdzięcznym”; decyzja UE o pożyczce 45 mld euro dla Ukrainy opóźni się do stycznia.",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
+          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/10/nuclear-weapons-the-war-in-ukraine-stalin-and-zoomers-four-hours-of-putin-s-direct-line-call-in-show-in-four-short-paragraphs",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
           "data": "2026-12-09"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-us-europe-to-discuss-peace-efforts-today-kyiv-says/",
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21",
           "data": "2026-12-09"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/how-spains-government-handover-spat-blew-up-eu-budget-talks",
+          "data": "2026-12-10"
         }
       ],
-      "stan_data": "2026-12-09"
+      "stan_data": "2026-12-10"
     },
     {
       "id": "front",
       "nazwa": "Front",
       "grupa": "temat",
       "opis": "Działania na linii frontu w Ukrainie; oceny ISW zawsze jako ocena think tanku.",
-      "stan": "Gierasimow ogłosił 9.12 zdobycie Orichiwa; ukraiński Sztab Generalny i niezależne mapy pokazują miasto pod kontrolą Ukrainy.",
-      "stan_data": "2026-12-09",
+      "stan": "Ukraiński atak na Taganrog z 9.12 zabił według gubernatora obwodu rostowskiego 14 osób; celem były zakłady produkcji dronów.",
+      "stan_data": "2026-12-10",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
-          "data": "2026-12-09"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
+          "data": "2026-12-10"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks",
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
           "data": "2026-12-09"
         }
       ]
@@ -46,33 +66,58 @@
       "nazwa": "Rozejm",
       "grupa": "temat",
       "opis": "Rozmowy i propozycje zawieszenia broni w wojnie Rosji z Ukrainą.",
-      "stan": "Wojskowi USA, UE, NATO, Ukrainy i E5 mają rozmawiać w Brukseli o podziale obowiązków i kosztów bezpieczeństwa Ukrainy po wojnie.",
+      "stan": "Putin nie podał 10.12 terminu zakończenia wojny; sekretarz stanu USA Rubio ocenił rozmowy pokojowe ponuro i nazwał Zełenskiego „niewdzięcznym”.",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-us-europe-to-discuss-peace-efforts-today-kyiv-says/",
+          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/10/nuclear-weapons-the-war-in-ukraine-stalin-and-zoomers-four-hours-of-putin-s-direct-line-call-in-show-in-four-short-paragraphs",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
+          "data": "2026-12-09"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21",
           "data": "2026-12-09"
         }
       ],
-      "stan_data": "2026-12-09"
+      "stan_data": "2026-12-10"
     },
     {
       "id": "rosja",
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Putin zapowiedział 9.12 zajęcie całego obwodu zaporoskiego i reszty obwodu donieckiego; ukraiński atak na Taganrog zabił osiem osób.",
-      "stan_data": "2026-12-09",
+      "stan": "Putin nie podał 10.12 terminu końca wojny i nazwał zajęcie Donbasu nieuniknionym; Rosatom podał sześć ofiar wybuchu w ośrodku jądrowym w Sarowie.",
+      "stan_data": "2026-12-10",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks",
-          "data": "2026-12-09"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
+          "data": "2026-12-10"
         },
         {
           "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says",
-          "data": "2026-12-09"
+          "url": "https://meduza.io/en/feature/2026/12/10/nuclear-weapons-the-war-in-ukraine-stalin-and-zoomers-four-hours-of-putin-s-direct-line-call-in-show-in-four-short-paragraphs",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/business/aerospace-defense/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-2026-12-10/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/10/reuters-identifies-six-employees-killed-in-last-week-s-accidental-blast-at-russia-s-top-nuclear-weapons-lab-two-scientists-had-been-working-on-experimental-systems-for-the-defense-ministry",
+          "data": "2026-12-10"
         }
       ]
     },
@@ -81,15 +126,20 @@
       "nazwa": "Królewiec",
       "grupa": "miejsce",
       "opis": "Obwód królewiecki: militaryzacja, tranzyt, napięcia z NATO.",
-      "stan": "Minister spraw zagranicznych Francji zapewnił 6.12 na Litwie, że Europa nie zamierza blokować obwodu królewieckiego.",
+      "stan": "Putin ogłosił 10.12 rozkazy wzmocnienia obrony obwodu królewieckiego; według Zełenskiego Rosja planuje tam nową armię liczącą ponad 40 tys. żołnierzy.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says",
-          "data": "2026-12-06"
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/10/putin-demands-macron-and-british-prime-minister-andy-burnham-personally-deny-fake-transcript-of-them-plotting-to-blockade-kaliningrad",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
+          "data": "2026-12-10"
         }
       ],
-      "stan_data": "2026-12-06"
+      "stan_data": "2026-12-10"
     },
     {
       "id": "bialorus",
@@ -161,15 +211,25 @@
       "nazwa": "ObronnośćPolski",
       "grupa": "temat",
       "opis": "Siły zbrojne RP, procedury obrony powietrznej, budżet obronny.",
-      "stan": "Wojsko podpisało 9.12 w Świdwinie pięć umów na 360 platform bezzałogowych za około 100 mln zł, z dostawami jeszcze w 2026 r.",
+      "stan": "Rada UE i Parlament Europejski uzgodniły 10.12 przepisy o mobilności wojskowej, a według PAP trzy korytarze biegną przez Polskę; Putin zapowiedział wzmocnienie obwodu królewieckiego.",
       "stan_zrodla": [
         {
-          "nazwa": "Polska Zbrojna",
-          "url": "https://polska-zbrojna.pl/home/articleshow/47757",
-          "data": "2026-12-09"
+          "nazwa": "Rada UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "PAP (za Polsat News)",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-10/porozumienie-ws-wojskowej-strefy-schengen-szef-mon-wskazal-korzysci-dla-polski/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/10/putin-demands-macron-and-british-prime-minister-andy-burnham-personally-deny-fake-transcript-of-them-plotting-to-blockade-kaliningrad",
+          "data": "2026-12-10"
         }
       ],
-      "stan_data": "2026-12-09"
+      "stan_data": "2026-12-10"
     },
     {
       "id": "dyplomacja-rp",
@@ -226,18 +286,33 @@
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Kushner zapowiedział rozmowy wojskowych o bezpieczeństwie Ukrainy w Brukseli; Departament Sprawiedliwości oskarżył chińskiego biznesmena o przemyt serwerów Nvidii do Chin.",
-      "stan_data": "2026-12-09",
+      "stan": "Rubio nazwał 9.12 Zełenskiego „niewdzięcznym”; dyrektor FBI Kash Patel odbył wizytę w Rosji; Senat nie uzgodnił jeszcze finansowania rządu.",
+      "stan_data": "2026-12-10",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-us-europe-to-discuss-peace-efforts-today-kyiv-says/",
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
           "data": "2026-12-09"
         },
         {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21",
+          "data": "2026-12-09"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b",
+          "data": "2026-12-10"
+        },
+        {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
-          "data": "2026-12-08"
+          "url": "https://www.reuters.com/legal/government/divided-us-congress-lurches-toward-weekend-government-shutdown-2026-12-10/",
+          "data": "2026-12-10"
         }
       ]
     },
@@ -246,17 +321,12 @@
       "nazwa": "Chiny",
       "grupa": "miejsce",
       "opis": "Chiny w polityce światowej i wobec Europy.",
-      "stan": "Departament Sprawiedliwości USA oskarżył chińskiego biznesmena o przekierowanie serwerów Nvidii do Chin; według Bloomberga Rosja kupuje od chińskiego dostawcy roboty głębinowe o możliwym zastosowaniu wojskowym.",
-      "stan_data": "2026-12-09",
+      "stan": "Komisja Europejska przedstawiła 9.12 pakiet DiversifyEU wymierzony według AP głównie w zależność UE od Chin; MSZ Chin zapowiedziało ochronę swoich interesów.",
+      "stan_data": "2026-12-10",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
-          "data": "2026-12-08"
-        },
-        {
-          "nazwa": "Bloomberg (za Meduzą)",
-          "url": "https://meduza.io/en/news/2026/12/09/russia-is-buying-deep-sea-robots-from-china-that-could-also-be-used-for-military-purposes-bloomberg-reports",
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884",
           "data": "2026-12-09"
         }
       ]
@@ -286,20 +356,30 @@
       "nazwa": "UE",
       "grupa": "temat",
       "opis": "Unia Europejska: Rada, Komisja, obronność, budżet WRF 2028–2034.",
-      "stan": "Komisja Europejska wypłaciła 4.12 Ukrainie 1,79 mld euro z wojskowej części pożyczki o wartości 90 mld euro, m.in. na systemy SAMP/T NG i Piorun.",
+      "stan": "Rozmowy o budżecie UE 2028–2034 przeniesiono 10.12 na drugą połowę stycznia; Komisja przedstawiła pakiet DiversifyEU, a negocjatorzy uzgodnili przepisy o mobilności wojskowej.",
       "stan_zrodla": [
         {
-          "nazwa": "Komisja Europejska",
-          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
-          "data": "2026-12-04"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+          "data": "2026-12-10"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
-          "data": "2026-12-04"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/how-spains-government-handover-spat-blew-up-eu-budget-talks",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884",
+          "data": "2026-12-09"
+        },
+        {
+          "nazwa": "PAP (za Polsat News)",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-10/porozumienie-ws-wojskowej-strefy-schengen-szef-mon-wskazal-korzysci-dla-polski/",
+          "data": "2026-12-10"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-10"
     },
     {
       "id": "onz",
@@ -612,35 +692,35 @@
       "nazwa": "Gospodarka",
       "grupa": "temat",
       "opis": "Gospodarka w wymiarze geopolitycznym: sankcje, cła i wojny handlowe, surowce i szlaki handlowe, pomoc finansowa dla państw w kryzysie.",
-      "stan": "OPEC+ zakończył 29.11 posiedzenie ministrów bez limitów wydobycia na 2027 r.; według Reutersa i Bloomberga obecne limity obowiązują w pierwszym kwartale 2027 r.",
+      "stan": "Komisja Europejska przedstawiła 9.12 pakiet DiversifyEU o bezpieczeństwie dostaw surowców krytycznych i ochronie przemysłu.",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (za Al-Monitor)",
-          "url": "https://www.al-monitor.com/originals/2026/11/opec-fails-make-progress-key-2027-decisions-rifts-emerge",
-          "data": "2026-11-29"
-        },
-        {
-          "nazwa": "Bloomberg (za Investing.com)",
-          "url": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
-          "data": "2026-11-29"
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884",
+          "data": "2026-12-09"
         }
       ],
-      "stan_data": "2026-11-29"
+      "stan_data": "2026-12-10"
     },
     {
       "id": "inne",
       "nazwa": "Inne",
       "grupa": "temat",
       "opis": "Wątki rzadkie, bez osobnego hashtagu.",
-      "stan": "Huti zaatakowali 9.12 wieżowiec Kingdom Tower w Rijadzie, raniąc co najmniej 13 osób.",
+      "stan": "Kneset głosował 10.12 nad wotum zaufania dla mniejszościowego rządu Gadiego Eisenkota.",
       "stan_zrodla": [
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
-          "data": "2026-12-09"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+          "data": "2026-12-10"
         }
       ],
-      "stan_data": "2026-12-09"
+      "stan_data": "2026-12-10"
     },
     {
       "id": "afryka",

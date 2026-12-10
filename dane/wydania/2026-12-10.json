@@ -1,0 +1,752 @@
+{
+  "nr": 83,
+  "data": "2026-12-10",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "Prezydent Rosji Władimir Putin **nie podał na dorocznej konferencji prasowej terminu zakończenia wojny z Ukrainą i nazwał zajęcie całego Donbasu nieuniknionym**. Na tej samej konferencji zagroził Francji i Wielkiej Brytanii siłą rosyjskiej broni jądrowej.",
+    "**Przewodniczący Rady Europejskiej António Costa przeniósł rozmowy o budżecie UE na lata 2028–2034 z grudniowego szczytu na drugą połowę stycznia.** Opóźnia to także decyzję o pożyczce 45 mld euro dla Ukrainy.",
+    "**Rada UE i Parlament Europejski uzgodniły pierwsze wspólne przepisy o szybszym przemieszczaniu wojsk przez granice Unii.** Według PAP trzy unijne korytarze wojskowe biegną przez Polskę.",
+    "**Izraelski Kneset zebrał się 10.12 na głosowanie nad wotum zaufania dla mniejszościowego rządu Gadiego Eisenkota.** Nowy rząd ma zakończyć rządy premiera Benjamina Netanjahu.",
+    "**Sekretarz stanu USA Marco Rubio nazwał prezydenta Ukrainy Wołodymyra Zełenskiego „niewdzięcznym”.** Zełenski powiedział wcześniej, że prezydent USA Donald Trump nie chce zwycięstwa Ukrainy."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "wojna",
+      "data": "2026-12-10",
+      "tagi": [
+        "rosja",
+        "ukraina",
+        "rozejm"
+      ],
+      "tekst": "Prezydent Rosji {{o:wladimir-putin|Władimir Putin}} **nie podał 10.12 na dorocznej konferencji prasowej terminu zakończenia wojny z Ukrainą i nazwał zajęcie całego Donbasu „nieuniknionym”**. Zagroził Francji i Wielkiej Brytanii, twierdząc, że niektóre rosyjskie głowice jądrowe są 40 razy silniejsze od amerykańskich bomb jądrowych rozmieszczonych w Europie.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/10/nuclear-weapons-the-war-in-ukraine-stalin-and-zoomers-four-hours-of-putin-s-direct-line-call-in-show-in-four-short-paragraphs",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/10/putin-was-asked-directly-when-the-war-in-ukraine-would-end-he-spoke-for-five-minutes-without-answering-then-said-i-don-t-want-to-spend-time-on-this",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/live/live-putin-set-answer-hours-questions-live-tv-with-ukraine-focus-2026-12-10/",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-12-10",
+      "tagi": [
+        "krolewiec",
+        "rosja",
+        "obronnosc-polski"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "miejsce": "krolewiec",
+      "krotko": "Putin: rozkaz wzmocnienia obrony obwodu",
+      "tekst": "Putin **ogłosił 10.12, że wydał wojsku rozkazy wzmocnienia obrony {{p:obwod-krolewiecki|obwodu królewieckiego}}**, powołując się na sfałszowany zapis rozmowy prezydenta Francji i premiera Wielkiej Brytanii o blokadzie eksklawy. Prezydent Ukrainy {{o:wolodymyr-zelenski|Wołodymyr Zełenski}} powiedział tego samego dnia, po odprawie u szefa wywiadu wojskowego {{p:hur|HUR}}, że według zdobytych rosyjskich dokumentów Rosja planuje utworzyć w obwodzie nową armię ogólnowojskową liczącą ponad 40 tys. żołnierzy.",
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/10/putin-demands-macron-and-british-prime-minister-andy-burnham-personally-deny-fake-transcript-of-them-plotting-to-blockade-kaliningrad",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/10/russia-is-building-up-military-forces-in-kaliningrad-zelensky-says",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "wojna",
+      "data": "2026-12-09",
+      "tagi": [
+        "usa",
+        "ukraina",
+        "rozejm"
+      ],
+      "tekst": "Sekretarz stanu USA {{o:marco-rubio|Marco Rubio}} **nazwał 9.12 na konferencji prasowej Zełenskiego „niewdzięcznym”** za słowa, że prezydent USA {{o:donald-trump|Donald Trump}} nie chce zwycięstwa Ukrainy w wojnie z Rosją. Według AP Rubio przedstawił ponurą ocenę rozmów o zakończeniu wojny.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
+          "data": "2026-12-09"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21",
+          "data": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "blok": "wojna",
+      "data": "2026-12-10",
+      "tagi": [
+        "rosja",
+        "ukraina",
+        "front"
+      ],
+      "miejsce": "taganrog",
+      "krotko": "Taganrog: 14 zabitych po ataku",
+      "tekst": "Gubernator obwodu rostowskiego {{o:jurij-slusar|Jurij Slusar}} **podał 10.12, że ukraiński atak na Taganrog z 9.12 zabił 14 osób, a dziewięć uznaje się za zaginione**. Ukraiński Sztab Generalny podał, że celem były zakłady produkcji dronów i magazyny.",
+      "zrodla": [
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
+          "data": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "wojna",
+      "data": "2026-12-10",
+      "tagi": [
+        "rosja"
+      ],
+      "miejsce": "sarow",
+      "krotko": "Sarów: sześć ofiar wybuchu w ośrodku jądrowym",
+      "tekst": "Według Reutersa **wśród sześciu pracowników ośrodka broni jądrowej {{p:rfjc-wniief|RFJC-WNIIEF}} w Sarowie zabitych w wybuchu 3.12 było dwóch naukowców pracujących od 2022 r. nad eksperymentalnymi systemami dla rosyjskiego Ministerstwa Obrony**. Państwowy koncern jądrowy Rosatom podniósł 10.12 liczbę ofiar z pięciu do sześciu.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/business/aerospace-defense/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-2026-12-10/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/10/reuters-identifies-six-employees-killed-in-last-week-s-accidental-blast-at-russia-s-top-nuclear-weapons-lab-two-scientists-had-been-working-on-experimental-systems-for-the-defense-ministry",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Reuters (za Kyiv Independent)",
+          "url": "https://kyivindependent.com/scientists-developing-experimental-military-technology-killed-in-russian-nuclear-plant-blast-reuters-reports/",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "polska",
+      "data": "2026-12-10",
+      "tagi": [
+        "obronnosc-polski",
+        "ue"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "bruksela",
+      "krotko": "UE: porozumienie o mobilności wojskowej",
+      "tekst": "**Rada UE i Parlament Europejski osiągnęły 10.12 wstępne porozumienie w sprawie pierwszych wspólnych unijnych przepisów o przemieszczaniu wojsk przez granice**: zgoda na część przejazdów wojskowych ma być wydawana w najwyżej pięć dni. Według PAP UE sfinansuje modernizację korytarzy wojskowych, z których trzy biegną przez Polskę; przepisy muszą jeszcze formalnie przyjąć obie instytucje.",
+      "zrodla": [
+        {
+          "nazwa": "Rada UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "PAP (za Polsat News)",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-10/porozumienie-ws-wojskowej-strefy-schengen-szef-mon-wskazal-korzysci-dla-polski/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/eu-agrees-military-mobility-deal-to-speed-up-troop-movement",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "instytucje",
+      "data": "2026-12-10",
+      "tagi": [
+        "ue",
+        "ukraina"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "bruksela",
+      "krotko": "Rozmowy o budżecie UE przeniesione na styczeń",
+      "tekst": "Przewodniczący {{p:rada-europejska|Rady Europejskiej}} {{o:antonio-costa|António Costa}} **zdjął 10.12 z porządku szczytu UE 17–18.12 rozmowy o budżecie Unii na lata 2028–2034 ({{p:wrf|WRF}}) i przeniósł je na drugą połowę stycznia**. Poprosił o to pełniący obowiązki premiera Hiszpanii {{o:pedro-sanchez|Pedro Sánchez}}, który w okresie przekazywania władzy nie może podejmować takich decyzji. Opóźnia to też decyzję o pożyczce 45 mld euro dla Ukrainy na 2027 r., powiązaną z rozmowami budżetowymi, oraz o jej długoterminowym finansowaniu, które Costa proponuje pokryć z funduszu kryzysowego UE o pułapie 395 mld euro.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/how-spains-government-handover-spat-blew-up-eu-budget-talks",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/spain-government-change-blocks-eu-decision-on-long-term-ukraine-support-until-january/",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-10",
+      "tagi": [
+        "inne"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "jerozolima",
+      "krotko": "Kneset głosuje nad rządem Eisenkota",
+      "tekst": "**Izraelski parlament, {{p:kneset|Kneset}}, zebrał się 10.12 na głosowanie nad wotum zaufania dla mniejszościowego rządu {{o:gadi-eisenkot|Gadiego Eisenkota}}**, który ma zastąpić rząd premiera {{o:benjamin-netanjahu|Benjamina Netanjahu}}. Do wotum zaufania wystarcza zwykła większość głosów oddanych.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "z9",
+      "blok": "swiat",
+      "data": "2026-12-09",
+      "tagi": [
+        "usa",
+        "rosja"
+      ],
+      "miejsce": "moskwa",
+      "krotko": "Szef FBI z niezapowiedzianą wizytą w Rosji",
+      "tekst": "Według AP **prokurator generalny USA potwierdził, że dyrektor Federalnego Biura Śledczego (FBI) {{o:kash-patel|Kash Patel}} odbył niezapowiedzianą wizytę w Rosji**. Wcześniej AP informowała, że samolot rządu USA dwukrotnie w ciągu trzech dni wylądował w Rosji.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "z10",
+      "blok": "swiat",
+      "data": "2026-12-10",
+      "tagi": [
+        "usa"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "waszyngton",
+      "krotko": "Kongres USA przed terminem finansowania rządu",
+      "tekst": "**Izba Reprezentantów USA przyjęła krótkoterminową ustawę o finansowaniu rządu federalnego, by uniknąć paraliżu administracji po upływie terminu w weekend.** Według Reutersa Senat nie ma jeszcze porozumienia w tej sprawie.",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/legal/government/divided-us-congress-lurches-toward-weekend-government-shutdown-2026-12-10/",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "z11",
+      "blok": "gospodarka",
+      "data": "2026-12-09",
+      "tagi": [
+        "ue",
+        "chiny",
+        "gospodarka"
+      ],
+      "etap": "PROPOZYCJA",
+      "miejsce": "bruksela",
+      "krotko": "KE: pakiet DiversifyEU",
+      "tekst": "Według AP Komisja Europejska **przedstawiła 9.12 pakiet {{p:diversifyeu|DiversifyEU}}, który ma chronić unijny przemysł i dostęp do surowców krytycznych**, w tym przez dopłaty dla firm zmieniających dostawców i ograniczenia dostępu do jednolitego rynku. Pakiet, choć nie wymienia żadnego państwa, jest wymierzony głównie w Chiny; jego cel to, by żadne państwo spoza UE nie dostarczało więcej niż 65% unijnego zapotrzebowania na żaden surowiec strategiczny.",
+      "kraje": [
+        "chiny"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884",
+          "data": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "OSW: budżet Rosji na 2027 r. stawia wojnę przed zdrowiem, edukacją i regionami",
+      "autor": "Iwona Wiśniewska, OSW, 9.12.2026",
+      "tekst": "Autorka przypomina, że Putin podpisał 30.11 budżet na 2027 r.: wydatki na obronę mają przekroczyć 17 bln rubli, a razem z bezpieczeństwem wewnętrznym pochłoną około 45% wydatków. Planowany deficyt to 5,5 bln rubli (2,2% PKB), najwięcej w planach rządu od początku pełnoskalowej wojny. Autorka ocenia budżet jako zbyt optymistyczny co do wzrostu i cen ropy i przewiduje, że wydatki obronne zostaną przekroczone, jeśli zażąda tego front, tak jak w 2026 r.",
+      "dla_polski": "Skutek pośredni: według autorki Rosja utrzymuje priorytet finansowania wojny kosztem zdrowia, edukacji i regionów, a cienka rezerwa Funduszu Dobrobytu Narodowego zwiększa jej wrażliwość na spadek cen ropy i ataki na infrastrukturę energetyczną.",
+      "tagi": [
+        "rosja"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-12-09/budzet-rosji-na-2027-rok-urzedowy-optymizm-kontra",
+          "data": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "tytul": "OSW: Saida Mirzijojewa, córka prezydenta Uzbekistanu, staje na czele partii rządzącej",
+      "autor": "Daria Zielińska, OSW, 10.12.2026",
+      "tekst": "Autorka opisuje, że 4.11 rządzącą partię Uzbekistanu przemianowano na Nowy Uzbekistan, a jej przewodniczącą wybrano jednogłośnie Saidę Mirzijojewę, najstarszą córkę prezydenta Szawkata Mirzijojewa i szefową jego administracji. Ocenia, że jest ona faktycznie drugą osobą w państwie, a jej awans przygotowuje sukcesję, która nie jest jednak przesądzona bez decyzji ojca i zgody elit.",
+      "dla_polski": "Skutek pośredni: autorka wskazuje na rosnącą aktywność dyplomatyczną Uzbekistanu, w tym spotkanie Mirzijojewej z Putinem w Moskwie 1.12 i wizytę Marca Rubio w Samarkandzie w październiku, co pokazuje rywalizację Rosji i USA o wpływy w Azji Centralnej.",
+      "tagi": [
+        "inne"
+      ],
+      "kraje": [
+        "Uzbekistan"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "OSW",
+          "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-10/teatr-jednej-aktorki-saida-mirzijojewa-na-czele-nowego-uzbekistanu",
+          "data": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "tytul": "„Financial Times”: obrona Ukrainy po wojnie może kosztować 900 mld dolarów bez członkostwa w NATO",
+      "autor": "„Financial Times” (za Kyiv Independent i Meduzą), 10.12.2026",
+      "tekst": "Według szacunku „Financial Times” koszty bezpieczeństwa Ukrainy w ciągu dziesięciu lat po wojnie mogą sięgnąć 900 mld dolarów, jeśli nie wejdzie ona do NATO. Przy członkostwie w Sojuszu koszty spadłyby mniej więcej o połowę, do około 450 mld dolarów.",
+      "dla_polski": "Większość tych kosztów spadłaby na państwa europejskie, w tym Polskę, które deklarują wsparcie dla Ukrainy po zawieszeniu broni.",
+      "tagi": [
+        "ukraina"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-could-need-900-billion-for-postwar-defense-without-nato-ft-reports/",
+          "data": "2026-12-10"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/10/ft-ukraine-will-need-900-billion-for-defense-after-the-war",
+          "data": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-10",
+      "tekst": "10.12: Jerozolima – głosowanie Knesetu nad wotum zaufania dla rządu Gadiego Eisenkota.",
+      "tagi": [
+        "inne"
+      ],
+      "poza_kalendarium": "Głosowanie w parlamencie krajowym poza grupami kalendarium; termin podają Reuters i Euronews."
+    },
+    {
+      "data": "2026-12-12",
+      "tekst": "12.12: Waszyngton – upływa termin uchwalenia przez Kongres finansowania rządu federalnego USA; od wyniku zależy projekt rozkazu Pentagonu o wstrzymaniu pomocy dla Ukrainy.",
+      "tagi": [
+        "usa"
+      ],
+      "poza_kalendarium": "Krajowa procedura budżetowa USA – poza grupami kalendarium; termin potwierdza AP."
+    },
+    {
+      "data": "2026-12-14",
+      "tekst": "14–15.12: Miami – szczyt przywódców G20 pod przewodnictwem USA; Rosję reprezentuje minister spraw zagranicznych Siergiej Ławrow, prezydent Ukrainy nie został zaproszony.",
+      "tagi": [
+        "usa"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "17–18.12: Bruksela – Rada Europejska; rozmowy o budżecie UE na lata 2028–2034 przeniesiono na drugą połowę stycznia.",
+      "tagi": [
+        "ue"
+      ]
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Teatr jednej aktorki? Saida Mirzijojewa na czele Nowego Uzbekistanu",
+        "autor": "Daria Zielińska",
+        "data": "2026-12-10",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-10/teatr-jednej-aktorki-saida-mirzijojewa-na-czele-nowego-uzbekistanu"
+      },
+      {
+        "tytul": "Budżet Rosji na 2027 rok: urzędowy optymizm kontra rzeczywistość",
+        "autor": "Iwona Wiśniewska",
+        "data": "2026-12-09",
+        "url": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-12-09/budzet-rosji-na-2027-rok-urzedowy-optymizm-kontra"
+      },
+      {
+        "tytul": "Niemcy: pierwszy premier landu z AfD",
+        "autor": "Kamil Frymark",
+        "data": "2026-12-09",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-09/niemcy-pierwszy-premier-landu-z-afd"
+      },
+      {
+        "tytul": "Ukraińcy nacierają na pograniczu obwodów dniepropetrowskiego, donieckiego i zaporoskiego. 1749. dzień wojny",
+        "autor": "Andrzej Wilk, Mateusz Goliszewski, Jacek Tarociński",
+        "data": "2026-12-08",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-08/ukraincy-nacieraja-na-pograniczu-obwodow-dniepropetrowskiego"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "USA i Polska: według Polsat News prezydent USA {{o:donald-trump|Donald Trump}}, zapytany 10.12 o obietnicę wysłania do Polski dodatkowych 5 tys. żołnierzy, odpowiedział, że USA rozmawiają obecnie z Polską.",
+      "sprawdzono": [
+        "Polsat News 10.12 – poziom 3",
+        "Newslettery Reuters Daily Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Wyszukiwarka 10.12: brak komunikatu MON"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "Niemcy i Ukraina: według Euronews komisja budżetowa Bundestagu zgodziła się 9.12 na zakup około 400 pocisków do systemów {{p:patriot|Patriot}} za około 2,4 mld euro u MBDA i Raytheona; z dostaw mają skorzystać też Ukraina i inni partnerzy z NATO.",
+      "sprawdzono": [
+        "Euronews 10.12 – jedyne źródło",
+        "Wyszukiwarka 10.12: brak komunikatu Bundestagu i niemieckiego Ministerstwa Obrony",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki",
+        "Newslettery Reuters i AP 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n3",
+      "prog": "dokumentacja",
+      "tekst": "Jemen i Arabia Saudyjska: według Euronews, które powołuje się na media {{p:huti|Huti}}, koalicja pod wodzą Arabii Saudyjskiej przeprowadziła 10.12 naloty na Sanę, Hudajdę oraz prowincje Taizz i Zamar, dzień po ataku Huti na wieżowiec w Rijadzie.",
+      "sprawdzono": [
+        "Euronews 10.12 – nagranie z relacją mediów Huti",
+        "Newslettery Reuters i AP 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki",
+        "Wyszukiwarka 10.12: brak komunikatu koalicji"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "tekst": "Korea Północna: według Polsat News Korea Północna wystrzeliła 10.12, drugi dzień z rzędu, kilka pocisków balistycznych w stronę Morza Japońskiego, co rząd Japonii potępił.",
+      "sprawdzono": [
+        "Polsat News 10.12 – poziom 3",
+        "Wyszukiwarka 10.12: brak komunikatu japońskiego Ministerstwa Obrony",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Newslettery Reuters i AP 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "Łotwa i Rosja: według Polsat News, które powołuje się na łotewskie MSW i nadawcę LSM, Łotwa będzie skanować wszystkie samochody wjeżdżające z Rosji przez przejścia w Terehovej i Grebņevie.",
+      "sprawdzono": [
+        "Polsat News 10.12 – poziom 3",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Meduzy 10.12: brak wzmianki",
+        "Newslettery Reuters i AP 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n6",
+      "prog": "dokumentacja",
+      "tekst": "Rosja: według Polsat News rosyjskie Ministerstwo ds. Sytuacji Nadzwyczajnych ogłosiło 10.12 budowę jednostki paramilitarnej na obrzeżach Królewca, w pobliżu lotniska.",
+      "sprawdzono": [
+        "Polsat News 10.12 – poziom 3",
+        "Kanał RSS Meduzy 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n7",
+      "prog": "dokumentacja",
+      "tekst": "Ukraina: według Polsat News rosyjski dron Shahed trafił wieczorem 9.12 centrum handlowe w Czernihowie, raniąc co najmniej 22 osoby, w tym siedmioro dzieci.",
+      "sprawdzono": [
+        "Polsat News 9.12 – poziom 3",
+        "Meduza 10.12 – przegląd dnia wspomina trafienie centrum handlowego bez liczby rannych",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n8",
+      "prog": "dokumentacja",
+      "tekst": "Rosja: według Meduzy, która powołuje się na gubernatora obwodu orłowskiego, ukraiński atak rakietowy na zakład półprzewodników w Bołchowie zabił 10.12 dwie osoby.",
+      "sprawdzono": [
+        "Meduza 10.12 – jedyne źródło z poziomów 1–2",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki",
+        "Newslettery Reuters i AP 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n9",
+      "prog": "dokumentacja",
+      "tekst": "Korea Południowa: według Polsat News Zgromadzenie Narodowe przegłosowało 10.12 wszczęcie procedury impeachmentu prezesa Sądu Najwyższego Cho Hee-dae.",
+      "sprawdzono": [
+        "Polsat News 10.12 – poziom 3",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Newslettery Reuters i AP 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n10",
+      "prog": "następstwo",
+      "tekst": "Sudan: według AP przywódca paramilitarnych Sił Szybkiego Wsparcia ({{p:rsf|RSF}}) Mohammed Hamdan Dagalo zaprzeczył w pierwszym wywiadzie od masakry w Al-Faszir z października 2025 r., by ponosił odpowiedzialność za zabójstwa; reporterzy AP odwiedzili miasto."
+    },
+    {
+      "id": "n11",
+      "prog": "następstwo",
+      "tekst": "Irak: według Reutersa premier Iraku zgodził się na razie nie rozwiązywać wspieranej przez Iran milicji."
+    },
+    {
+      "id": "n12",
+      "prog": "następstwo",
+      "tekst": "Holandia i USA: według AP holenderski minister jedzie do Waszyngtonu, by zapobiec amerykańskiemu zakazowi sprzedaży do Chin maszyn do produkcji chipów."
+    },
+    {
+      "id": "n13",
+      "prog": "następstwo",
+      "tekst": "Strefa Gazy: według Reutersa ulewa zabiła 10.12 w Strefie Gazy cztery osoby, w tym dziecko, i zalała namioty przesiedlonych."
+    },
+    {
+      "id": "n14",
+      "prog": "dokumentacja",
+      "tekst": "Iran: według Times of Israel Międzynarodowy Fundusz Walutowy ocenia, że morski eksport irańskiej ropy spadł praktycznie do zera w czasie wojny i blokady w rejonie cieśniny {{p:ormuz|Ormuz}}.",
+      "sprawdzono": [
+        "Times of Israel 10.12 – poziom 3, bez adresu komunikatu MFW",
+        "Wyszukiwarka 10.12: brak komunikatu MFW",
+        "Newslettery Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n15",
+      "prog": "dokumentacja",
+      "tekst": "Polska i USA: według RMF24 wicepremier i minister obrony {{o:wladyslaw-kosiniak-kamysz|Władysław Kosiniak-Kamysz}} powiedział 10.12, że decyzja o stałej bazie wojsk USA w Polsce może zapaść podczas szczytu G20 w Miami.",
+      "sprawdzono": [
+        "RMF24 10.12 – poziom 3",
+        "Wyszukiwarka 10.12: brak komunikatu MON",
+        "Newslettery Reuters i AP 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n16",
+      "prog": "dokumentacja",
+      "tekst": "Polska: według WNP.pl minister obrony narodowej podał 10.12, że wstępne wyniki pierwszych testów nowego polskiego systemu antydronowego San są pozytywne.",
+      "sprawdzono": [
+        "WNP.pl 10.12 – poziom 3",
+        "Wyszukiwarka 10.12: brak komunikatu MON i PGZ",
+        "Kanał RSS Euronews 10.12: brak wzmianki"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-09#n17",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Ostrzeżenia premiera Donalda Tuska w Szanghaju nie potwierdził komunikat KPRM ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n18",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zamówienia amunicji ćwiczebnej 30 mm w CSG Polska nie potwierdził komunikat Agencji Uzbrojenia.",
+      "sprawdzono": [
+        "Wyszukiwarka 10.12: brak komunikatu Agencji Uzbrojenia",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n1",
+      "wynik": "ODPADA",
+      "powod": "Spotkanie prezydenta z królem Karolem III było wizytą bez decyzji międzynarodowych."
+    },
+    {
+      "dotyczy": "2026-12-09#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wypowiedzi Marka Rutte o rosyjskich pociskach z 20.11 nie potwierdził komunikat NATO ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n3",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Reuters 9.12 opisuje projekt ustawy o budżecie obronnym USA bez wzmianki o Polsce; zapisów dotyczących wycofania wojsk z Europy nie potwierdziło drugie źródło.",
+      "sprawdzono": [
+        "Reuters (newsletter Iran Briefing) 10.12 – bez wzmianki o Polsce",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n4",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Wstrzymania wpłat Grecji na PURL nie potwierdził komunikat rządu Grecji ani NATO.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n5",
+      "wynik": "ODPADA",
+      "powod": "Umowę koalicyjną zastąpiło głosowanie nad wotum zaufania dla rządu Eisenkota (pozycja z8)."
+    },
+    {
+      "dotyczy": "2026-12-09#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zapowiedzi referendum w Armenii nie potwierdził komunikat rządu Armenii ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n7",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Orzeczenia czeskiego Trybunału Konstytucyjnego nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n8",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Ataków talibów na Pakistan nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n9",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z7"
+    },
+    {
+      "dotyczy": "2026-12-09#n10",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zamknięcia urzędów w Iranie nie potwierdził komunikat władz Iranu ani drugie źródło z poziomów 1–2; Polsat News (poziom 3) podaje jako oficjalny powód grypę.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n11",
+      "wynik": "UZUPEŁNIONE",
+      "pozycja": "z9"
+    },
+    {
+      "dotyczy": "2026-12-09#n12",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Głosowania w Senacie USA nad porozumieniem jądrowym z Arabią Saudyjską nie potwierdziło drugie źródło.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n13",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Daty wizyty Zełenskiego w Paryżu nie podał Pałac Elizejski ani Kancelaria Prezydenta Ukrainy.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-09#n14",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Oskarżenia taksówkarza o szpiegostwo na rzecz Iranu nie potwierdził komunikat brytyjskiej policji.",
+      "sprawdzono": [
+        "Newslettery Reuters Daily Briefing, Reuters Iran Briefing i AP Morning Wire 10.12: brak wzmianki",
+        "Kanał RSS Euronews 10.12: brak wzmianki",
+        "Kanał RSS Kyiv Independent 10.12: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Izrael – wynik głosowania Knesetu nad wotum zaufania dla rządu Eisenkota (10.12) i zaprzysiężenie",
+    "USA – czy Senat przyjął ustawę o finansowaniu rządu; czy Pete Hegseth podpisał rozkaz o wstrzymaniu pomocy dla Ukrainy",
+    "UE – data styczniowego szczytu w sprawie budżetu 2028–2034; czy pożyczkę 45 mld euro dla Ukrainy oddzielono od budżetu",
+    "Niemcy – komunikat Bundestagu o zakupie 400 pocisków Patriot",
+    "Królewiec – rozkazy Putina i plany nowej armii (komunikaty, OSW, ISW)",
+    "Polska – rozmowy z USA o dodatkowych 5 tys. żołnierzy (komunikat MON lub KPRP)",
+    "PISM – lista publikacji, w tym Biuletyny nr 90 i 91 z 9.12 i komentarz o konferencji Putina",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)"
+  ],
+  "nota": "Listy publikacji PISM (działy Komentarze i Biuletyny, wersja angielska) i strony pojedynczych tekstów zwróciły pustą stronę; wyszukiwarka wskazała Biuletyny PISM nr 90 i 91 z 9.12 oraz komentarz o dorocznej konferencji prezydenta Rosji. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 10.12. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, Prokuratury Krajowej, ABW i Agencji Uzbrojenia z 9–10.12 wyszukiwarka nie zwróciła. Komunikat Rady UE o porozumieniu w sprawie mobilności wojskowej zwrócił błąd 403; jego treść potwierdzają Euronews i PAP."
+}

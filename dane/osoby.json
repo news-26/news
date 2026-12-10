@@ -341,12 +341,12 @@
       "kraj": [
         "ue"
       ],
-      "zweryfikowano": "2026-11-21",
+      "zweryfikowano": "2026-12-10",
       "zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/21/eu-budget-costa-pitches-more-cuts-big-tech-tax-to-break-deadlock",
-          "data": "2026-11-21"
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+          "data": "2026-12-10"
         }
       ]
     },
@@ -1072,12 +1072,12 @@
       "kraj": [
         "usa"
       ],
-      "zweryfikowano": "2026-12-02",
+      "zweryfikowano": "2026-12-10",
       "zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine",
-          "data": "2026-12-02"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
+          "data": "2026-12-09"
         }
       ]
     },
@@ -1770,13 +1770,18 @@
     {
       "id": "pedro-sanchez",
       "imie": "Pedro Sánchez",
-      "funkcja": "Premier Hiszpanii; 30.11.2026 ustąpił z funkcji sekretarza generalnego Hiszpańskiej Socjalistycznej Partii Robotniczej po przegranych wyborach.",
+      "funkcja": "Pełniący obowiązki premiera Hiszpanii do czasu powołania nowego rządu po przegranych wyborach; 30.11.2026 ustąpił z funkcji sekretarza generalnego Hiszpańskiej Socjalistycznej Partii Robotniczej.",
       "kraj": [
         "inne"
       ],
       "panstwo": "Hiszpania",
-      "zweryfikowano": "2026-11-30",
+      "zweryfikowano": "2026-12-10",
       "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+          "data": "2026-12-10"
+        },
         {
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
@@ -2973,6 +2978,22 @@
           "nazwa": "Meduza",
           "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says",
           "data": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "kash-patel",
+      "imie": "Kash Patel",
+      "funkcja": "Dyrektor Federalnego Biura Śledczego (FBI) USA.",
+      "kraj": [
+        "usa"
+      ],
+      "zweryfikowano": "2026-12-10",
+      "zrodla": [
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf",
+          "data": "2026-12-10"
         }
       ]
     }

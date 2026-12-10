@@ -750,6 +750,12 @@
       "nazwa": "local content",
       "pelna": "Zasada udziału krajowego (local content)",
       "definicja": "Wymóg, by w zamówieniach lub inwestycjach określona część wartości, dostaw lub pracy pochodziła od krajowych firm. Polska stosuje go m.in. w energetyce i przetargach infrastrukturalnych."
+    },
+    {
+      "id": "diversifyeu",
+      "nazwa": "DiversifyEU",
+      "pelna": "DiversifyEU – pakiet Komisji Europejskiej o bezpieczeństwie gospodarczym",
+      "definicja": "Przedstawiony 9.12.2026 zestaw środków Komisji Europejskiej chroniących unijny przemysł i dostawy surowców krytycznych: dopłaty dla firm zmieniających dostawców i ograniczenia dostępu do jednolitego rynku; cel to, by żadne państwo spoza UE nie dostarczało ponad 65% zapotrzebowania na surowiec strategiczny."
     }
   ]
 }

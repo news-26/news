@@ -6,58 +6,43 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Putin nazwał 10.12 zajęcie całego Donbasu nieuniknionym; Rubio nazwał Zełenskiego „niewdzięcznym”; decyzja UE o pożyczce 45 mld euro dla Ukrainy opóźni się do stycznia.",
+      "stan": "Rosyjskie ataki na autobusy w Zaporożu zabiły 11.12 co najmniej 25 osób; wybuch samochodu w Kijowie zabił generała brygady; Rada UE zatwierdziła prawie 3 mld euro z Ukraine Facility.",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
-          "data": "2026-12-10"
-        },
-        {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/feature/2026/12/10/nuclear-weapons-the-war-in-ukraine-stalin-and-zoomers-four-hours-of-putin-s-direct-line-call-in-show-in-four-short-paragraphs",
-          "data": "2026-12-10"
-        },
-        {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
-          "data": "2026-12-09"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21",
-          "data": "2026-12-09"
+          "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+          "data": "2026-12-11"
         },
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
-          "data": "2026-12-10"
+          "url": "https://www.euronews.com/2026/12/11/four-killed-after-car-explodes-in-kyiv-city-centre-authorities-say",
+          "data": "2026-12-11"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/how-spains-government-handover-spat-blew-up-eu-budget-talks",
-          "data": "2026-12-10"
+          "nazwa": "Rada UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+          "data": "2026-12-11"
         }
       ],
-      "stan_data": "2026-12-10"
+      "stan_data": "2026-12-11"
     },
     {
       "id": "front",
       "nazwa": "Front",
       "grupa": "temat",
       "opis": "Działania na linii frontu w Ukrainie; oceny ISW zawsze jako ocena think tanku.",
-      "stan": "Ukraiński atak na Taganrog z 9.12 zabił według gubernatora obwodu rostowskiego 14 osób; celem były zakłady produkcji dronów.",
-      "stan_data": "2026-12-10",
+      "stan": "Rosyjskie uderzenia w autobusy w Zaporożu zabiły 11.12 co najmniej 25 osób; ukraińskie drony zaatakowały w nocy na 11.12 rafinerię Novateku w Ust-Łudze.",
+      "stan_data": "2026-12-11",
       "stan_zrodla": [
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
-          "data": "2026-12-10"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+          "data": "2026-12-11"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
-          "data": "2026-12-09"
+          "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
+          "data": "2026-12-11"
         }
       ]
     },
@@ -66,58 +51,48 @@
       "nazwa": "Rozejm",
       "grupa": "temat",
       "opis": "Rozmowy i propozycje zawieszenia broni w wojnie Rosji z Ukrainą.",
-      "stan": "Putin nie podał 10.12 terminu zakończenia wojny; sekretarz stanu USA Rubio ocenił rozmowy pokojowe ponuro i nazwał Zełenskiego „niewdzięcznym”.",
+      "stan": "Trump ogłosił 11.12 po rozmowie z Putinem świąteczne zawieszenie broni od 31.12 do 2.01 i od 6.01 do 8.01; według Euronews potwierdził je doradca Putina.",
       "stan_zrodla": [
         {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
+          "data": "2026-12-11"
+        },
+        {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
-          "data": "2026-12-10"
+          "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
+          "data": "2026-12-11"
         },
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/feature/2026/12/10/nuclear-weapons-the-war-in-ukraine-stalin-and-zoomers-four-hours-of-putin-s-direct-line-call-in-show-in-four-short-paragraphs",
-          "data": "2026-12-10"
-        },
-        {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
-          "data": "2026-12-09"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21",
-          "data": "2026-12-09"
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/swiateczne-zawieszenie-broni-trump-rozmawial-z-putinem/",
+          "data": "2026-12-11"
         }
       ],
-      "stan_data": "2026-12-10"
+      "stan_data": "2026-12-11"
     },
     {
       "id": "rosja",
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Putin nie podał 10.12 terminu końca wojny i nazwał zajęcie Donbasu nieuniknionym; Rosatom podał sześć ofiar wybuchu w ośrodku jądrowym w Sarowie.",
-      "stan_data": "2026-12-10",
+      "stan": "Rosja według prezydenta USA zgodziła się na zawieszenie broni 31.12–2.01 i 6–8.01; rosyjskie uderzenia w autobusy w Zaporożu zabiły 11.12 co najmniej 25 osób; UE uzgodniła 22. pakiet sankcji.",
+      "stan_data": "2026-12-11",
       "stan_zrodla": [
         {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
+          "data": "2026-12-11"
+        },
+        {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/",
-          "data": "2026-12-10"
+          "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+          "data": "2026-12-11"
         },
         {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/feature/2026/12/10/nuclear-weapons-the-war-in-ukraine-stalin-and-zoomers-four-hours-of-putin-s-direct-line-call-in-show-in-four-short-paragraphs",
-          "data": "2026-12-10"
-        },
-        {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/business/aerospace-defense/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-2026-12-10/",
-          "data": "2026-12-10"
-        },
-        {
-          "nazwa": "Meduza",
-          "url": "https://meduza.io/en/feature/2026/12/10/reuters-identifies-six-employees-killed-in-last-week-s-accidental-blast-at-russia-s-top-nuclear-weapons-lab-two-scientists-had-been-working-on-experimental-systems-for-the-defense-ministry",
-          "data": "2026-12-10"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+          "data": "2026-12-11"
         }
       ]
     },
@@ -251,68 +226,63 @@
       "nazwa": "Sankcje",
       "grupa": "temat",
       "opis": "Sankcje UE, USA i innych państw oraz ich omijanie.",
-      "stan": "Tankowiec Melicertes, zdjęty z unijnej listy sankcyjnej, dostarczył 8.12 rosyjskie LNG do Zeebrugge; USA oskarżyły chińskiego biznesmena o obchodzenie kontroli eksportu chipów.",
+      "stan": "Ambasadorowie UE uzgodnili 11.12 22. pakiet sankcji wobec Rosji po wycofaniu sprzeciwu Bułgarii; ministrowie mają go przyjąć 14.12.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/eu-sanctions-under-scrutiny-as-delisted-tanker-delivers-russian-gas-to-belgium",
-          "data": "2026-12-09"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+          "data": "2026-12-11"
         },
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
-          "data": "2026-12-08"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
+          "data": "2026-12-11"
         }
       ],
-      "stan_data": "2026-12-09"
+      "stan_data": "2026-12-11"
     },
     {
       "id": "iran",
       "nazwa": "Iran",
       "grupa": "miejsce",
       "opis": "Iran, Cieśnina Ormuz, rozmowy z USA i mediatorami.",
-      "stan": "Według Reutersa chińscy specjaliści pomogli zainstalować maszyny w irańskiej fabryce objętej sankcjami USA firmy lotniczej powiązanej z wojskiem.",
+      "stan": "Izba Reprezentantów USA przyjęła 10.12 stosunkiem głosów 213 do 208 rezolucję ograniczającą prowadzenie wojny z Iranem.",
       "stan_zrodla": [
         {
+          "nazwa": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+          "data": "2026-12-10"
+        },
+        {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
-          "data": "2026-12-08"
+          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+          "data": "2026-12-11"
         }
       ],
-      "stan_data": "2026-12-08"
+      "stan_data": "2026-12-11"
     },
     {
       "id": "usa",
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Rubio nazwał 9.12 Zełenskiego „niewdzięcznym”; dyrektor FBI Kash Patel odbył wizytę w Rosji; Senat nie uzgodnił jeszcze finansowania rządu.",
-      "stan_data": "2026-12-10",
+      "stan": "Prezydent USA ogłosił 11.12 świąteczne zawieszenie broni na Ukrainie; Izba Reprezentantów przyjęła 10.12 rezolucję ograniczającą wojnę z Iranem; Senat głosuje 11.12 nad finansowaniem rządu.",
+      "stan_data": "2026-12-11",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
-          "data": "2026-12-09"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
+          "data": "2026-12-11"
         },
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21",
-          "data": "2026-12-09"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf",
+          "nazwa": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
           "data": "2026-12-10"
         },
         {
           "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b",
-          "data": "2026-12-10"
-        },
-        {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/legal/government/divided-us-congress-lurches-toward-weekend-government-shutdown-2026-12-10/",
-          "data": "2026-12-10"
+          "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+          "data": "2026-12-11"
         }
       ]
     },
@@ -356,53 +326,43 @@
       "nazwa": "UE",
       "grupa": "temat",
       "opis": "Unia Europejska: Rada, Komisja, obronność, budżet WRF 2028–2034.",
-      "stan": "Rozmowy o budżecie UE 2028–2034 przeniesiono 10.12 na drugą połowę stycznia; Komisja przedstawiła pakiet DiversifyEU, a negocjatorzy uzgodnili przepisy o mobilności wojskowej.",
+      "stan": "Ambasadorowie UE uzgodnili 11.12 22. pakiet sankcji wobec Rosji (formalne przyjęcie 14.12); Rada UE zatwierdziła wypłatę z Ukraine Facility; von der Leyen nie będzie się ubiegać o trzecią kadencję.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
-          "data": "2026-12-10"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+          "data": "2026-12-11"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/how-spains-government-handover-spat-blew-up-eu-budget-talks",
-          "data": "2026-12-10"
+          "nazwa": "Rada UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+          "data": "2026-12-11"
         },
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884",
-          "data": "2026-12-09"
-        },
-        {
-          "nazwa": "PAP (za Polsat News)",
-          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-10/porozumienie-ws-wojskowej-strefy-schengen-szef-mon-wskazal-korzysci-dla-polski/",
+          "nazwa": "Reuters (za U.S. News)",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-10/eu-commission-president-von-der-leyen-says-she-will-not-seek-third-term",
           "data": "2026-12-10"
         }
       ],
-      "stan_data": "2026-12-10"
+      "stan_data": "2026-12-11"
     },
     {
       "id": "onz",
       "nazwa": "ONZ",
       "grupa": "temat",
       "opis": "ONZ i jej agendy, w tym Rada Bezpieczeństwa i Zgromadzenie Ogólne.",
-      "stan": "Biuro Wysokiego Komisarza ONZ ds. Praw Człowieka uznało 1.12, że Izrael prawdopodobnie popełnił w Libanie zbrodnie wojenne.",
-      "stan_data": "2026-12-01",
+      "stan": "Przywódcy Cypru uzgodnili w Nowym Jorku z sekretarzem generalnym ONZ otwarcie dwóch nowych przejść przez linię podziału wyspy.",
+      "stan_data": "2026-12-11",
       "stan_zrodla": [
         {
           "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
-          "data": "2026-12-01"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
-          "data": "2026-12-01"
+          "url": "https://www.reuters.com/world/middle-east/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings-2026-12-11/",
+          "data": "2026-12-11"
         },
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
-          "data": "2026-12-01"
+          "url": "https://www.euronews.com/2026/12/11/guterres-secures-deal-on-two-new-cyprus-crossing-points-before-leaving-the-un",
+          "data": "2026-12-11"
         }
       ]
     },
@@ -677,15 +637,25 @@
       "nazwa": "Energia",
       "grupa": "temat",
       "opis": "Ropa, gaz, infrastruktura energetyczna, ceny paliw.",
-      "stan": "Rosyjskie LNG z Jamału trafiło 8.12 do Zeebrugge; unijny zakaz importu w umowach długoterminowych obowiązuje od 1.01.2027.",
+      "stan": "Ukraińskie drony zaatakowały w nocy na 11.12 rafinerię kondensatu gazowego Novateku w porcie Ust-Ługa nad Bałtykiem.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/eu-sanctions-under-scrutiny-as-delisted-tanker-delivers-russian-gas-to-belgium",
-          "data": "2026-12-09"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
+          "data": "2026-12-11"
+        },
+        {
+          "nazwa": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire",
+          "data": "2026-12-11"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/potezny-atak-ukrainskich-dronow-najwiekszy-rosyjski-port-na-baltyku-w-ogniu/",
+          "data": "2026-12-11"
         }
       ],
-      "stan_data": "2026-12-09"
+      "stan_data": "2026-12-11"
     },
     {
       "id": "gospodarka",
@@ -707,20 +677,20 @@
       "nazwa": "Inne",
       "grupa": "temat",
       "opis": "Wątki rzadkie, bez osobnego hashtagu.",
-      "stan": "Kneset głosował 10.12 nad wotum zaufania dla mniejszościowego rządu Gadiego Eisenkota.",
+      "stan": "Kneset zatwierdził 10.12 rząd Gadiego Eisenkota; przywódcy Cypru uzgodnili dwa nowe przejścia przez linię podziału wyspy.",
       "stan_zrodla": [
         {
-          "nazwa": "Reuters (newsletter)",
-          "url": "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/",
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa",
           "data": "2026-12-10"
         },
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-          "data": "2026-12-10"
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/middle-east/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings-2026-12-11/",
+          "data": "2026-12-11"
         }
       ],
-      "stan_data": "2026-12-10"
+      "stan_data": "2026-12-11"
     },
     {
       "id": "afryka",

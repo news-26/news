@@ -758,8 +758,13 @@
       "kraj": [
         "rosja"
       ],
-      "zweryfikowano": "2026-10-22",
+      "zweryfikowano": "2026-12-11",
       "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
+          "data": "2026-12-11"
+        },
         {
           "nazwa": "Meduza",
           "url": "https://meduza.io/en/feature/2026/10/22/u-s-russia-and-ukraine-discuss-resuming-trilateral-peace-talks-in-november-as-missile-and-drone-strikes-continue",
@@ -1894,32 +1899,33 @@
     {
       "id": "benjamin-netanjahu",
       "imie": "Benjamin Netanjahu",
-      "funkcja": "Premier Izraela, kieruje rządem tymczasowym.",
+      "funkcja": "Były premier Izraela (do 10.12.2026), lider partii Likud w opozycji.",
       "kraj": [
         "inne"
       ],
       "panstwo": "Izrael",
-      "zweryfikowano": "2026-12-06",
+      "zweryfikowano": "2026-12-11",
       "zrodla": [
         {
           "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
-          "data": "2026-12-06"
+          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa",
+          "data": "2026-12-10"
         },
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
-          "data": "2026-12-04"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/israel-election-netanyahu-57aefc6424da937ad2842f6d762631ae",
-          "data": "2026-11-04"
+          "url": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
+          "data": "2026-12-11"
         }
       ],
       "formy": [
         "Benjamin Netanjahu",
         "Benjamina Netanjahu"
+      ],
+      "historia": [
+        {
+          "funkcja": "Premier Izraela, kieruje rządem tymczasowym.",
+          "do": "2026-12-10"
+        }
       ]
     },
     {
@@ -2507,22 +2513,22 @@
     {
       "id": "gadi-eisenkot",
       "imie": "Gadi Eisenkot",
-      "funkcja": "Lider partii Jaszar i opozycji w Izraelu, któremu prezydent Icchak Herzog powierzył tworzenie rządu; były szef sztabu generalnego armii izraelskiej.",
+      "funkcja": "Premier Izraela od 10.12.2026; lider partii Jaszar, były szef sztabu generalnego armii izraelskiej.",
       "kraj": [
         "inne"
       ],
       "panstwo": "Izrael",
-      "zweryfikowano": "2026-12-06",
+      "zweryfikowano": "2026-12-11",
       "zrodla": [
         {
           "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
-          "data": "2026-12-06"
+          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa",
+          "data": "2026-12-10"
         },
         {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb",
-          "data": "2026-11-29"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
+          "data": "2026-12-11"
         }
       ],
       "formy": [
@@ -2533,6 +2539,12 @@
         "Eisenkotem",
         "Eisenkotowi",
         "Gadiemu Eisenkotowi"
+      ],
+      "historia": [
+        {
+          "funkcja": "Lider partii Jaszar i opozycji w Izraelu, któremu prezydent Icchak Herzog powierzył tworzenie rządu; były szef sztabu generalnego armii izraelskiej.",
+          "do": "2026-12-10"
+        }
       ]
     },
     {
@@ -2995,6 +3007,32 @@
           "url": "https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf",
           "data": "2026-12-10"
         }
+      ]
+    },
+    {
+      "id": "antonio-guterres",
+      "imie": "António Guterres",
+      "funkcja": "Sekretarz generalny ONZ; kadencja kończy się 31.12.2026.",
+      "kraj": [
+        "onz"
+      ],
+      "zweryfikowano": "2026-12-11",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/guterres-secures-deal-on-two-new-cyprus-crossing-points-before-leaving-the-un",
+          "data": "2026-12-11"
+        }
+      ],
+      "formy": [
+        "António Guterres",
+        "António Guterresa",
+        "António Guterresem",
+        "Antonio Guterres",
+        "Guterres",
+        "Guterresa",
+        "Guterresem",
+        "Guterresowi"
       ]
     }
   ]

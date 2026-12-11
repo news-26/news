@@ -1221,6 +1221,13 @@
       "lon": 15.78,
       "lat": 53.79,
       "kraj": "Polska"
+    },
+    {
+      "id": "ust-luga",
+      "nazwa": "Ust-Ługa",
+      "lon": 28.4,
+      "lat": 59.68,
+      "kraj": "rosja"
     }
   ]
 }

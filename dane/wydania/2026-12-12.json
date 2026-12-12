@@ -1,0 +1,517 @@
+{
+  "nr": 85,
+  "data": "2026-12-12",
+  "godzina": "20:00",
+  "typ": "dzienne",
+  "w_skrocie": [
+    "**W Serbii wybuchy w zakładach zbrojeniowych Prva Iskra w Bariču pod Belgradem zabiły 12.12 co najmniej 11 osób.** Pomocy medycznej szukało ponad 1600 osób, a władze nie wykluczają sabotażu.",
+    "Prezydent Ukrainy Wołodymyr Zełenski podał, że **podejrzany o zamach bombowy w Kijowie, w którym zginął generał, przekroczył w chwili ataku granicę z Polską, a według wywiadu wywieziono go z Polski przez Białoruś**.",
+    "**Przewodniczący Rady Europejskiej António Costa poparł świąteczne zawieszenie broni na Ukrainie i zaprosił Zełenskiego do Brukseli na 17.12.** Zełenski poparł przerwy w walkach, które według prezydenta USA Rosja przyjęła na okres od 31.12 do 2.01 i od 6.01 do 8.01.",
+    "**Król Belgii Filip przyjął 12.12 dymisję premiera Barta De Wevera** po fiasku rozmów budżetowych. Rząd pełni obowiązki do czasu powołania nowego, co według Kyiv Independent może opóźnić decyzje UE o budżecie i finansowaniu Ukrainy."
+  ],
+  "korekty": [],
+  "zarys": [
+    {
+      "id": "z1",
+      "blok": "polska",
+      "data": "2026-12-11",
+      "tagi": [
+        "ukraina",
+        "bialorus",
+        "hybryda"
+      ],
+      "etap": "W TOKU",
+      "miejsce": "kijow",
+      "krotko": "Zamach w Kijowie, trop przez Polskę",
+      "tekst": "Prezydent Ukrainy {{o:wolodymyr-zelenski|Wołodymyr Zełenski}} poinformował 11.12, że **podejrzany o zamach bombowy w centrum Kijowa przekroczył granicę z Polską w chwili ataku, a według danych wywiadu został wywieziony z Polski przez Białoruś**. W wybuchu samochodu zginęły cztery osoby, wśród nich generał brygady Serhij Sirczenko, zastępca dowódcy Dowództwa Operacyjnego „Północ”; Zełenski opisał podejrzanego jako emerytowanego wojskowego z licznymi powiązaniami z Rosją.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Onet (za KioskNews)",
+          "url": "https://kiosknews.app/article/c7b9d57d9ba9e730",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "RMF24",
+          "url": "https://rmf24.pl/fakty/swiat/news-samochod-pulapka-eksplodowal-w-kijowie-wiadomo-kim-jest-pode,nIdn,1030033",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-12/w-zamachu-w-kijowie-zginal-wazny-general-zelenski-podejrzany-udal-sie-do-polski/",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "blok": "wojna",
+      "data": "2026-12-12",
+      "tagi": [
+        "ue",
+        "ukraina",
+        "rozejm"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "tekst": "**Przewodniczący Rady Europejskiej {{o:antonio-costa|António Costa}} poparł 12.12 świąteczne zawieszenie broni między Rosją a Ukrainą i zaprosił Zełenskiego do Brukseli na 17.12** na spotkanie z przewodniczącą Komisji Europejskiej {{o:ursula-von-der-leyen|Ursulą von der Leyen}}. Zełenski poparł przerwy w walkach, które według prezydenta USA {{o:donald-trump|Donalda Trumpa}} {{o:wladimir-putin|Władimir Putin}} przyjął na okres od 31.12 do 2.01 i od 6.01 do 8.01; przerwa od 24 do 26.12 pozostaje nieuzgodniona.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/european-council-president-invites-zelensky-to-brussels-for-talks-with-eu-leaders-2/",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "blok": "wojna",
+      "data": "2026-12-12",
+      "tagi": [
+        "rosja",
+        "ukraina",
+        "front"
+      ],
+      "miejsce": "wielki-nowogrod",
+      "krotko": "Ukraiński atak na zakład OKB-Planeta",
+      "tekst": "**Sztab Generalny Sił Zbrojnych Ukrainy podał, że ukraińskie siły trafiły w nocy na 12.12 zakład OKB-Planeta w Wielkim Nowogrodzie**, który według Sztabu produkuje podzespoły elektroniczne do rakiet balistycznych Iskander-M i Kindżał. Gubernator obwodu nowogrodzkiego potwierdził atak ukraińskich dronów na region.",
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "blok": "instytucje",
+      "data": "2026-12-12",
+      "tagi": [
+        "balkany"
+      ],
+      "miejsce": "baric",
+      "krotko": "Wybuchy w zakładach Prva Iskra",
+      "tekst": "**Seria wybuchów w zakładach przemysłu obronnego {{p:prva-iskra|Prva Iskra}} w Bariču pod Belgradem zabiła 12.12 co najmniej 11 osób**, a pomocy medycznej szukało ponad 1600 osób. Przyczyny nie ustalono; minister obrony Bratislav Gašić zapowiedział śledztwo, które nie wyklucza sabotażu, a premier rządu tymczasowego {{o:djuro-macut|Đuro Macut}} ogłosił trzy dni żałoby. Według Polsat News rzecznik polskiego MSZ {{o:maciej-wewior|Maciej Wewiór}} poinformował, że wśród ofiar i rannych nie ma Polaków.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Polsat News",
+          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-12/tragedia-pod-belgradem-donald-tusk-zabral-glos-jestesmy-z-wami/",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "blok": "instytucje",
+      "data": "2026-12-12",
+      "tagi": [
+        "ue",
+        "inne"
+      ],
+      "kraje": [
+        "Belgia"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "bruksela",
+      "krotko": "Dymisja rządu Belgii",
+      "tekst": "**Król Belgii Filip przyjął 12.12 dymisję premiera {{o:bart-de-wever|Barta De Wevera}} i polecił rządowi pełnić obowiązki tymczasowo**, po tym jak koalicja nie porozumiała się w sprawie cięcia deficytu o 10 mld euro do 2029 r. Według Kyiv Independent rząd tymczasowy może nie zatwierdzić belgijskiej składki do budżetu UE na lata 2028–2034, co grozi opóźnieniem długoterminowego finansowania Ukrainy.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "z7",
+      "blok": "instytucje",
+      "data": "2026-12-12",
+      "tagi": [
+        "ue",
+        "inne"
+      ],
+      "kraje": [
+        "Izrael"
+      ],
+      "etap": "ZAPOWIEDŹ",
+      "miejsce": "bruksela",
+      "krotko": "UE szuka nowego otwarcia z Izraelem",
+      "tekst": "**Ministrowie spraw zagranicznych UE mają 14.12 w Brukseli omówić relacje z nowym rządem Izraela premiera {{o:gadi-eisenkot|Gadiego Eisenkota}}.** Według Euronews są gotowi odłożyć propozycję zakazu handlu z osiedlami na Zachodnim Brzegu w zamian za wpuszczenie pomocy do Strefy Gazy i ograniczenie przemocy osadników; według Reutersa szefowa dyplomacji UE {{o:kaja-kallas|Kaja Kallas}} oceniła 11.12, że nowy rząd może zmienić sytuację w regionie.",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/eu-to-test-israels-new-government-over-potential-reset",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/world/eu-foreign-policy-chief-says-new-israeli-government-can-change-region-2026-12-11/",
+          "data": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "blok": "swiat",
+      "data": "2026-12-11",
+      "tagi": [
+        "usa"
+      ],
+      "etap": "PRZYJĘTE",
+      "miejsce": "waszyngton",
+      "krotko": "Senat USA przyjmuje prowizorium budżetowe",
+      "tekst": "**Senat USA przyjął 11.12 stosunkiem głosów 82 do 14 ustawę finansującą większość agencji federalnych do 19.03.2027 i przesłał ją prezydentowi**, zanim o północy upłynął termin finansowania rządu.",
+      "zrodla": [
+        {
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
+          "data": "2026-12-11"
+        },
+        {
+          "nazwa": "Associated Press (newsletter)",
+          "url": "https://apnews.com/",
+          "data": "2026-12-11"
+        },
+        {
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+          "data": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "analizy": [
+    {
+      "tytul": "Kyiv Independent: Rosja wydaje więcej na werbunek, ale pozyskuje mniej żołnierzy kontraktowych",
+      "autor": "Tania Myronyszena, Kyiv Independent, 12.12.2026",
+      "tekst": "Według danych z budżetów regionalnych, które zebrał Janis Kluge z niemieckiego instytutu SWP, Rosja podpisała od stycznia do listopada 2026 r. około 327 tys. kontraktów wojskowych, o 12% mniej niż rok wcześniej, a wydatki regionów na werbunek wzrosły o 28%, do 283 mld rubli. Paweł Szkurenko z instytutu KSE ocenia, że model finansowania zbliża się do granic, ale nie oznacza to załamania mobilizacji: Kreml może przerzucić koszty na firmy albo częściej sięgać po przymus.",
+      "dla_polski": "Rosnący koszt uzupełniania strat ogranicza zdolność Rosji do rozbudowy sił przy granicach NATO, w tym w obwodzie królewieckim i na Białorusi, ale nie usuwa tego zagrożenia.",
+      "tagi": [
+        "rosja",
+        "front"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/amid-record-battlefield-losses-in-ukraine-russia-is-spending-more-money-to-recruit-fewer-soldier/",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "tytul": "Transparency International Ukraine: rekordowy postęp Ukrainy w raporcie KE, ale prawo antykorupcyjne nie nadąża",
+      "autor": "Andrij Borowyk, dyrektor Transparency International Ukraine, Kyiv Independent, 12.12.2026",
+      "tekst": "Autor wskazuje, że raport Komisji Europejskiej o rozszerzeniu z 2026 r. przyznał Ukrainie największy w historii postęp, także w klastrze podstaw. Ocenia jednak, że instytucje antykorupcyjne (NABU, SAP, Wyższy Sąd Antykorupcyjny) przynoszą wyniki, a parlament od roku nie przyjął ustawy wzmacniającej ich ochronę, i ta luka leży na ścieżce krytycznej negocjacji.",
+      "dla_polski": "Tempo reform w klastrze podstaw przesądzi o terminie członkostwa Ukrainy w UE, a więc i o czasie otwarcia rynku UE dla ukraińskiego rolnictwa i transportu, kluczowych dla Polski.",
+      "tagi": [
+        "ukraina",
+        "ue"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-makes-record-eu-progress-but-anti-corruption-reforms-still-lag/",
+          "data": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "tytul": "Kyiv Independent: dymisja rządu Belgii zwiększa ryzyko paraliżu budżetu UE i wsparcia Ukrainy w 2027 r.",
+      "autor": "Kyiv Independent, 12.12.2026",
+      "tekst": "Redakcja ocenia, że rząd tymczasowy w Belgii, który może podejmować tylko decyzje bieżące, utrudni zgodę na wieloletni budżet UE na lata 2028–2034, a to może opóźnić długoterminowe finansowanie Ukrainy o co najmniej miesiąc. Belgijski komentator polityczny Ivan De Vadder przewiduje w rozmowie z publicznym nadawcą VRT wybory na początku lutego.",
+      "dla_polski": "Opóźnienie budżetu UE na lata 2028–2034 przesuwa też decyzje o funduszach spójności i wydatkach obronnych, na które liczy Polska.",
+      "tagi": [
+        "ue",
+        "ukraina"
+      ],
+      "kraje": [
+        "Belgia"
+      ],
+      "zrodla": [
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/",
+          "data": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "kalendarz": [
+    {
+      "data": "2026-12-14",
+      "tekst": "14.12: Bruksela – Rada do Spraw Zagranicznych UE ma formalnie przyjąć 22. pakiet sankcji wobec Rosji i omówić relacje z nowym rządem Izraela.",
+      "tagi": [
+        "ue",
+        "sankcje"
+      ],
+      "poza_kalendarium": "Rutynowe posiedzenie Rady UE – poza grupami kalendarium; termin podają Kyiv Independent i Euronews."
+    },
+    {
+      "data": "2026-12-14",
+      "tekst": "14–15.12: Miami – szczyt przywódców G20 pod przewodnictwem USA; Rosję reprezentuje minister spraw zagranicznych Siergiej Ławrow, prezydent Ukrainy nie został zaproszony.",
+      "tagi": [
+        "usa"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "17–18.12: Bruksela – Rada Europejska; rozmowy o budżecie UE na lata 2028–2034 przeniesiono na drugą połowę stycznia.",
+      "tagi": [
+        "ue"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "tekst": "17.12: Bruksela – spotkanie prezydenta Ukrainy z przewodniczącymi Rady Europejskiej i Komisji Europejskiej, na które zaprosił go António Costa.",
+      "tagi": [
+        "ue",
+        "ukraina"
+      ],
+      "poza_kalendarium": "Zaproszenie przewodniczącego Rady Europejskiej; Kijów nie potwierdził terminu (Euronews, Kyiv Independent)."
+    }
+  ],
+  "poza_oknem": [
+    {
+      "data": "2026-12-27",
+      "tekst": "Serbia – wybory prezydenckie",
+      "tagi": [
+        "balkany",
+        "wybory"
+      ],
+      "poza_kalendarium": "Datę podaje tylko Euronews; brak komunikatu serbskiej Republikańskiej Komisji Wyborczej."
+    },
+    {
+      "data": "2026-12-31",
+      "tekst": "Ukraina i Rosja – zapowiedziane przez prezydenta USA świąteczne zawieszenie broni (31.12–2.01 i 6–8.01)",
+      "tagi": [
+        "rozejm"
+      ],
+      "poza_kalendarium": "Termin podał prezydent USA; prezydent Ukrainy poparł przerwy w walkach (Euronews), brak komunikatu Kremla w źródłach z poziomów 1–2."
+    },
+    {
+      "data": "2027-01-12",
+      "tekst": "Litwa – drugie głosowanie Sejmu nad zmianą art. 137 konstytucji",
+      "tagi": [
+        "litwa"
+      ]
+    }
+  ],
+  "zrodla_analityczne": {
+    "osw": [
+      {
+        "tytul": "Eizenkot na czele rządu. Zmiana władzy w Izraelu",
+        "autor": "Marek Matusiak",
+        "data": "2026-12-11",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-11/eizenkot-na-czele-rzadu-zmiana-wladzy-w-izraelu"
+      },
+      {
+        "tytul": "Teatr jednej aktorki? Saida Mirzijojewa na czele Nowego Uzbekistanu",
+        "autor": "Daria Zielińska",
+        "data": "2026-12-10",
+        "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-10/teatr-jednej-aktorki-saida-mirzijojewa-na-czele-nowego-uzbekistanu"
+      }
+    ],
+    "pism": [],
+    "nieodczytane": [
+      "pism"
+    ]
+  },
+  "czego_nie_ma": [
+    {
+      "id": "n1",
+      "prog": "dokumentacja",
+      "tekst": "Jemen: według Al Jazeery, która powołuje się na lokalne władze, atak drona-kamikadze na siedzibę straży przybrzeżnej w Adenie zabił 12.12 cztery osoby; armia Jemenu przypisała go rebeliantom {{p:huti|Huti}}. Według nagłówka Reutersa z 11.12 Huti zagrozili atakami na dzielnicę finansową Rijadu i port w Dżuddzie.",
+      "sprawdzono": [
+        "Al Jazeera 12.12 – poziom 3",
+        "Newsletter Reuters Iran Briefing 12.12: tylko nagłówek o groźbach Huti",
+        "Kanał RSS Euronews 12.12: brak wzmianki",
+        "Wyszukiwarka 12.12: brak komunikatu władz Jemenu i Arabii Saudyjskiej"
+      ]
+    },
+    {
+      "id": "n2",
+      "prog": "dokumentacja",
+      "tekst": "Liban: według Al Jazeery zwolennicy {{p:hezbollah|Hezbollahu}} protestowali 12.12 dwunasty dzień z rzędu w Bejrucie; 11.12 blokady dróg uniemożliwiły posiedzenie rządu, a premier Nawaf Salam i prezydent {{o:joseph-aoun|Joseph Aoun}} odmawiają cofnięcia decyzji wymierzonych w Hezbollah.",
+      "sprawdzono": [
+        "Al Jazeera 12.12 – poziom 3",
+        "Newslettery Reuters i AP 11–12.12: brak wzmianki",
+        "Kanał RSS Euronews 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n4",
+      "prog": "dokumentacja",
+      "tekst": "G20: według Kyiv Independent prezydent Francji {{o:emmanuel-macron|Emmanuel Macron}} wezwał do zaproszenia prezydenta Ukrainy na szczyt G20 w Miami 14–15.12.",
+      "sprawdzono": [
+        "Kyiv Independent 12.12 – jedno źródło",
+        "Kanał RSS Euronews 12.12: brak wzmianki",
+        "Newsletter Reuters Weekend Briefing 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "id": "n5",
+      "prog": "dokumentacja",
+      "tekst": "Strefa Gazy: według Reutersa, który powołuje się na palestyńskie służby medyczne, izraelskie naloty zabiły 11.12 co najmniej 10 osób, wśród nich zawodnika reprezentacji Palestyny w koszykówce; Al Jazeera podała 12.12 o kolejnych ofiarach.",
+      "sprawdzono": [
+        "Newsletter Reuters Iran Briefing 12.12 – jedna agencja przy liczbie ofiar",
+        "Al Jazeera 12.12 – poziom 3",
+        "Kanał RSS Euronews 12.12: brak wzmianki"
+      ]
+    }
+  ],
+  "rozstrzygniecia": [
+    {
+      "dotyczy": "2026-12-11#n1",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Prośby sekretarza generalnego NATO o analizę SACEUR nie potwierdził komunikat NATO ani drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Weekend Briefing i Reuters Iran Briefing 12.12 oraz alerty AP 11–12.12: brak wzmianki",
+        "Kanały RSS Euronews, Kyiv Independent i Meduzy 12.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n2",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Rozmów o radarach wczesnego ostrzegania nie potwierdził komunikat MON ani niemieckiego Ministerstwa Obrony.",
+      "sprawdzono": [
+        "Newslettery Reuters Weekend Briefing i Reuters Iran Briefing 12.12 oraz alerty AP 11–12.12: brak wzmianki",
+        "Kanały RSS Euronews, Kyiv Independent i Meduzy 12.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n5",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Uszkodzenie mostu w Kijowie potwierdza tylko nagłówek Reutersa; brak drugiego źródła z poziomów 1–2 ani komunikatu władz Kijowa.",
+      "sprawdzono": [
+        "Newsletter Reuters Weekend Briefing 12.12 – tylko nagłówek",
+        "Kanał RSS Kyiv Independent 12.12: brak wzmianki o moście",
+        "Polsat News 10.12 – poziom 3"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n6",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Opóźnień w negocjacjach akcesyjnych nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Weekend Briefing i Reuters Iran Briefing 12.12 oraz alerty AP 11–12.12: brak wzmianki",
+        "Kanały RSS Euronews, Kyiv Independent i Meduzy 12.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n7",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Protesty zwolenników Hezbollahu opisuje tylko Al Jazeera; temat przechodzi do nowego wpisu n2.",
+      "sprawdzono": [
+        "Al Jazeera 12.12 – poziom 3",
+        "Newslettery Reuters i AP 11–12.12: brak wzmianki",
+        "Kanał RSS Euronews 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n8",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Ostrzeżenia MSZ Korei Północnej nie potwierdziło źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Weekend Briefing i Reuters Iran Briefing 12.12 oraz alerty AP 11–12.12: brak wzmianki",
+        "Kanały RSS Euronews, Kyiv Independent i Meduzy 12.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n9",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Zapowiedzi Chin o kontaktach wojskowych z Wielką Brytanią nie potwierdziło drugie źródło z poziomów 1–2.",
+      "sprawdzono": [
+        "Newslettery Reuters Weekend Briefing i Reuters Iran Briefing 12.12 oraz alerty AP 11–12.12: brak wzmianki",
+        "Kanały RSS Euronews, Kyiv Independent i Meduzy 12.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n10",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Uszkodzenia Bołchowskiego Zakładu nie potwierdził Sztab Generalny Sił Zbrojnych Ukrainy w komunikacie z 12.12 ani drugie źródło.",
+      "sprawdzono": [
+        "Newslettery Reuters Weekend Briefing i Reuters Iran Briefing 12.12 oraz alerty AP 11–12.12: brak wzmianki",
+        "Kanały RSS Euronews, Kyiv Independent i Meduzy 12.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n11",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Uruchomienia systemu Type-25 na Hokkaido nie potwierdził komunikat japońskiego ministerstwa obrony ani drugie źródło.",
+      "sprawdzono": [
+        "Newslettery Reuters Weekend Briefing i Reuters Iran Briefing 12.12 oraz alerty AP 11–12.12: brak wzmianki",
+        "Kanały RSS Euronews, Kyiv Independent i Meduzy 12.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 12.12: brak wzmianki"
+      ]
+    },
+    {
+      "dotyczy": "2026-12-11#n12",
+      "wynik": "NIE DO POTWIERDZENIA",
+      "powod": "Tankowców na minach w cieśninie Ormuz nie potwierdził Reuters w newsletterze z 12.12 ani drugie źródło.",
+      "sprawdzono": [
+        "Newslettery Reuters Weekend Briefing i Reuters Iran Briefing 12.12 oraz alerty AP 11–12.12: brak wzmianki",
+        "Kanały RSS Euronews, Kyiv Independent i Meduzy 12.12: brak wzmianki",
+        "Kanał RSS Polsat News Świat 12.12: brak wzmianki"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Kijów – komunikat polskiej prokuratury, ABW lub Straży Granicznej o podejrzanym o zamach na gen. Sirczenkę",
+    "Serbia – przyczyna wybuchu w Bariču i bilans ofiar (komunikat rządu Serbii)",
+    "UE – formalne przyjęcie 22. pakietu sankcji i rozmowy o Izraelu na Radzie do Spraw Zagranicznych 14.12",
+    "G20 – przebieg szczytu w Miami 14–15.12",
+    "Rosja i Ukraina – wymiana 3404 jeńców (termin)",
+    "Belgia – decyzja o przedterminowych wyborach",
+    "Zełenski – potwierdzenie wizyty w Brukseli 17.12",
+    "PISM – lista publikacji",
+    "Serbia – data wyborów prezydenckich (komunikat komisji wyborczej)",
+    "Jemen – atak na Aden i groźby Huti wobec Arabii Saudyjskiej (agencje)"
+  ],
+  "nota": "Lista publikacji PISM (działy Komentarze i Biuletyny, wersje polska i angielska, adres bez „www”) zwróciła pustą stronę; wyszukiwarka nie wskazała publikacji z 10–12.12. Dział Świat Onetu niesprawdzony: domena onet.pl jest niedostępna, a wyszukiwarka nie zwróciła nagłówków działu z 12.12. Komunikatów Dowództwa Operacyjnego, Straży Granicznej, Prokuratury Krajowej, ABW i Agencji Uzbrojenia z 11–12.12 wyszukiwarka nie zwróciła."
+}

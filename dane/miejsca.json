@@ -8,11 +8,39 @@
       "kraj": "Arabia Saudyjska"
     },
     {
+      "id": "abu-zabi",
+      "nazwa": "Abu Zabi",
+      "lon": 54.37,
+      "lat": 24.45,
+      "kraj": "Zjednoczone Emiraty Arabskie"
+    },
+    {
       "id": "abudza",
       "nazwa": "Abudża",
       "lon": 7.49,
       "lat": 9.06,
       "kraj": "Nigeria"
+    },
+    {
+      "id": "afipski",
+      "nazwa": "Afipski (Kraj Krasnodarski)",
+      "lon": 38.85,
+      "lat": 44.9,
+      "kraj": "rosja"
+    },
+    {
+      "id": "alaska",
+      "nazwa": "Alaska (Anchorage)",
+      "lon": -149.9,
+      "lat": 61.22,
+      "kraj": "usa"
+    },
+    {
+      "id": "almietjewsk",
+      "nazwa": "Almietjewsk",
+      "lon": 52.3,
+      "lat": 54.9,
+      "kraj": "rosja"
     },
     {
       "id": "anenii-noi",
@@ -22,10 +50,58 @@
       "kraj": "moldawia"
     },
     {
+      "id": "antalya",
+      "nazwa": "Antalya",
+      "lon": 30.71,
+      "lat": 36.9,
+      "kraj": "Turcja"
+    },
+    {
+      "id": "asuncion",
+      "nazwa": "Asunción",
+      "lon": -57.58,
+      "lat": -25.28,
+      "kraj": "Paragwaj"
+    },
+    {
+      "id": "azow",
+      "nazwa": "Azow",
+      "lon": 39.42,
+      "lat": 47.11,
+      "kraj": "rosja"
+    },
+    {
       "id": "bab-al-mandab",
       "nazwa": "Bab al-Mandab",
       "lon": 43.4,
       "lat": 12.6
+    },
+    {
+      "id": "baltijsk",
+      "nazwa": "Bałtijsk",
+      "lon": 19.91,
+      "lat": 54.65,
+      "kraj": "krolewiec"
+    },
+    {
+      "id": "baltyk-leba",
+      "nazwa": "Bałtyk na północ od Łeby",
+      "lon": 17.55,
+      "lat": 55.12
+    },
+    {
+      "id": "bandzul",
+      "nazwa": "Bandżul",
+      "lon": -16.58,
+      "lat": 13.45,
+      "kraj": "Gambia"
+    },
+    {
+      "id": "baric",
+      "nazwa": "Barič",
+      "lon": 20.25,
+      "lat": 44.65,
+      "kraj": "Serbia"
     },
     {
       "id": "belgrad",
@@ -35,11 +111,25 @@
       "kraj": "Serbia"
     },
     {
+      "id": "bengazi",
+      "nazwa": "Bengazi",
+      "lon": 20.07,
+      "lat": 32.12,
+      "kraj": "Libia"
+    },
+    {
       "id": "berlin",
       "nazwa": "Berlin",
       "lon": 13.4,
       "lat": 52.52,
       "kraj": "niemcy"
+    },
+    {
+      "id": "berno",
+      "nazwa": "Berno",
+      "lon": 7.45,
+      "lat": 46.95,
+      "kraj": "Szwajcaria"
     },
     {
       "id": "biala-wse",
@@ -97,6 +187,20 @@
       "kraj": "rumunia"
     },
     {
+      "id": "chan-junus",
+      "nazwa": "Chan Junus",
+      "lon": 34.3,
+      "lat": 31.34,
+      "kraj": "Palestyna"
+    },
+    {
+      "id": "charkow",
+      "nazwa": "Charków",
+      "lon": 36.23,
+      "lat": 49.99,
+      "kraj": "ukraina"
+    },
+    {
       "id": "ciesnina-ormuz",
       "nazwa": "Cieśnina Ormuz",
       "lon": 56.4,
@@ -108,6 +212,62 @@
       "lon": 24.9,
       "lat": 13.5,
       "kraj": "Sudan"
+    },
+    {
+      "id": "dnipro",
+      "nazwa": "Dniepr",
+      "lon": 35.05,
+      "lat": 48.46,
+      "kraj": "ukraina"
+    },
+    {
+      "id": "dorohusk",
+      "nazwa": "Dorohusk",
+      "lon": 23.8,
+      "lat": 51.17,
+      "kraj": "Polska"
+    },
+    {
+      "id": "dublin",
+      "nazwa": "Dublin",
+      "lon": -6.26,
+      "lat": 53.35,
+      "kraj": "Irlandia"
+    },
+    {
+      "id": "dymer",
+      "nazwa": "Dymer",
+      "lon": 30.3,
+      "lat": 50.79,
+      "kraj": "ukraina"
+    },
+    {
+      "id": "dzakarta",
+      "nazwa": "Dżakarta",
+      "lon": 106.85,
+      "lat": -6.21,
+      "kraj": "Indonezja"
+    },
+    {
+      "id": "dzazan",
+      "nazwa": "Dżazan",
+      "lon": 42.55,
+      "lat": 16.89,
+      "kraj": "Arabia Saudyjska"
+    },
+    {
+      "id": "dzierzynsk",
+      "nazwa": "Dzierżyńsk",
+      "lon": 43.46,
+      "lat": 56.24,
+      "kraj": "rosja"
+    },
+    {
+      "id": "dzurf-as-sachar",
+      "nazwa": "Dżurf as-Sachar",
+      "lon": 44.12,
+      "lat": 32.83,
+      "kraj": "Irak"
     },
     {
       "id": "el-alamejn",
@@ -124,11 +284,53 @@
       "kraj": "wielka-brytania"
     },
     {
+      "id": "frankfurt",
+      "nazwa": "Frankfurt nad Menem",
+      "lon": 8.68,
+      "lat": 50.11,
+      "kraj": "niemcy"
+    },
+    {
+      "id": "gaza",
+      "nazwa": "Gaza",
+      "lon": 34.45,
+      "lat": 31.52,
+      "kraj": "Palestyna"
+    },
+    {
+      "id": "gdansk",
+      "nazwa": "Gdańsk",
+      "lon": 18.69,
+      "lat": 54.39,
+      "kraj": "Polska"
+    },
+    {
+      "id": "gdynia",
+      "nazwa": "Gdynia",
+      "lon": 18.53,
+      "lat": 54.52,
+      "kraj": "Polska"
+    },
+    {
+      "id": "genewa",
+      "nazwa": "Genewa",
+      "lon": 6.14,
+      "lat": 46.2,
+      "kraj": "Szwajcaria"
+    },
+    {
       "id": "granica-lt-krolewiec",
       "nazwa": "Granica Litwy z obwodem królewieckim",
       "lon": 22.75,
       "lat": 54.65,
       "kraj": "litwa"
+    },
+    {
+      "id": "granica-pl-krolewiec",
+      "nazwa": "Granica Polski z obwodem królewieckim",
+      "lon": 20.6,
+      "lat": 54.35,
+      "kraj": "Polska"
     },
     {
       "id": "grenlandia",
@@ -138,11 +340,39 @@
       "kraj": "Grenlandia"
     },
     {
+      "id": "guasave",
+      "nazwa": "Guasave",
+      "lon": -108.47,
+      "lat": 25.57,
+      "kraj": "Meksyk"
+    },
+    {
+      "id": "haga",
+      "nazwa": "Haga",
+      "lon": 4.3,
+      "lat": 52.08,
+      "kraj": "Holandia"
+    },
+    {
       "id": "hebron",
       "nazwa": "Hebron",
       "lon": 35.1,
       "lat": 31.53,
       "kraj": "Palestyna"
+    },
+    {
+      "id": "helsinki",
+      "nazwa": "Helsinki",
+      "lon": 24.94,
+      "lat": 60.17,
+      "kraj": "Finlandia"
+    },
+    {
+      "id": "hongkong",
+      "nazwa": "Hongkong",
+      "lon": 114.17,
+      "lat": 22.32,
+      "kraj": "chiny"
     },
     {
       "id": "irkuck",
@@ -173,11 +403,25 @@
       "kraj": "Jemen"
     },
     {
+      "id": "jerozolima",
+      "nazwa": "Jerozolima",
+      "lon": 35.21,
+      "lat": 31.77,
+      "kraj": "Izrael"
+    },
+    {
       "id": "kaluga",
       "nazwa": "Obwód kałuski",
       "lon": 36.26,
       "lat": 54.51,
       "kraj": "rosja"
+    },
+    {
+      "id": "karakas",
+      "nazwa": "Karakas",
+      "lon": -66.9,
+      "lat": 10.49,
+      "kraj": "Wenezuela"
     },
     {
       "id": "karlsruhe",
@@ -187,11 +431,25 @@
       "kraj": "niemcy"
     },
     {
+      "id": "keszm",
+      "nazwa": "Wyspa Keszm",
+      "lon": 55.9,
+      "lat": 26.85,
+      "kraj": "iran"
+    },
+    {
       "id": "kijow",
       "nazwa": "Kijów",
       "lon": 30.52,
       "lat": 50.45,
       "kraj": "ukraina"
+    },
+    {
+      "id": "klajpeda",
+      "nazwa": "Kłajpeda",
+      "lon": 21.13,
+      "lat": 55.71,
+      "kraj": "litwa"
     },
     {
       "id": "kopenhaga",
@@ -206,6 +464,13 @@
       "lon": 23.9,
       "lat": 54.9,
       "kraj": "litwa"
+    },
+    {
+      "id": "krakow",
+      "nazwa": "Kraków",
+      "lon": 19.94,
+      "lat": 50.06,
+      "kraj": "Polska"
     },
     {
       "id": "kramatorsk",
@@ -229,6 +494,34 @@
       "kraj": "ukraina"
     },
     {
+      "id": "kstowo",
+      "nazwa": "Kstowo",
+      "lon": 44.17,
+      "lat": 56.15,
+      "kraj": "rosja"
+    },
+    {
+      "id": "kuwejt",
+      "nazwa": "Kuwejt",
+      "lon": 47.98,
+      "lat": 29.37,
+      "kraj": "Kuwejt"
+    },
+    {
+      "id": "lakenheath",
+      "nazwa": "Lakenheath",
+      "lon": 0.56,
+      "lat": 52.41,
+      "kraj": "wielka-brytania"
+    },
+    {
+      "id": "lask",
+      "nazwa": "Łask",
+      "lon": 19.13,
+      "lat": 51.59,
+      "kraj": "Polska"
+    },
+    {
       "id": "liban",
       "nazwa": "Liban",
       "lon": 35.86,
@@ -243,11 +536,39 @@
       "kraj": "wielka-brytania"
     },
     {
+      "id": "loviisa",
+      "nazwa": "Loviisa",
+      "lon": 26.23,
+      "lat": 60.46,
+      "kraj": "Finlandia"
+    },
+    {
+      "id": "lublana",
+      "nazwa": "Lublana",
+      "lon": 14.51,
+      "lat": 46.06,
+      "kraj": "Słowenia"
+    },
+    {
       "id": "lublin",
       "nazwa": "Lublin",
       "lon": 22.57,
       "lat": 51.25,
       "kraj": "Polska"
+    },
+    {
+      "id": "ludza",
+      "nazwa": "Ludza",
+      "lon": 27.72,
+      "lat": 56.55,
+      "kraj": "lotwa"
+    },
+    {
+      "id": "lugano",
+      "nazwa": "Lugano",
+      "lon": 8.95,
+      "lat": 46.0,
+      "kraj": "Szwajcaria"
     },
     {
       "id": "luksemburg",
@@ -261,6 +582,20 @@
       "lon": -3.7,
       "lat": 40.42,
       "kraj": "Hiszpania"
+    },
+    {
+      "id": "magdeburg",
+      "nazwa": "Magdeburg",
+      "lon": 11.63,
+      "lat": 52.13,
+      "kraj": "niemcy"
+    },
+    {
+      "id": "manama",
+      "nazwa": "Manama",
+      "lon": 50.58,
+      "lat": 26.23,
+      "kraj": "Bahrajn"
     },
     {
       "id": "manila",
@@ -298,11 +633,39 @@
       "kraj": "usa"
     },
     {
+      "id": "miedniki",
+      "nazwa": "Miedniki",
+      "lon": 25.65,
+      "lat": 54.54,
+      "kraj": "litwa"
+    },
+    {
+      "id": "mildenhall",
+      "nazwa": "Mildenhall",
+      "lon": 0.49,
+      "lat": 52.36,
+      "kraj": "wielka-brytania"
+    },
+    {
       "id": "minsk",
       "nazwa": "Mińsk",
       "lon": 27.56,
       "lat": 53.9,
       "kraj": "bialorus"
+    },
+    {
+      "id": "minsk-mazowiecki",
+      "nazwa": "Mińsk Mazowiecki",
+      "lon": 21.56,
+      "lat": 52.18,
+      "kraj": "polska"
+    },
+    {
+      "id": "montreal",
+      "nazwa": "Montreal",
+      "lon": -73.57,
+      "lat": 45.5,
+      "kraj": "Kanada"
     },
     {
       "id": "morze-czarne-bulgaria",
@@ -319,11 +682,58 @@
       "kraj": "rumunia"
     },
     {
+      "id": "morze-poludniowochinskie",
+      "nazwa": "Morze Południowochińskie",
+      "lon": 115.0,
+      "lat": 12.0
+    },
+    {
+      "id": "morze-srodziemne",
+      "nazwa": "Morze Śródziemne",
+      "lon": 18.0,
+      "lat": 35.0
+    },
+    {
       "id": "moskwa",
       "nazwa": "Moskwa",
       "lon": 37.62,
       "lat": 55.75,
       "kraj": "rosja"
+    },
+    {
+      "id": "most-krymski",
+      "nazwa": "Most Krymski (Cieśnina Kerczeńska)",
+      "lon": 36.51,
+      "lat": 45.31,
+      "kraj": "ukraina"
+    },
+    {
+      "id": "narwa",
+      "nazwa": "Narwa",
+      "lon": 28.19,
+      "lat": 59.38,
+      "kraj": "estonia"
+    },
+    {
+      "id": "nizniekamsk",
+      "nazwa": "Niżniekamsk",
+      "lon": 51.82,
+      "lat": 55.64,
+      "kraj": "rosja"
+    },
+    {
+      "id": "nizyn",
+      "nazwa": "Niżyn",
+      "lon": 31.88,
+      "lat": 51.05,
+      "kraj": "ukraina"
+    },
+    {
+      "id": "nowa-deba",
+      "nazwa": "Nowa Dęba",
+      "lon": 21.75,
+      "lat": 50.42,
+      "kraj": "Polska"
     },
     {
       "id": "nowe-delhi",
@@ -337,6 +747,20 @@
       "nazwa": "Nowy Jork",
       "lon": -74.0,
       "lat": 40.71
+    },
+    {
+      "id": "nowy-lipowiec",
+      "nazwa": "Nowy Lipowiec",
+      "lon": 22.66,
+      "lat": 50.62,
+      "kraj": "Polska"
+    },
+    {
+      "id": "nusajrat",
+      "nazwa": "Nusajrat (Strefa Gazy)",
+      "lon": 34.39,
+      "lat": 31.45,
+      "kraj": "Palestyna"
     },
     {
       "id": "oleszki",
@@ -367,11 +791,32 @@
       "kraj": "Norwegia"
     },
     {
+      "id": "ottawa",
+      "nazwa": "Ottawa",
+      "lon": -75.7,
+      "lat": 45.42,
+      "kraj": "Kanada"
+    },
+    {
+      "id": "palm-beach",
+      "nazwa": "Palm Beach",
+      "lon": -80.04,
+      "lat": 26.71,
+      "kraj": "usa"
+    },
+    {
       "id": "paryz",
       "nazwa": "Paryż",
       "lon": 2.35,
       "lat": 48.86,
       "kraj": "francja"
+    },
+    {
+      "id": "pekin",
+      "nazwa": "Pekin",
+      "lon": 116.4,
+      "lat": 39.9,
+      "kraj": "chiny"
     },
     {
       "id": "penonome",
@@ -386,6 +831,19 @@
       "lon": 30.34,
       "lat": 59.94,
       "kraj": "rosja"
+    },
+    {
+      "id": "pietrozawodsk",
+      "nazwa": "Pietrozawodsk (Karelia)",
+      "lon": 34.35,
+      "lat": 61.78,
+      "kraj": "rosja"
+    },
+    {
+      "id": "polnoc-od-kataru",
+      "nazwa": "Zatoka Perska, na północ od Kataru",
+      "lon": 51.6,
+      "lat": 26.1
     },
     {
       "id": "polnocna-litwa",
@@ -430,6 +888,20 @@
       "kraj": "Palestyna"
     },
     {
+      "id": "reko-diq",
+      "nazwa": "Reko Diq",
+      "lon": 62.15,
+      "lat": 29.13,
+      "kraj": "Pakistan"
+    },
+    {
+      "id": "riffa",
+      "nazwa": "Rifa (Bahrajn)",
+      "lon": 50.56,
+      "lat": 26.12,
+      "kraj": "Bahrajn"
+    },
+    {
       "id": "rijad",
       "nazwa": "Rijad",
       "lon": 46.72,
@@ -465,11 +937,32 @@
       "kraj": "Polska"
     },
     {
+      "id": "rzym",
+      "nazwa": "Rzym",
+      "lon": 12.5,
+      "lat": 41.9,
+      "kraj": "wlochy"
+    },
+    {
+      "id": "samara",
+      "nazwa": "Samara",
+      "lon": 50.15,
+      "lat": 53.2,
+      "kraj": "rosja"
+    },
+    {
       "id": "sarajewo",
       "nazwa": "Sarajewo",
       "lon": 18.41,
       "lat": 43.86,
       "kraj": "Bośnia i Hercegowina"
+    },
+    {
+      "id": "sarow",
+      "nazwa": "Sarów",
+      "lon": 43.33,
+      "lat": 54.93,
+      "kraj": "rosja"
     },
     {
       "id": "sasowo",
@@ -486,11 +979,74 @@
       "kraj": "Korea Południowa"
     },
     {
+      "id": "shenzhen",
+      "nazwa": "Shenzhen",
+      "lon": 114.06,
+      "lat": 22.54,
+      "kraj": "chiny"
+    },
+    {
+      "id": "siewierodwinsk",
+      "nazwa": "Siewierodwińsk",
+      "lon": 39.83,
+      "lat": 64.56,
+      "kraj": "rosja"
+    },
+    {
+      "id": "sitra",
+      "nazwa": "Sitra",
+      "lon": 50.62,
+      "lat": 26.15,
+      "kraj": "Bahrajn"
+    },
+    {
       "id": "slowiansk",
       "nazwa": "Słowiańsk",
       "lon": 37.62,
       "lat": 48.85,
       "kraj": "ukraina"
+    },
+    {
+      "id": "sofia",
+      "nazwa": "Sofia",
+      "lon": 23.32,
+      "lat": 42.7,
+      "kraj": "bulgaria"
+    },
+    {
+      "id": "strasburg",
+      "nazwa": "Strasburg",
+      "lon": 7.75,
+      "lat": 48.58,
+      "kraj": "francja"
+    },
+    {
+      "id": "sulina",
+      "nazwa": "Sulina (Rumunia)",
+      "lon": 29.65,
+      "lat": 45.16,
+      "kraj": "rumunia"
+    },
+    {
+      "id": "swidnica",
+      "nazwa": "Świdnica",
+      "lon": 16.49,
+      "lat": 50.84,
+      "kraj": "obronnosc-polski"
+    },
+    {
+      "id": "swidwin",
+      "nazwa": "Świdwin",
+      "lon": 15.78,
+      "lat": 53.79,
+      "kraj": "Polska"
+    },
+    {
+      "id": "szanghaj",
+      "nazwa": "Szanghaj",
+      "lon": 121.47,
+      "lat": 31.23,
+      "kraj": "chiny"
     },
     {
       "id": "sztokholm",
@@ -500,6 +1056,20 @@
       "kraj": "Szwecja"
     },
     {
+      "id": "taganrog",
+      "nazwa": "Taganrog",
+      "lon": 38.9,
+      "lat": 47.21,
+      "kraj": "rosja"
+    },
+    {
+      "id": "tajpej",
+      "nazwa": "Tajpej",
+      "lon": 121.565,
+      "lat": 25.033,
+      "kraj": "Tajwan"
+    },
+    {
       "id": "tallinn",
       "nazwa": "Tallinn",
       "lon": 24.75,
@@ -507,11 +1077,25 @@
       "kraj": "estonia"
     },
     {
+      "id": "tbilisi",
+      "nazwa": "Tbilisi",
+      "lon": 44.79,
+      "lat": 41.72,
+      "kraj": "Gruzja"
+    },
+    {
       "id": "teheran",
       "nazwa": "Teheran",
       "lon": 51.39,
       "lat": 35.69,
       "kraj": "iran"
+    },
+    {
+      "id": "tel-awiw",
+      "nazwa": "Tel Awiw",
+      "lon": 34.78,
+      "lat": 32.09,
+      "kraj": "Izrael"
     },
     {
       "id": "tigraj",
@@ -535,6 +1119,48 @@
       "kraj": "francja"
     },
     {
+      "id": "ulleungdo",
+      "nazwa": "Ulleungdo",
+      "lon": 130.86,
+      "lat": 37.5,
+      "kraj": "Korea Południowa"
+    },
+    {
+      "id": "urda",
+      "nazwa": "Urda (Hiszpania)",
+      "lon": -3.85,
+      "lat": 39.65,
+      "kraj": "Hiszpania"
+    },
+    {
+      "id": "ust-luga",
+      "nazwa": "Ust-Ługa",
+      "lon": 28.4,
+      "lat": 59.68,
+      "kraj": "rosja"
+    },
+    {
+      "id": "ustka",
+      "nazwa": "Ustka",
+      "lon": 16.86,
+      "lat": 54.58,
+      "kraj": "Polska"
+    },
+    {
+      "id": "uzhorod",
+      "nazwa": "Użhorod",
+      "lon": 22.29,
+      "lat": 48.62,
+      "kraj": "ukraina"
+    },
+    {
+      "id": "viimsi",
+      "nazwa": "Viimsi",
+      "lon": 24.82,
+      "lat": 59.5,
+      "kraj": "estonia"
+    },
+    {
       "id": "warszawa",
       "nazwa": "Warszawa",
       "lon": 21.01,
@@ -549,11 +1175,32 @@
       "kraj": "usa"
     },
     {
+      "id": "wieden",
+      "nazwa": "Wiedeń",
+      "lon": 16.37,
+      "lat": 48.21,
+      "kraj": "Austria"
+    },
+    {
+      "id": "wielki-nowogrod",
+      "nazwa": "Wielki Nowogród",
+      "lon": 31.27,
+      "lat": 58.52,
+      "kraj": "rosja"
+    },
+    {
       "id": "wilno",
       "nazwa": "Wilno",
       "lon": 25.28,
       "lat": 54.69,
       "kraj": "litwa"
+    },
+    {
+      "id": "winnica",
+      "nazwa": "Winnica",
+      "lon": 28.47,
+      "lat": 49.23,
+      "kraj": "ukraina"
     },
     {
       "id": "wola-krobowska",
@@ -577,6 +1224,12 @@
       "kraj": "ukraina"
     },
     {
+      "id": "zatoka-finska",
+      "nazwa": "Zatoka Fińska (Gogland)",
+      "lon": 27.0,
+      "lat": 60.07
+    },
+    {
       "id": "zatoka-zea",
       "nazwa": "Zatoka Perska u wybrzeży ZEA",
       "lon": 55.55,
@@ -584,650 +1237,11 @@
       "kraj": "Zjednoczone Emiraty Arabskie"
     },
     {
-      "id": "winnica",
-      "nazwa": "Winnica",
-      "lon": 28.47,
-      "lat": 49.23,
-      "kraj": "ukraina"
-    },
-    {
-      "id": "sofia",
-      "nazwa": "Sofia",
-      "lon": 23.32,
-      "lat": 42.7,
-      "kraj": "bulgaria"
-    },
-    {
-      "id": "urda",
-      "nazwa": "Urda (Hiszpania)",
-      "lon": -3.85,
-      "lat": 39.65,
-      "kraj": "Hiszpania"
-    },
-    {
-      "id": "jerozolima",
-      "nazwa": "Jerozolima",
-      "lon": 35.21,
-      "lat": 31.77,
-      "kraj": "Izrael"
-    },
-    {
-      "id": "frankfurt",
-      "nazwa": "Frankfurt nad Menem",
-      "lon": 8.68,
-      "lat": 50.11,
-      "kraj": "niemcy"
-    },
-    {
-      "id": "dnipro",
-      "nazwa": "Dniepr",
-      "lon": 35.05,
-      "lat": 48.46,
-      "kraj": "ukraina"
-    },
-    {
-      "id": "montreal",
-      "nazwa": "Montreal",
-      "lon": -73.57,
-      "lat": 45.5,
-      "kraj": "Kanada"
-    },
-    {
-      "id": "swidnica",
-      "nazwa": "Świdnica",
-      "lon": 16.49,
-      "lat": 50.84,
-      "kraj": "obronnosc-polski"
-    },
-    {
-      "id": "gdansk",
-      "nazwa": "Gdańsk",
-      "lon": 18.69,
-      "lat": 54.39,
-      "kraj": "Polska"
-    },
-    {
-      "id": "kstowo",
-      "nazwa": "Kstowo",
-      "lon": 44.17,
-      "lat": 56.15,
-      "kraj": "rosja"
-    },
-    {
-      "id": "pekin",
-      "nazwa": "Pekin",
-      "lon": 116.4,
-      "lat": 39.9,
-      "kraj": "chiny"
-    },
-    {
-      "id": "polnoc-od-kataru",
-      "nazwa": "Zatoka Perska, na północ od Kataru",
-      "lon": 51.6,
-      "lat": 26.1
-    },
-    {
-      "id": "hongkong",
-      "nazwa": "Hongkong",
-      "lon": 114.17,
-      "lat": 22.32,
-      "kraj": "chiny"
-    },
-    {
-      "id": "asuncion",
-      "nazwa": "Asunción",
-      "lon": -57.58,
-      "lat": -25.28,
-      "kraj": "Paragwaj"
-    },
-    {
-      "id": "krakow",
-      "nazwa": "Kraków",
-      "lon": 19.94,
-      "lat": 50.06,
-      "kraj": "Polska"
-    },
-    {
-      "id": "keszm",
-      "nazwa": "Wyspa Keszm",
-      "lon": 55.9,
-      "lat": 26.85,
-      "kraj": "iran"
-    },
-    {
-      "id": "antalya",
-      "nazwa": "Antalya",
-      "lon": 30.71,
-      "lat": 36.9,
-      "kraj": "Turcja"
-    },
-    {
-      "id": "abu-zabi",
-      "nazwa": "Abu Zabi",
-      "lon": 54.37,
-      "lat": 24.45,
-      "kraj": "Zjednoczone Emiraty Arabskie"
-    },
-    {
-      "id": "minsk-mazowiecki",
-      "nazwa": "Mińsk Mazowiecki",
-      "lon": 21.56,
-      "lat": 52.18,
-      "kraj": "polska"
-    },
-    {
-      "id": "klajpeda",
-      "nazwa": "Kłajpeda",
-      "lon": 21.13,
-      "lat": 55.71,
-      "kraj": "litwa"
-    },
-    {
-      "id": "ottawa",
-      "nazwa": "Ottawa",
-      "lon": -75.7,
-      "lat": 45.42,
-      "kraj": "Kanada"
-    },
-    {
-      "id": "mildenhall",
-      "nazwa": "Mildenhall",
-      "lon": 0.49,
-      "lat": 52.36,
-      "kraj": "wielka-brytania"
-    },
-    {
-      "id": "rzym",
-      "nazwa": "Rzym",
-      "lon": 12.5,
-      "lat": 41.9,
-      "kraj": "wlochy"
-    },
-    {
-      "id": "dublin",
-      "nazwa": "Dublin",
-      "lon": -6.26,
-      "lat": 53.35,
-      "kraj": "Irlandia"
-    },
-    {
-      "id": "nowa-deba",
-      "nazwa": "Nowa Dęba",
-      "lon": 21.75,
-      "lat": 50.42,
-      "kraj": "Polska"
-    },
-    {
-      "id": "chan-junus",
-      "nazwa": "Chan Junus",
-      "lon": 34.3,
-      "lat": 31.34,
-      "kraj": "Palestyna"
-    },
-    {
-      "id": "dzakarta",
-      "nazwa": "Dżakarta",
-      "lon": 106.85,
-      "lat": -6.21,
-      "kraj": "Indonezja"
-    },
-    {
-      "id": "zatoka-finska",
-      "nazwa": "Zatoka Fińska (Gogland)",
-      "lon": 27.0,
-      "lat": 60.07
-    },
-    {
-      "id": "manama",
-      "nazwa": "Manama",
-      "lon": 50.58,
-      "lat": 26.23,
-      "kraj": "Bahrajn"
-    },
-    {
-      "id": "wieden",
-      "nazwa": "Wiedeń",
-      "lon": 16.37,
-      "lat": 48.21,
-      "kraj": "Austria"
-    },
-    {
-      "id": "samara",
-      "nazwa": "Samara",
-      "lon": 50.15,
-      "lat": 53.2,
-      "kraj": "rosja"
-    },
-    {
-      "id": "lakenheath",
-      "nazwa": "Lakenheath",
-      "lon": 0.56,
-      "lat": 52.41,
-      "kraj": "wielka-brytania"
-    },
-    {
-      "id": "shenzhen",
-      "nazwa": "Shenzhen",
-      "lon": 114.06,
-      "lat": 22.54,
-      "kraj": "chiny"
-    },
-    {
-      "id": "dzazan",
-      "nazwa": "Dżazan",
-      "lon": 42.55,
-      "lat": 16.89,
-      "kraj": "Arabia Saudyjska"
-    },
-    {
-      "id": "sulina",
-      "nazwa": "Sulina (Rumunia)",
-      "lon": 29.65,
-      "lat": 45.16,
-      "kraj": "rumunia"
-    },
-    {
-      "id": "morze-srodziemne",
-      "nazwa": "Morze Śródziemne",
-      "lon": 18.0,
-      "lat": 35.0
-    },
-    {
-      "id": "narwa",
-      "nazwa": "Narwa",
-      "lon": 28.19,
-      "lat": 59.38,
-      "kraj": "estonia"
-    },
-    {
-      "id": "riffa",
-      "nazwa": "Rifa (Bahrajn)",
-      "lon": 50.56,
-      "lat": 26.12,
-      "kraj": "Bahrajn"
-    },
-    {
-      "id": "azow",
-      "nazwa": "Azow",
-      "lon": 39.42,
-      "lat": 47.11,
-      "kraj": "rosja"
-    },
-    {
-      "id": "genewa",
-      "nazwa": "Genewa",
-      "lon": 6.14,
-      "lat": 46.2,
-      "kraj": "Szwajcaria"
-    },
-    {
-      "id": "most-krymski",
-      "nazwa": "Most Krymski (Cieśnina Kerczeńska)",
-      "lon": 36.51,
-      "lat": 45.31,
-      "kraj": "ukraina"
-    },
-    {
-      "id": "afipski",
-      "nazwa": "Afipski (Kraj Krasnodarski)",
-      "lon": 38.85,
-      "lat": 44.9,
-      "kraj": "rosja"
-    },
-    {
-      "id": "granica-pl-krolewiec",
-      "nazwa": "Granica Polski z obwodem królewieckim",
-      "lon": 20.6,
-      "lat": 54.35,
-      "kraj": "Polska"
-    },
-    {
-      "id": "kuwejt",
-      "nazwa": "Kuwejt",
-      "lon": 47.98,
-      "lat": 29.37,
-      "kraj": "Kuwejt"
-    },
-    {
-      "id": "nusajrat",
-      "nazwa": "Nusajrat (Strefa Gazy)",
-      "lon": 34.39,
-      "lat": 31.45,
-      "kraj": "Palestyna"
-    },
-    {
-      "id": "alaska",
-      "nazwa": "Alaska (Anchorage)",
-      "lon": -149.9,
-      "lat": 61.22,
-      "kraj": "usa"
-    },
-    {
-      "id": "haga",
-      "nazwa": "Haga",
-      "lon": 4.3,
-      "lat": 52.08,
-      "kraj": "Holandia"
-    },
-    {
-      "id": "almietjewsk",
-      "nazwa": "Almietjewsk",
-      "lon": 52.3,
-      "lat": 54.9,
-      "kraj": "rosja"
-    },
-    {
-      "id": "karakas",
-      "nazwa": "Karakas",
-      "lon": -66.9,
-      "lat": 10.49,
-      "kraj": "Wenezuela"
-    },
-    {
-      "id": "nowy-lipowiec",
-      "nazwa": "Nowy Lipowiec",
-      "lon": 22.66,
-      "lat": 50.62,
-      "kraj": "Polska"
-    },
-    {
-      "id": "dzurf-as-sachar",
-      "nazwa": "Dżurf as-Sachar",
-      "lon": 44.12,
-      "lat": 32.83,
-      "kraj": "Irak"
-    },
-    {
-      "id": "loviisa",
-      "nazwa": "Loviisa",
-      "lon": 26.23,
-      "lat": 60.46,
-      "kraj": "Finlandia"
-    },
-    {
-      "id": "dymer",
-      "nazwa": "Dymer",
-      "lon": 30.3,
-      "lat": 50.79,
-      "kraj": "ukraina"
-    },
-    {
-      "id": "bengazi",
-      "nazwa": "Bengazi",
-      "lon": 20.07,
-      "lat": 32.12,
-      "kraj": "Libia"
-    },
-    {
-      "id": "sitra",
-      "nazwa": "Sitra",
-      "lon": 50.62,
-      "lat": 26.15,
-      "kraj": "Bahrajn"
-    },
-    {
-      "id": "baltijsk",
-      "nazwa": "Bałtijsk",
-      "lon": 19.91,
-      "lat": 54.65,
-      "kraj": "krolewiec"
-    },
-    {
-      "id": "guasave",
-      "nazwa": "Guasave",
-      "lon": -108.47,
-      "lat": 25.57,
-      "kraj": "Meksyk"
-    },
-    {
-      "id": "strasburg",
-      "nazwa": "Strasburg",
-      "lon": 7.75,
-      "lat": 48.58,
-      "kraj": "francja"
-    },
-    {
-      "id": "uzhorod",
-      "nazwa": "Użhorod",
-      "lon": 22.29,
-      "lat": 48.62,
-      "kraj": "ukraina"
-    },
-    {
-      "id": "gaza",
-      "nazwa": "Gaza",
-      "lon": 34.45,
-      "lat": 31.52,
-      "kraj": "Palestyna"
-    },
-    {
-      "id": "ulleungdo",
-      "nazwa": "Ulleungdo",
-      "lon": 130.86,
-      "lat": 37.5,
-      "kraj": "Korea Południowa"
-    },
-    {
-      "id": "dorohusk",
-      "nazwa": "Dorohusk",
-      "lon": 23.8,
-      "lat": 51.17,
-      "kraj": "Polska"
-    },
-    {
-      "id": "gdynia",
-      "nazwa": "Gdynia",
-      "lon": 18.53,
-      "lat": 54.52,
-      "kraj": "Polska"
-    },
-    {
-      "id": "palm-beach",
-      "nazwa": "Palm Beach",
-      "lon": -80.04,
-      "lat": 26.71,
-      "kraj": "usa"
-    },
-    {
-      "id": "lask",
-      "nazwa": "Łask",
-      "lon": 19.13,
-      "lat": 51.59,
-      "kraj": "Polska"
-    },
-    {
-      "id": "nizyn",
-      "nazwa": "Niżyn",
-      "lon": 31.88,
-      "lat": 51.05,
-      "kraj": "ukraina"
-    },
-    {
-      "id": "ludza",
-      "nazwa": "Ludza",
-      "lon": 27.72,
-      "lat": 56.55,
-      "kraj": "lotwa"
-    },
-    {
-      "id": "tajpej",
-      "nazwa": "Tajpej",
-      "lon": 121.565,
-      "lat": 25.033,
-      "kraj": "Tajwan"
-    },
-    {
-      "id": "siewierodwinsk",
-      "nazwa": "Siewierodwińsk",
-      "lon": 39.83,
-      "lat": 64.56,
-      "kraj": "rosja"
-    },
-    {
-      "id": "tbilisi",
-      "nazwa": "Tbilisi",
-      "lon": 44.79,
-      "lat": 41.72,
-      "kraj": "Gruzja"
-    },
-    {
-      "id": "tel-awiw",
-      "nazwa": "Tel Awiw",
-      "lon": 34.78,
-      "lat": 32.09,
-      "kraj": "Izrael"
-    },
-    {
-      "id": "berno",
-      "nazwa": "Berno",
-      "lon": 7.45,
-      "lat": 46.95,
-      "kraj": "Szwajcaria"
-    },
-    {
-      "id": "charkow",
-      "nazwa": "Charków",
-      "lon": 36.23,
-      "lat": 49.99,
-      "kraj": "ukraina"
-    },
-    {
-      "id": "baltyk-leba",
-      "nazwa": "Bałtyk na północ od Łeby",
-      "lon": 17.55,
-      "lat": 55.12
-    },
-    {
-      "id": "viimsi",
-      "nazwa": "Viimsi",
-      "lon": 24.82,
-      "lat": 59.5,
-      "kraj": "estonia"
-    },
-    {
-      "id": "nizniekamsk",
-      "nazwa": "Niżniekamsk",
-      "lon": 51.82,
-      "lat": 55.64,
-      "kraj": "rosja"
-    },
-    {
-      "id": "lugano",
-      "nazwa": "Lugano",
-      "lon": 8.95,
-      "lat": 46.0,
-      "kraj": "Szwajcaria"
-    },
-    {
-      "id": "sarow",
-      "nazwa": "Sarów",
-      "lon": 43.33,
-      "lat": 54.93,
-      "kraj": "rosja"
-    },
-    {
-      "id": "pietrozawodsk",
-      "nazwa": "Pietrozawodsk (Karelia)",
-      "lon": 34.35,
-      "lat": 61.78,
-      "kraj": "rosja"
-    },
-    {
-      "id": "dzierzynsk",
-      "nazwa": "Dzierżyńsk",
-      "lon": 43.46,
-      "lat": 56.24,
-      "kraj": "rosja"
-    },
-    {
-      "id": "bandzul",
-      "nazwa": "Bandżul",
-      "lon": -16.58,
-      "lat": 13.45,
-      "kraj": "Gambia"
-    },
-    {
-      "id": "ustka",
-      "nazwa": "Ustka",
-      "lon": 16.86,
-      "lat": 54.58,
-      "kraj": "Polska"
-    },
-    {
-      "id": "miedniki",
-      "nazwa": "Miedniki",
-      "lon": 25.65,
-      "lat": 54.54,
-      "kraj": "litwa"
-    },
-    {
-      "id": "reko-diq",
-      "nazwa": "Reko Diq",
-      "lon": 62.15,
-      "lat": 29.13,
-      "kraj": "Pakistan"
-    },
-    {
-      "id": "lublana",
-      "nazwa": "Lublana",
-      "lon": 14.51,
-      "lat": 46.06,
-      "kraj": "Słowenia"
-    },
-    {
-      "id": "morze-poludniowochinskie",
-      "nazwa": "Morze Południowochińskie",
-      "lon": 115.0,
-      "lat": 12.0
-    },
-    {
-      "id": "helsinki",
-      "nazwa": "Helsinki",
-      "lon": 24.94,
-      "lat": 60.17,
-      "kraj": "Finlandia"
-    },
-    {
-      "id": "magdeburg",
-      "nazwa": "Magdeburg",
-      "lon": 11.63,
-      "lat": 52.13,
-      "kraj": "niemcy"
-    },
-    {
-      "id": "taganrog",
-      "nazwa": "Taganrog",
-      "lon": 38.9,
-      "lat": 47.21,
-      "kraj": "rosja"
-    },
-    {
-      "id": "szanghaj",
-      "nazwa": "Szanghaj",
-      "lon": 121.47,
-      "lat": 31.23,
-      "kraj": "chiny"
-    },
-    {
       "id": "zeebrugge",
       "nazwa": "Zeebrugge",
       "lon": 3.2,
       "lat": 51.33,
       "kraj": "Belgia"
-    },
-    {
-      "id": "swidwin",
-      "nazwa": "Świdwin",
-      "lon": 15.78,
-      "lat": 53.79,
-      "kraj": "Polska"
-    },
-    {
-      "id": "ust-luga",
-      "nazwa": "Ust-Ługa",
-      "lon": 28.4,
-      "lat": 59.68,
-      "kraj": "rosja"
     }
   ]
 }

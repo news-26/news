@@ -6,43 +6,38 @@
       "nazwa": "Ukraina",
       "grupa": "miejsce",
       "opis": "Wojna Rosji z Ukrainą: ataki, obrona powietrzna, polityka Kijowa, pomoc zachodnia.",
-      "stan": "Rosyjskie ataki na autobusy w Zaporożu zabiły 11.12 co najmniej 25 osób; wybuch samochodu w Kijowie zabił generała brygady; Rada UE zatwierdziła prawie 3 mld euro z Ukraine Facility.",
+      "stan": "Zełenski poparł świąteczne zawieszenie broni i dostał zaproszenie do Brukseli na 17.12; zamach w Kijowie zabił 11.12 generała Serhija Sirczenkę.",
       "stan_zrodla": [
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-          "data": "2026-12-11"
-        },
-        {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/four-killed-after-car-explodes-in-kyiv-city-centre-authorities-say",
-          "data": "2026-12-11"
+          "url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
+          "data": "2026-12-12"
         },
         {
-          "nazwa": "Rada UE",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
-          "data": "2026-12-11"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/european-council-president-invites-zelensky-to-brussels-for-talks-with-eu-leaders-2/",
+          "data": "2026-12-12"
         }
       ],
-      "stan_data": "2026-12-11"
+      "stan_data": "2026-12-12"
     },
     {
       "id": "front",
       "nazwa": "Front",
       "grupa": "temat",
       "opis": "Działania na linii frontu w Ukrainie; oceny ISW zawsze jako ocena think tanku.",
-      "stan": "Rosyjskie uderzenia w autobusy w Zaporożu zabiły 11.12 co najmniej 25 osób; ukraińskie drony zaatakowały w nocy na 11.12 rafinerię Novateku w Ust-Łudze.",
-      "stan_data": "2026-12-11",
+      "stan": "Ukraina zaatakowała 12.12 zakład OKB-Planeta w Wielkim Nowogrodzie; Rosja kontynuuje uderzenia na Zaporoże i Kijów.",
+      "stan_data": "2026-12-12",
       "stan_zrodla": [
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-          "data": "2026-12-11"
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+          "data": "2026-12-12"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
-          "data": "2026-12-11"
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
+          "data": "2026-12-12"
         }
       ]
     },
@@ -51,48 +46,38 @@
       "nazwa": "Rozejm",
       "grupa": "temat",
       "opis": "Rozmowy i propozycje zawieszenia broni w wojnie Rosji z Ukrainą.",
-      "stan": "Trump ogłosił 11.12 po rozmowie z Putinem świąteczne zawieszenie broni od 31.12 do 2.01 i od 6.01 do 8.01; według Euronews potwierdził je doradca Putina.",
+      "stan": "Prezydent USA podał, że Rosja przyjęła przerwy w walkach od 31.12 do 2.01 i od 6.01 do 8.01; Zełenski i przewodniczący Rady Europejskiej poparli 12.12 świąteczne zawieszenie broni.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
-          "data": "2026-12-11"
+          "url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
+          "data": "2026-12-12"
         },
         {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
-          "data": "2026-12-11"
-        },
-        {
-          "nazwa": "Polsat News",
-          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-11/swiateczne-zawieszenie-broni-trump-rozmawial-z-putinem/",
-          "data": "2026-12-11"
+          "url": "https://kyivindependent.com/european-council-president-invites-zelensky-to-brussels-for-talks-with-eu-leaders-2/",
+          "data": "2026-12-12"
         }
       ],
-      "stan_data": "2026-12-11"
+      "stan_data": "2026-12-12"
     },
     {
       "id": "rosja",
       "nazwa": "Rosja",
       "grupa": "miejsce",
       "opis": "Polityka wewnętrzna, armia i budżet Rosji.",
-      "stan": "Rosja według prezydenta USA zgodziła się na zawieszenie broni 31.12–2.01 i 6–8.01; rosyjskie uderzenia w autobusy w Zaporożu zabiły 11.12 co najmniej 25 osób; UE uzgodniła 22. pakiet sankcji.",
-      "stan_data": "2026-12-11",
+      "stan": "Sztab Generalny Sił Zbrojnych Ukrainy podał, że ukraińskie siły trafiły 12.12 zakład OKB-Planeta w Wielkim Nowogrodzie.",
+      "stan_data": "2026-12-12",
       "stan_zrodla": [
         {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+          "data": "2026-12-12"
+        },
+        {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
-          "data": "2026-12-11"
-        },
-        {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-          "data": "2026-12-11"
-        },
-        {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
-          "data": "2026-12-11"
+          "url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
+          "data": "2026-12-12"
         }
       ]
     },
@@ -121,13 +106,18 @@
       "nazwa": "Białoruś",
       "grupa": "miejsce",
       "opis": "Reżim w Mińsku, granica z Polską, więźniowie polityczni.",
-      "stan": "ETPC orzekł 24.11 w sprawach zawracania migrantów na Białoruś przez Polskę, Łotwę i Litwę w latach 2021–2022.",
-      "stan_data": "2026-11-24",
+      "stan": "Prezydent Ukrainy podał 11.12, że podejrzany o zamach bombowy w Kijowie został wywieziony z Polski przez Białoruś.",
+      "stan_data": "2026-12-12",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/24/european-court-rules-against-poland-and-latvia-over-migrant-pushbacks-at-belarus-border",
-          "data": "2026-11-24"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Onet (za KioskNews)",
+          "url": "https://kiosknews.app/article/c7b9d57d9ba9e730",
+          "data": "2026-12-12"
         }
       ]
     },
@@ -136,20 +126,20 @@
       "nazwa": "Wojna hybrydowa",
       "grupa": "temat",
       "opis": "Działania hybrydowe: drony, sabotaż, dezinformacja, cyberataki, presja migracyjna.",
-      "stan": "Rosyjscy urzędnicy rozpowszechniają sfałszowany zapis rozmowy Macrona z Burnhamem o blokadzie obwodu królewieckiego; Francja wezwała 4.12 rosyjskiego dyplomatę.",
+      "stan": "Według prezydenta Ukrainy podejrzany o zamach bombowy w Kijowie z 11.12, w którym zginął generał, uciekł przez Polskę i Białoruś; polskie instytucje nie odniosły się do tego.",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
-          "data": "2026-12-04"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+          "data": "2026-12-12"
         },
         {
-          "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
-          "data": "2026-12-04"
+          "nazwa": "Onet (za KioskNews)",
+          "url": "https://kiosknews.app/article/c7b9d57d9ba9e730",
+          "data": "2026-12-12"
         }
       ],
-      "stan_data": "2026-12-04"
+      "stan_data": "2026-12-12"
     },
     {
       "id": "uzbrojenie",
@@ -266,23 +256,18 @@
       "nazwa": "USA",
       "grupa": "miejsce",
       "opis": "Polityka USA wobec Europy, Rosji, Ukrainy i Bliskiego Wschodu.",
-      "stan": "Prezydent USA ogłosił 11.12 świąteczne zawieszenie broni na Ukrainie; Izba Reprezentantów przyjęła 10.12 rezolucję ograniczającą wojnę z Iranem; Senat głosuje 11.12 nad finansowaniem rządu.",
-      "stan_data": "2026-12-11",
+      "stan": "Senat USA przyjął 11.12 prowizorium budżetowe do 19.03.2027, unikając wstrzymania pracy rządu federalnego.",
+      "stan_data": "2026-12-12",
       "stan_zrodla": [
         {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
+          "nazwa": "Reuters (newsletter)",
+          "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
           "data": "2026-12-11"
         },
         {
-          "nazwa": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
-          "data": "2026-12-10"
-        },
-        {
-          "nazwa": "Associated Press (newsletter)",
-          "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
-          "data": "2026-12-11"
+          "nazwa": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+          "data": "2026-12-12"
         }
       ]
     },
@@ -326,25 +311,20 @@
       "nazwa": "UE",
       "grupa": "temat",
       "opis": "Unia Europejska: Rada, Komisja, obronność, budżet WRF 2028–2034.",
-      "stan": "Ambasadorowie UE uzgodnili 11.12 22. pakiet sankcji wobec Rosji (formalne przyjęcie 14.12); Rada UE zatwierdziła wypłatę z Ukraine Facility; von der Leyen nie będzie się ubiegać o trzecią kadencję.",
+      "stan": "Costa zaprosił Zełenskiego do Brukseli na 17.12; dymisja rządu Belgii z 12.12 grozi opóźnieniem budżetu UE na lata 2028–2034.",
       "stan_zrodla": [
         {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+          "data": "2026-12-12"
+        },
+        {
           "nazwa": "Kyiv Independent",
-          "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
-          "data": "2026-12-11"
-        },
-        {
-          "nazwa": "Rada UE",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
-          "data": "2026-12-11"
-        },
-        {
-          "nazwa": "Reuters (za U.S. News)",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-10/eu-commission-president-von-der-leyen-says-she-will-not-seek-third-term",
-          "data": "2026-12-10"
+          "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/",
+          "data": "2026-12-12"
         }
       ],
-      "stan_data": "2026-12-11"
+      "stan_data": "2026-12-12"
     },
     {
       "id": "onz",
@@ -597,20 +577,20 @@
       "nazwa": "Bałkany",
       "grupa": "miejsce",
       "opis": "Serbia, Bośnia i Hercegowina, Kosowo i inne państwa regionu.",
-      "stan": "Europejska Partia Ludowa zawiesiła 8.12 na rok członkostwo serbskiej SNS za związki z Rosją i Chinami oraz tłumienie protestów.",
+      "stan": "Wybuchy w zakładach Prva Iskra w Bariču pod Belgradem zabiły 12.12 co najmniej 11 osób; władze ogłosiły trzy dni żałoby i nie wykluczają sabotażu.",
       "stan_zrodla": [
         {
           "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/epp-suspends-vucics-sns-over-ties-with-russia-and-china",
-          "data": "2026-12-08"
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+          "data": "2026-12-12"
         },
         {
-          "nazwa": "Radio Wolna Europa",
-          "url": "https://www.slobodnaevropa.org/a/srpska-napredna-stranka-epp-suspenzija/33915561.html",
-          "data": "2026-12-08"
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
+          "data": "2026-12-12"
         }
       ],
-      "stan_data": "2026-12-08"
+      "stan_data": "2026-12-12"
     },
     {
       "id": "wybory",

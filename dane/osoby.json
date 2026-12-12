@@ -314,17 +314,17 @@
       "kraj": [
         "ue"
       ],
-      "zweryfikowano": "2026-11-23",
+      "zweryfikowano": "2026-12-12",
       "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
+          "data": "2026-12-12"
+        },
         {
           "nazwa": "Euronews",
           "url": "https://www.euronews.com/2026/10/30/eu-to-fast-track-45-billion-for-ukraine-amid-acute-financial-crunch",
           "data": "2026-10-30"
-        },
-        {
-          "nazwa": "Euronews",
-          "url": "https://www.euronews.com/2026/11/23/eu-goes-after-russias-banks-soldiers-and-athletes-in-new-sanctions-package",
-          "data": "2026-11-23"
         }
       ],
       "formy": [
@@ -3033,6 +3033,65 @@
         "Guterresa",
         "Guterresem",
         "Guterresowi"
+      ]
+    },
+    {
+      "id": "bart-de-wever",
+      "imie": "Bart De Wever",
+      "funkcja": "Premier Belgii; 12.12.2026 król Filip przyjął jego dymisję i polecił rządowi pełnić obowiązki tymczasowo.",
+      "kraj": [
+        "inne"
+      ],
+      "panstwo": "Belgia",
+      "zweryfikowano": "2026-12-12",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/",
+          "data": "2026-12-12"
+        }
+      ],
+      "formy": [
+        "Bart De Wever",
+        "Barta De Wevera",
+        "De Wever",
+        "De Wevera",
+        "De Weverem",
+        "De Weverowi"
+      ]
+    },
+    {
+      "id": "djuro-macut",
+      "imie": "Đuro Macut",
+      "funkcja": "Premier rządu tymczasowego Serbii.",
+      "kraj": [
+        "balkany"
+      ],
+      "panstwo": "Serbia",
+      "zweryfikowano": "2026-12-12",
+      "zrodla": [
+        {
+          "nazwa": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+          "data": "2026-12-12"
+        },
+        {
+          "nazwa": "Kyiv Independent",
+          "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
+          "data": "2026-12-12"
+        }
+      ],
+      "formy": [
+        "Đuro Macut",
+        "Đuro Macuta",
+        "Macut",
+        "Macuta",
+        "Macutem"
       ]
     }
   ]

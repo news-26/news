@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Prasowka//Kalendarium//PL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Prasówka – kalendarium
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+UID:g20-2026@news-26
+DTSTAMP:20261214T180000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261216
+SUMMARY:Szczyt przywódców G20 w Miami (Doral)\, gospodarz: prezydent USA
+DESCRIPTION:Szczyt przywódców G20 w Miami (Doral)\, gospodarz: prezyden
+ t USA Źródła: Departament Stanu: https://www.state.gov/releases/offic
+ e-of-the-spokesperson/2026/05/the-united-states-to-host-g20-foreign-mini
+ sters-meeting-in-atlanta-georgia/
+URL:https://news-26.github.io/news/kalendarium.html#g20-2026
+CATEGORIES:Szczyty
+END:VEVENT
+BEGIN:VEVENT
+UID:rada-europejska-2026-12@news-26
+DTSTAMP:20261214T180000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261219
+SUMMARY:Rada Europejska w Brukseli\; 10.12 przewodniczący António Costa
+  przeniósł rozmowy o budżecie UE (WRF) 2028–34 na drugą…
+DESCRIPTION:Rada Europejska w Brukseli\; 10.12 przewodniczący António C
+ osta przeniósł rozmowy o budżecie UE (WRF) 2028–34 na drugą połow
+ ę stycznia. Źródła: Rada UE: https://www.consilium.europa.eu/en/meet
+ ings/european-council/2026/10/15-16/\; Rada UE (harmonogram WRF 2028–3
+ 4): https://www.consilium.europa.eu/en/policies/the-eu-s-long-term-budge
+ t-2028-2034/timeline-eu-long-term-budget-2028-2034/\; Euronews: https://
+ www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-
+ after-caretaker-spanish-pm-sanchez-seeks-delay
+URL:https://news-26.github.io/news/kalendarium.html#rada-europejska-2026-
+ 12
+CATEGORIES:Szczyty
+END:VEVENT
+BEGIN:VEVENT
+UID:litwa-prezydencja-2027@news-26
+DTSTAMP:20261214T180000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Litwa obejmuje prezydencję w Radzie UE (do 30.06.2027)\, po Irla
+ ndii.
+DESCRIPTION:Litwa obejmuje prezydencję w Radzie UE (do 30.06.2027)\, po 
+ Irlandii. Źródła: Rada UE: https://www.consilium.europa.eu/en/council
+ -eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-eur
+ opean-union/
+URL:https://news-26.github.io/news/kalendarium.html#litwa-prezydencja-2027
+CATEGORIES:Instytucje i organizacje
+END:VEVENT
+BEGIN:VEVENT
+UID:onz-sekretarz-2027@news-26
+DTSTAMP:20261214T180000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Nowy sekretarz generalny ONZ obejmuje urząd\; kadencja Antónia 
+ Guterresa kończy się 31.12.2026 (wyboru dokonują RB ONZ i…
+DESCRIPTION:Nowy sekretarz generalny ONZ obejmuje urząd\; kadencja Antó
+ nia Guterresa kończy się 31.12.2026 (wyboru dokonują RB ONZ i Zgromad
+ zenie Ogólne). Źródła: ONZ: https://turkiye.un.org/en/314189-who-wil
+ l-lead-un-next-selection-process-gets-underway
+URL:https://news-26.github.io/news/kalendarium.html#onz-sekretarz-2027
+CATEGORIES:Instytucje i organizacje
+END:VEVENT
+BEGIN:VEVENT
+UID:lng-rosja-2027@news-26
+DTSTAMP:20261214T180000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:UE: zakaz importu rosyjskiego LNG obejmuje także kontrakty dług
+ oterminowe (gaz rurociągowy z kontraktów…
+DESCRIPTION:UE: zakaz importu rosyjskiego LNG obejmuje także kontrakty d
+ ługoterminowe (gaz rurociągowy z kontraktów długoterminowych – naj
+ później do 1.11.2027). Źródła: Rada UE: https://www.consilium.europ
+ a.eu/en/press/press-releases/2025/12/03/council-and-parliament-strike-a-
+ deal-on-rules-to-phase-out-russian-gas-imports-for-an-energy-secure-and-
+ independent-europe/
+URL:https://news-26.github.io/news/kalendarium.html#lng-rosja-2027
+CATEGORIES:Inne
+END:VEVENT
+BEGIN:VEVENT
+UID:rozejm-usa-chiny-2027@news-26
+DTSTAMP:20261214T180000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Koniec przedłużonego rozejmu handlowego USA–Chiny (ustalonego
+  w Pusan)\, jeśli strony go nie przedłużą.
+DESCRIPTION:Koniec przedłużonego rozejmu handlowego USA–Chiny (ustalo
+ nego w Pusan)\, jeśli strony go nie przedłużą. Źródła: Reuters (z
+ a Investing.com): https://www.investing.com/news/stock-market-news/trump
+ -plans-grand-spectacle-for-potentially-tense-xi-talks-4912458\; AP (za W
+ SLS): https://www.wsls.com/news/politics/2026/09/24/the-latest-trump-and
+ -xi-jinping-will-hold-talks-in-washington-on-trade-ai-and-more/
+URL:https://news-26.github.io/news/kalendarium.html#rozejm-usa-chiny-2027
+CATEGORIES:Inne
+END:VEVENT
+BEGIN:VEVENT
+UID:litwa-art137-2027@news-26
+DTSTAMP:20261214T180000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Litwa: drugie głosowanie Sejmu nad usunięciem z art. 137 konsty
+ tucji zakazu broni masowego rażenia i obcych baz…
+DESCRIPTION:Litwa: drugie głosowanie Sejmu nad usunięciem z art. 137 ko
+ nstytucji zakazu broni masowego rażenia i obcych baz (potrzeba 94 ze 14
+ 1 głosów). Źródła: LRT: https://www.lrt.lt/en/news-in-english/19/30
+ 74149/lithuanian-parliament-backs-removing-constitutional-ban-on-nuclear
+ -weapons\; Euronews: https://www.euronews.com/2026/10/06/lithuania-takes
+ -further-step-towards-lifting-nuclear-weapons-ban
+URL:https://news-26.github.io/news/kalendarium.html#litwa-art137-2027
+CATEGORIES:Inne
+END:VEVENT
+BEGIN:VEVENT
+UID:estonia-riigikogu-2027@news-26
+DTSTAMP:20261214T180000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i interne
+ towe 1–6.03).
+DESCRIPTION:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i int
+ ernetowe 1–6.03). Źródła: Państwowa Komisja Wyborcza Estonii: http
+ s://www.valimised.ee/en/riigikogu-elections-2027
+URL:https://news-26.github.io/news/kalendarium.html#estonia-riigikogu-2027
+CATEGORIES:Wybory
+END:VEVENT
+END:VCALENDAR

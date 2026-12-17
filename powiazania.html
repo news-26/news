@@ -29,6 +29,7 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
 <section id="pw-graf" class="pw-graf">
   <div class="pw-nar">
     <button type="button" data-typ="o">Osoby</button><button type="button" data-typ="k">Kraje</button><button type="button" data-typ="t">Tematy</button><button type="button" data-typ="p">Pojęcia</button><button type="button" id="pw-zd">Wydarzenia</button>
+    <button type="button" id="pw-jedn">Jednorazowe</button>
     <span class="pw-nar-r"><button type="button" id="pw-dop">Dopasuj</button><button type="button" id="pw-pelny">⤢ Pełny ekran</button></span>
   </div>
   <canvas id="pw-cv" aria-label="Graf powiązań wszystkich osób, krajów, tematów i pojęć w wybranym okresie"></canvas>
@@ -55,12 +56,40 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
     var ile={}, sas={};
     zd.forEach(function(z){z.n.forEach(function(a){ile[a]=(ile[a]||0)+1; if(a===st.w){z.n.forEach(function(b){if(b!==a)sas[b]=(sas[b]||0)+1;});}});});
     (D.s||[]).forEach(function(p){if(p[0]===st.w&&!(p[1] in sas))sas[p[1]]=0;if(p[1]===st.w&&!(p[0] in sas))sas[p[0]]=0;});
-    return {ile:ile,sas:sas};
+    var N=zd.length, por=Object.keys(sas).map(Number).sort(function(a,b){return sila(sas[b],st.w,b,ile,N)-sila(sas[a],st.w,a,ile,N)||sas[b]-sas[a];});
+    return {ile:ile,sas:sas,por:por};
+  }
+  // siła powiązania: liczba wspólnych pozycji ważona tym, o ile częściej para występuje razem, niż wynikałoby z popularności obu stron
+  function sila(c,a,b,ile,N){if(!c)return 0;var lift=c*N/((ile[a]||1)*(ile[b]||1));return c*Math.log(1+lift)/Math.LN2;}
+  // wątki, kraje i pojęcia z pozycji, w których para występuje razem
+  function wspolne(a,b,zd){var c={},R={t:0,p:1,k:2};zd.forEach(function(z){if(z.n.indexOf(a)<0||z.n.indexOf(b)<0)return;
+      z.n.forEach(function(i){if(i!==a&&i!==b&&D.n[i].t!=='o')c[i]=(c[i]||0)+1;});});
+    return Object.keys(c).map(Number).sort(function(x,y){return c[y]-c[x]||R[D.n[x].t]-R[D.n[y].t];}).map(function(i){return [i,c[i]];});}
+  function nowosci(){
+    var e=koniec(),g=new Date(e+'T12:00:00');g.setDate(g.getDate()-6);var od7=g.toISOString().slice(0,10);g.setDate(g.getDate()-28);var od35=g.toISOString().slice(0,10);
+    var stale={},c7={},przed={},pop={};
+    (D.s||[]).forEach(function(p){stale[Math.min(p[0],p[1])+'-'+Math.max(p[0],p[1])]=1;});
+    D.z.forEach(function(z){if(z.d>e)return;var n=z.n.slice().sort(function(a,b){return a-b;}),T=z.d>=od7?c7:przed;
+      for(var i=0;i<n.length;i++)for(var j=i+1;j<n.length;j++){var k=n[i]+'-'+n[j];T[k]=(T[k]||0)+1;if(T===przed&&z.d>=od35)pop[k]=(pop[k]||0)+1;}});
+    var nowe=[],silne=[];
+    Object.keys(c7).forEach(function(k){if(stale[k])return;var c=c7[k];if(c>=2&&!przed[k])nowe.push(k);else if(c>=3&&przed[k]&&c>=(pop[k]||0)/2+2)silne.push(k);});
+    nowe.sort(function(a,b){return c7[b]-c7[a];});silne.sort(function(a,b){return (c7[b]-(pop[b]||0)/4)-(c7[a]-(pop[a]||0)/4);});
+    function wybor(l,ile){var uz={},w=[];l.forEach(function(k){if(w.length>=ile)return;var p=k.split('-');if((uz[p[0]]||0)>=2||(uz[p[1]]||0)>=2)return;
+      uz[p[0]]=(uz[p[0]]||0)+1;uz[p[1]]=(uz[p[1]]||0)+1;w.push(k);});return w;}
+    function wiersz(k,opis){var p=k.split('-').map(Number),ws=wspolne(p[0],p[1],D.z.filter(function(z){return z.d>=od7&&z.d<=e;})).slice(0,2).map(function(x){return esc(D.n[x[0]].l);}).join(', ');
+      return '<li><a href="#" data-para="'+k+'"><span class="pw-pk '+KL[D.n[p[0]].t]+'"></span>'+esc(D.n[p[0]].l)+' + <span class="pw-pk '+KL[D.n[p[1]].t]+'"></span>'+esc(D.n[p[1]].l)+'</a>'
+        +' <span class="pw-ws">'+opis+(ws?' · '+ws:'')+'</span></li>';}
+    nowe=wybor(nowe,8);silne=wybor(silne,6);
+    if(!nowe.length&&!silne.length)return '';
+    return '<p class="pw-tyt">Co nowego · 7 dni do '+dk(e)+'</p>'
+      +(nowe.length?'<p class="pw-gt">Pierwszy raz razem</p><ul class="pw-lista">'+nowe.map(function(k){return wiersz(k,c7[k]+' poz.');}).join('')+'</ul>':'')
+      +(silne.length?'<p class="pw-gt">Wyraźnie częściej niż w 4 poprzednich tygodniach</p><ul class="pw-lista">'+silne.map(function(k){return wiersz(k,c7[k]+' poz. (wcześniej '+(pop[k]||0)+' w 4 tyg.)');}).join('')+'</ul>':'');
   }
   function chip(i,n,dod){var w=D.n[i];return '<a href="#" class="pw-chip '+KL[w.t]+(dod||'')+'" data-i="'+i+'">'+esc(w.l)+(n?' <span>'+n+'</span>':'')+'</a>';}
   function zapisz(){var h='w='+(st.w===null?'':st.w)+(st.z!==null?'&z='+st.z:'')+'&o='+st.o+(st.d?'&d='+st.d:''); try{history.replaceState(null,'','#'+h);}catch(e){location.hash=h;}}
   function czytaj(){var p=new URLSearchParams(location.hash.slice(1)); if(p.get('o')!==null)st.o=p.get('o'); st.d=p.get('d')||null; var w=p.get('w'), z=p.get('z');
-    st.w=(w!==null&&w!==''&&D.n[+w])?+w:null; st.z=(z!==null&&D.n[+z])?+z:null;}
+    st.w=(w!==null&&w!==''&&D.n[+w])?+w:null; st.z=(z!==null&&D.n[+z])?+z:null;
+    var nn=p.get('n'); if(nn){for(var i=0;i<D.n.length;i++)if(D.n[i].l===nn){st.w=i;st.z=null;break;}}}
   function podpowiedzi(){
     var s=norm(q.value.trim()), zd=zakres(), L=licz(zd), lista;
     if(s.length>=2){
@@ -70,15 +99,15 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
       return;
     }
     if(st.w!==null){podp.innerHTML='';return;}
-    var html='<p class="pw-tyt">Najczęściej w wybranym okresie</p>';
+    var html=nowosci()+'<p class="pw-tyt">Najczęściej w wybranym okresie</p>';
     ['o','k','t','p'].forEach(function(t){
       var l=Object.keys(L.ile).map(Number).filter(function(i){return D.n[i].t===t;}).sort(function(a,b){return L.ile[b]-L.ile[a];}).slice(0,t==='p'?6:10);
       if(l.length)html+='<div class="pw-grupa"><span class="pw-gt">'+TYP[t].replace('Kraj lub region','Kraje i regiony').replace('Osoba','Osoby').replace('Temat','Tematy').replace('Pojęcie','Pojęcia')+'</span>'+l.map(function(i){return chip(i,L.ile[i]);}).join('')+'</div>';
     });
     podp.innerHTML=html;
   }
-  function graf(sas,ile,zd){
-    var l=Object.keys(sas).map(Number).sort(function(a,b){return sas[b]-sas[a]||(ile[b]||0)-(ile[a]||0);}).slice(0,14);
+  function graf(sas,ile,zd,por){
+    var l=por.slice(0,14);
     if(!l.length)return '';
     var W=360,H=330,cx=W/2,cy=H/2,R=118,max=Math.max(1,sas[l[0]]),poz={};
     poz[st.w]=[cx,cy];
@@ -94,7 +123,7 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
       var dy=P[1]>cy+4&&!c?r+13:-(r+5);
       return '<g class="pw-w '+KL[w.t]+(c?' srodek':'')+(i===st.z?' akt':'')+'" data-i="'+i+'" tabindex="0" role="button" aria-label="'+esc(w.l)+'">'+ksz+'<text x="'+P[0].toFixed(1)+'" y="'+(P[1]+dy).toFixed(1)+'">'+esc(lab)+(c||!sas[i]?'':' ('+sas[i]+')')+'</text></g>';}
     var g='';l.forEach(function(i){g+=wz(i,false);}); g+=wz(st.w,true);
-    return '<svg class="pw-svg" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Graf powiązań: '+esc(D.n[st.w].l)+'">'+kr+g+'</svg><p class="pw-uw">Grubość linii = liczba wspólnych pozycji; linia przerywana = kraj lub organizacja z karty osoby. Graf pokazuje 14 najsilniejszych powiązań; pełna lista poniżej.</p>';
+    return '<svg class="pw-svg" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Graf powiązań: '+esc(D.n[st.w].l)+'">'+kr+g+'</svg><p class="pw-uw">Grubość linii = liczba wspólnych pozycji; linia przerywana = kraj lub organizacja z karty osoby. Graf pokazuje 14 najsilniejszych powiązań – najpierw te, które występują razem częściej, niż wynikałoby z samej popularności obu stron; pełna lista poniżej.</p>';
   }
   function pozycje(lista){
     if(!lista.length)return '<p class="uwaga">Brak pozycji w tym okresie — wybierz dłuższy okres.</p>';
@@ -110,13 +139,18 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
     if(st.w===null){box.innerHTML='';return;}
     var zd=zakres(), L=licz(zd), w=D.n[st.w], moje=zd.filter(function(z){return z.n.indexOf(st.w)>=0;});
     var h='<div class="pw-karta '+KL[w.t]+'"><p class="w-nr">'+TYP[w.t]+' · '+moje.length+' poz. w okresie</p><h2>'+esc(w.l)+'</h2><p>'+esc(w.s)+'</p><p class="pw-akcje">'+(w.u?'<a href="'+w.u+'">'+(w.t==='o'?'Karta osoby':w.t==='p'?'Definicja':'Strona wątku')+' →</a> ':'')+'<a href="#" id="pw-wyczysc">Zmień wybór</a></p></div>';
-    h+=graf(L.sas,L.ile,zd);
+    h+=graf(L.sas,L.ile,zd,L.por);
     if(st.z!==null){
       var z=D.n[st.z], wsp=moje.filter(function(x){return x.n.indexOf(st.z)>=0;});
-      h+='<h2 class="pasek">Co łączy: '+esc(w.l)+' + '+esc(z.l)+' · '+wsp.length+'</h2><p class="pw-akcje"><a href="#" data-przejdz="'+st.z+'">Pokaż wszystkie powiązania: '+esc(z.l)+' →</a> <a href="#" id="pw-bezpary">Wróć do pełnej listy</a></p>'+pozycje(wsp);
+      var ws=wspolne(st.w,st.z,zd).slice(0,8);
+      h+='<h2 class="pasek">Co łączy: '+esc(w.l)+' + '+esc(z.l)+' · '+wsp.length+'</h2>'
+        +(ws.length?'<p class="pw-inne"><span class="pw-gt">Wspólne wątki</span>'+ws.map(function(x){return chip(x[0],x[1],' maly');}).join('')+'</p>':'')+'<p class="pw-akcje"><a href="#" data-przejdz="'+st.z+'">Pokaż wszystkie powiązania: '+esc(z.l)+' →</a> <a href="#" id="pw-bezpary">Wróć do pełnej listy</a></p>'+pozycje(wsp);
     } else {
       var s=Object.keys(L.sas).map(Number).sort(function(a,b){return L.sas[b]-L.sas[a];});
-      if(s.length){h+='<h2 class="pasek">Powiązane · '+s.length+'</h2>';
+      var top=L.por.filter(function(i){return L.sas[i]>=2;}).slice(0,8);
+      if(top.length)h+='<h2 class="pasek">Najmocniejsze powiązania</h2><p class="pw-uw">Najpierw to, co pojawia się razem częściej, niż wynikałoby z samej popularności obu stron. Obok: wątki, które łączą. Dotknij, żeby zobaczyć wspólne pozycje.</p><ul class="pw-lista">'
+        +top.map(function(i){var ws=wspolne(st.w,i,zd).slice(0,3).map(function(x){return esc(D.n[x[0]].l);}).join(', ');return '<li>'+chip(i,L.sas[i],' para')+(ws?' <span class="pw-ws">'+ws+'</span>':'')+'</li>';}).join('')+'</ul>';
+      if(s.length){h+='<h2 class="pasek">Wszystkie powiązane · '+s.length+'</h2>';
         ['o','k','t','p'].forEach(function(t){var l=s.filter(function(i){return D.n[i].t===t;});if(l.length)h+='<div class="pw-grupa"><span class="pw-gt">'+({o:'Osoby',k:'Kraje i regiony',t:'Tematy',p:'Pojęcia'})[t]+'</span>'+l.map(function(i){return chip(i,L.sas[i],' para');}).join('')+'</div>';});}
       h+='<h2 class="pasek">Pozycje · '+moje.length+'</h2>'+pozycje(moje);
     }
@@ -129,14 +163,16 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
     rysuj(); if(!para||st.z===null)box.scrollIntoView({behavior:'smooth',block:'start'});
   }
   document.addEventListener('click',function(ev){
-    var t=ev.target.closest('[data-i],[data-przejdz],[data-g],[data-szcz],[data-typ],#pw-zd,#pw-dop,#pw-pelny,#pw-wyczysc,#pw-bezpary,.pw-okres button'); if(!t)return;
+    var t=ev.target.closest('[data-i],[data-para],[data-przejdz],[data-g],[data-szcz],[data-typ],#pw-zd,#pw-jedn,#pw-dop,#pw-pelny,#pw-wyczysc,#pw-bezpary,.pw-okres button'); if(!t)return;
     if(t.matches('.pw-okres button')){st.o=t.dataset.o;opisCzasu();odswiez();return;}
     if(t.dataset.typ){G.typy[t.dataset.typ]=G.typy[t.dataset.typ]?0:1;przyciski();zbudujGraf();return;}
     if(t.id==='pw-zd'){G.zd=!G.zd;G.pierwszy=true;przyciski();zbudujGraf();return;}
+    if(t.id==='pw-jedn'){G.jedn=!G.jedn;przyciski();zbudujGraf();return;}
     if(t.id==='pw-dop'){dopasuj();return;}
     if(t.id==='pw-pelny'){pelny(!WR.classList.contains('pelny'));return;}
     ev.preventDefault();
     if(t.dataset.g){podswietl(t.dataset.g,true);return;}
+    if(t.dataset.para){var pr=t.dataset.para.split('-');st.w=+pr[0];st.z=+pr[1];q.value='';if(G.n.length)podswietl('e'+st.w,false);rysuj();box.scrollIntoView({behavior:'smooth',block:'start'});return;}
     if(t.dataset.szcz){if(WR.classList.contains('pelny'))pelny(false);wybierz(+t.dataset.szcz,false);return;}
     ev.preventDefault();
     if(t.id==='pw-wyczysc'){st.w=null;st.z=null;podswietl(null,false);rysuj();zapisz();q.focus();return;}
@@ -150,7 +186,7 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
   q.addEventListener('input',podpowiedzi);
   // ---- pełny graf (canvas, symulacja sił)
   var C=document.getElementById('pw-cv'), X=C.getContext('2d'), WR=document.getElementById('pw-graf'), INFO=document.getElementById('pw-info');
-  var G={n:[],l:[],adj:[],k:1,tx:0,ty:0,a:0,hl:null,typy:{o:1,k:1,t:1,p:1},zd:false,poz:{},raf:0,W:0,H:0,dpr:1,kol:{},pierwszy:true,daty:[],gra:0};
+  var G={n:[],l:[],adj:[],k:1,tx:0,ty:0,a:0,hl:null,typy:{o:1,k:1,t:1,p:1},zd:false,jedn:false,poz:{},raf:0,W:0,H:0,dpr:1,kol:{},pierwszy:true,daty:[],gra:0};
   function kolory(){var s=getComputedStyle(document.documentElement);function v(n){return s.getPropertyValue(n).trim();}
     G.kol={o:v('--atrament'),k:v('--morze'),t:v('--ochra'),p:v('--pw-p')||v('--szary'),z:v('--szary'),bg:v('--papier'),tx:v('--tekst'),li:v('--szary'),hl:v('--czerwien')};}
   function rozmiar(){var r=C.getBoundingClientRect();G.dpr=window.devicePixelRatio||1;var stW=G.W,stH=G.H;G.W=r.width;G.H=r.height;
@@ -173,9 +209,13 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
       zd.forEach(function(z){var ent=z.n.filter(function(a){return idx['e'+a]!==undefined;});
         for(var i=0;i<ent.length;i++)for(var j=i+1;j<ent.length;j++){var k=ent[i]<ent[j]?ent[i]+'-'+ent[j]:ent[j]+'-'+ent[i];pw[k]=(pw[k]||0)+1;}});
       var ks=Object.keys(pw);
-      ks.forEach(function(k){var p=k.split('-');l.push({s:idx['e'+p[0]],t:idx['e'+p[1]],w:pw[k]});});
+      ks.forEach(function(k){if(!G.jedn&&pw[k]<2)return;var p=k.split('-');l.push({s:idx['e'+p[0]],t:idx['e'+p[1]],w:pw[k]});});
     }
-    stale.forEach(function(p){var a=p[0],c=p[1],k=a<c?a+'-'+c:c+'-'+a;if(!G.zd&&pw[k])return;l.push({s:idx['e'+a],t:idx['e'+c],w:1,st:1});});
+    stale.forEach(function(p){var a=p[0],c=p[1],k=a<c?a+'-'+c:c+'-'+a;if(!G.zd&&pw[k]&&(G.jedn||pw[k]>=2))return;l.push({s:idx['e'+a],t:idx['e'+c],w:1,st:1});});
+    if(!G.zd&&!G.jedn){ // bez połączeń jednorazowych: węzły bez żadnego połączenia znikają (poza podświetlonym)
+      var st2=n.map(function(){return 0;});l.forEach(function(e){st2[e.s]++;st2[e.t]++;});
+      var map={},n2=[];n.forEach(function(w,i){if(st2[i]||w.key===G.hl){map[i]=n2.length;n2.push(w);}});
+      l=l.map(function(e){return {s:map[e.s],t:map[e.t],w:e.w,st:e.st};});n=n2;}
     var adj=n.map(function(){return {};});
     l.forEach(function(e){var v=e.st?0:e.w;if(adj[e.s][e.t]===undefined||v>adj[e.s][e.t]){adj[e.s][e.t]=v;adj[e.t][e.s]=v;}});
     var nowe=0;
@@ -239,7 +279,7 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
     G.n.forEach(function(w){var dx=w.x-wx,dy=w.y-wy,d=Math.sqrt(dx*dx+dy*dy),r=promien(w)+10/G.k;if(d<r&&d<bd){bd=d;best=w;}});return best;}
   function sasiedzi(i){var a=G.adj[i]||{};return Object.keys(a).map(Number).sort(function(x,y){return a[y]-a[x];});}
   function pokazInfo(){
-    var i=G.hl?wezelKlucz(G.hl):-1;if(i<0){INFO.innerHTML='<p class="pw-uw">Dotknij węzła, żeby podświetlić jego powiązania. Przeciągaj jednym palcem, przybliżaj dwoma.</p>';return;}
+    var i=G.hl?wezelKlucz(G.hl):-1;if(i<0){INFO.innerHTML='<p class="pw-uw">Dotknij węzła, żeby podświetlić jego powiązania. Przeciągaj jednym palcem, przybliżaj dwoma.'+(!G.zd&&!G.jedn?' Połączenia, które wystąpiły tylko raz, są ukryte – pokaże je przycisk „Jednorazowe”.':'')+'</p>';return;}
     var w=G.n[i],s=sasiedzi(i),h;
     if(w.typ==='z'){var z=w.ref;
       h='<p class="w-nr">'+(z.a?'Analiza':'Pozycja')+' · '+dk(z.d)+' · <a href="'+z.u+'">wyd. nr '+z.w+'</a></p><p class="pw-k-t"><a href="'+z.u+'">'+esc(z.k||z.x)+'</a></p>'
@@ -250,7 +290,7 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
         +'<p class="pw-akcje"><a href="#" data-szcz="'+w.ref+'">Szczegóły i wszystkie pozycje ↓</a>'+(d.u?'<a href="'+d.u+'">'+(d.t==='o'?'Karta osoby':d.t==='p'?'Definicja':'Strona wątku')+' →</a>':'')+'</p>';}
     INFO.innerHTML=h;
   }
-  function podswietl(key,centruj){G.hl=key;var i=key?wezelKlucz(key):-1;
+  function podswietl(key,centruj){if(key&&wezelKlucz(key)<0&&!G.zd&&!G.jedn){G.hl=key;zbudujGraf();}G.hl=key;var i=key?wezelKlucz(key):-1;
     if(centruj&&i>=0){var w=G.n[i];if(G.k<0.9)G.k=0.9;G.tx=G.W/2-w.x*G.k;G.ty=G.H/2-w.y*G.k;}pokazInfo();rys();}
   // gesty
   var P={},start=null,drag=null,pinch=null;
@@ -287,7 +327,8 @@ Na grafie widać wszystkich naraz; dotknij węzła, żeby podświetlić jego pow
     document.getElementById('pw-pelny').textContent=on?'✕ Zamknij':'⤢ Pełny ekran';rozmiar();if(on)dopasuj();}
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&WR.classList.contains('pelny'))pelny(false);});
   function przyciski(){document.querySelectorAll('[data-typ]').forEach(function(b){b.setAttribute('aria-pressed',G.typy[b.dataset.typ]?'true':'false');});
-    document.getElementById('pw-zd').setAttribute('aria-pressed',G.zd?'true':'false');}
+    document.getElementById('pw-zd').setAttribute('aria-pressed',G.zd?'true':'false');
+    var j=document.getElementById('pw-jedn');j.setAttribute('aria-pressed',G.jedn?'true':'false');j.hidden=G.zd;}
   function startGrafu(){
     G.daty=D.z.map(function(z){return z.d;}).concat([D.dzis]).filter(function(d,i,a){return a.indexOf(d)===i;}).sort();
     SU.max=G.daty.length-1;var i=st.d?G.daty.indexOf(st.d):-1;if(i<0){i=G.daty.length-1;st.d=null;}SU.value=i;opisCzasu();

@@ -809,3 +809,12 @@ a.wn:hover, .wn-kal summary:hover { border-color: var(--atrament); color: var(--
   .top { margin: 28px calc(-1 * var(--gutter)); padding: 18px var(--gutter) 14px; border-left: 0; border-right: 0; }
   .top-nr { font-size: 40px; }
 }
+/* powiązania: listy z wątkami */
+.pw-nar #pw-jedn[aria-pressed="false"] { text-decoration: none; }
+.pw-lista { list-style: none; margin: 4px 0 12px; padding: 0; }
+.pw-lista li { padding: 6px 0; border-bottom: 1px solid var(--linia); line-height: 1.45; }
+.pw-lista li .pw-chip { margin: 0 4px 0 0; }
+.pw-ws { color: var(--szary); font-size: 14px; }
+.pw-pk { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 4px 1px 0; vertical-align: middle; }
+.pw-pk.pw-o { background: var(--atrament); } .pw-pk.pw-kr { background: var(--morze); } .pw-pk.pw-t { background: var(--ochra); border-radius: 2px; } .pw-pk.pw-p { background: var(--pw-p, var(--szary)); }
+p.pw-gt { margin: 8px 0 0; }

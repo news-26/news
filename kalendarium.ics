@@ -5,27 +5,8 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Prasówka – kalendarium
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-UID:rada-europejska-2026-12@news-26
-DTSTAMP:20261218T180000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261219
-SUMMARY:Rada Europejska w Brukseli\; 10.12 przewodniczący António Costa
-  przeniósł rozmowy o budżecie UE (WRF) 2028–34 na drugą…
-DESCRIPTION:Rada Europejska w Brukseli\; 10.12 przewodniczący António C
- osta przeniósł rozmowy o budżecie UE (WRF) 2028–34 na drugą połow
- ę stycznia. Źródła: Rada UE: https://www.consilium.europa.eu/en/meet
- ings/european-council/2026/10/15-16/\; Rada UE (harmonogram WRF 2028–3
- 4): https://www.consilium.europa.eu/en/policies/the-eu-s-long-term-budge
- t-2028-2034/timeline-eu-long-term-budget-2028-2034/\; Euronews: https://
- www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-
- after-caretaker-spanish-pm-sanchez-seeks-delay
-URL:https://news-26.github.io/news/kalendarium.html#rada-europejska-2026-
- 12
-CATEGORIES:Szczyty
-END:VEVENT
-BEGIN:VEVENT
 UID:litwa-prezydencja-2027@news-26
-DTSTAMP:20261218T180000Z
+DTSTAMP:20261219T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Litwa obejmuje prezydencję w Radzie UE (do 30.06.2027)\, po Irla
@@ -39,7 +20,7 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:onz-sekretarz-2027@news-26
-DTSTAMP:20261218T180000Z
+DTSTAMP:20261219T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nowy sekretarz generalny ONZ obejmuje urząd\; kadencja Antónia 
@@ -53,7 +34,7 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:lng-rosja-2027@news-26
-DTSTAMP:20261218T180000Z
+DTSTAMP:20261219T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:UE: zakaz importu rosyjskiego LNG obejmuje także kontrakty dług
@@ -69,7 +50,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:rozejm-usa-chiny-2027@news-26
-DTSTAMP:20261218T180000Z
+DTSTAMP:20261219T180000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Koniec przedłużonego rozejmu handlowego USA–Chiny (ustalonego
@@ -85,7 +66,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:litwa-art137-2027@news-26
-DTSTAMP:20261218T180000Z
+DTSTAMP:20261219T180000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litwa: drugie głosowanie Sejmu nad usunięciem z art. 137 konsty
@@ -100,8 +81,21 @@ URL:https://news-26.github.io/news/kalendarium.html#litwa-art137-2027
 CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
+UID:urc-2027@news-26
+DTSTAMP:20261219T180000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270130
+SUMMARY:Tallin – Konferencja w sprawie Odbudowy Ukrainy (Ukraine Recove
+ ry Conference) 2027
+DESCRIPTION:Tallin – Konferencja w sprawie Odbudowy Ukrainy (Ukraine Re
+ covery Conference) 2027 Źródła: Rada Europejska: https://data.consili
+ um.europa.eu/doc/document/ST-20-2026-INIT/en/pdf
+URL:https://news-26.github.io/news/kalendarium.html#urc-2027
+CATEGORIES:Inne
+END:VEVENT
+BEGIN:VEVENT
 UID:estonia-riigikogu-2027@news-26
-DTSTAMP:20261218T180000Z
+DTSTAMP:20261219T180000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i interne

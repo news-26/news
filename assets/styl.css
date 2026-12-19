@@ -818,3 +818,7 @@ a.wn:hover, .wn-kal summary:hover { border-color: var(--atrament); color: var(--
 .pw-pk { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 4px 1px 0; vertical-align: middle; }
 .pw-pk.pw-o { background: var(--atrament); } .pw-pk.pw-kr { background: var(--morze); } .pw-pk.pw-t { background: var(--ochra); border-radius: 2px; } .pw-pk.pw-p { background: var(--pw-p, var(--szary)); }
 p.pw-gt { margin: 8px 0 0; }
+/* wcześniej w tej sprawie */
+.wczesniej { margin: 8px 0 0; font: 14px/1.5 var(--sans); color: var(--szary); }
+.wczesniej span { font-weight: 600; }
+.wczesniej a { color: var(--szary); }

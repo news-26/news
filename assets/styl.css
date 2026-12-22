@@ -439,6 +439,26 @@ a.pub-tytul:hover { color: var(--morze); text-decoration: underline; }
 .pub-czyt li[hidden] { display: none; }
 @media print { .spis, .filtr { display: none; } }
 
+/* ciekawostki: etykieta działu i filtr bez JavaScriptu */
+.ciek-dzial { font: 600 13px/1.5 var(--sans); color: var(--ochra); }
+#c-all:checked ~ .filtr label[for="c-all"],
+#c-technologia:checked ~ .filtr label[for="c-technologia"],
+#c-gry:checked ~ .filtr label[for="c-gry"],
+#c-film:checked ~ .filtr label[for="c-film"],
+#c-kultura:checked ~ .filtr label[for="c-kultura"],
+#c-sport:checked ~ .filtr label[for="c-sport"] { background: var(--atrament); color: var(--papier); border-color: var(--atrament); }
+#c-all:focus-visible ~ .filtr label[for="c-all"],
+#c-technologia:focus-visible ~ .filtr label[for="c-technologia"],
+#c-gry:focus-visible ~ .filtr label[for="c-gry"],
+#c-film:focus-visible ~ .filtr label[for="c-film"],
+#c-kultura:focus-visible ~ .filtr label[for="c-kultura"],
+#c-sport:focus-visible ~ .filtr label[for="c-sport"] { outline: 3px solid var(--morze); outline-offset: 2px; }
+#c-technologia:checked ~ .ciek-m .ciek:not(.ciek-technologia), #c-technologia:checked ~ .ciek-m:not(:has(.ciek-technologia)),
+#c-gry:checked ~ .ciek-m .ciek:not(.ciek-gry), #c-gry:checked ~ .ciek-m:not(:has(.ciek-gry)),
+#c-film:checked ~ .ciek-m .ciek:not(.ciek-film), #c-film:checked ~ .ciek-m:not(:has(.ciek-film)),
+#c-kultura:checked ~ .ciek-m .ciek:not(.ciek-kultura), #c-kultura:checked ~ .ciek-m:not(:has(.ciek-kultura)),
+#c-sport:checked ~ .ciek-m .ciek:not(.ciek-sport), #c-sport:checked ~ .ciek-m:not(:has(.ciek-sport)) { display: none; }
+
 /* Top 10 – zestawienia okresowe */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .top-spis { background: var(--karta); padding: 12px 18px; margin: 16px 0 10px; }

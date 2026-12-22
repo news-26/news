@@ -6,7 +6,7 @@ X-WR-CALNAME:Prasówka – kalendarium
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
 UID:litwa-prezydencja-2027@news-26
-DTSTAMP:20261221T180000Z
+DTSTAMP:20261222T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Litwa obejmuje prezydencję w Radzie UE (do 30.06.2027)\, po Irla
@@ -20,21 +20,25 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:onz-sekretarz-2027@news-26
-DTSTAMP:20261221T180000Z
+DTSTAMP:20261222T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Nowy sekretarz generalny ONZ obejmuje urząd\; kadencja Antónia 
- Guterresa kończy się 31.12.2026 (wyboru dokonują RB ONZ i…
-DESCRIPTION:Nowy sekretarz generalny ONZ obejmuje urząd\; kadencja Antó
- nia Guterresa kończy się 31.12.2026 (wyboru dokonują RB ONZ i Zgromad
- zenie Ogólne). Źródła: ONZ: https://turkiye.un.org/en/314189-who-wil
- l-lead-un-next-selection-process-gets-underway
+SUMMARY:ONZ: po zakończeniu kadencji Antónia Guterresa (31.12.2026) Org
+ anizacją ma do 28.02.2027 kierować tymczasowo Catherine…
+DESCRIPTION:ONZ: po zakończeniu kadencji Antónia Guterresa (31.12.2026)
+  Organizacją ma do 28.02.2027 kierować tymczasowo Catherine Pollard\, 
+ wskazana przez Radę Bezpieczeństwa\; decyzję zatwierdza Zgromadzenie 
+ Ogólne. Wybór stałego sekretarza generalnego trwa. Źródła: Euronew
+ s: https://www.euronews.com/2026/12/21/security-council-recommends-top-o
+ fficial-catherine-pollard-as-caretaker-un-chief\; France 24: https://www
+ .france24.com/en/americas/20261221-security-council-picks-top-official-c
+ atherine-pollard-as-interim-un-chief
 URL:https://news-26.github.io/news/kalendarium.html#onz-sekretarz-2027
 CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:lng-rosja-2027@news-26
-DTSTAMP:20261221T180000Z
+DTSTAMP:20261222T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:UE: zakaz importu rosyjskiego LNG obejmuje także kontrakty dług
@@ -50,7 +54,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:rozejm-usa-chiny-2027@news-26
-DTSTAMP:20261221T180000Z
+DTSTAMP:20261222T180000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Koniec przedłużonego rozejmu handlowego USA–Chiny (ustalonego
@@ -66,7 +70,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:litwa-art137-2027@news-26
-DTSTAMP:20261221T180000Z
+DTSTAMP:20261222T180000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litwa: drugie głosowanie Sejmu nad usunięciem z art. 137 konsty
@@ -82,7 +86,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:urc-2027@news-26
-DTSTAMP:20261221T180000Z
+DTSTAMP:20261222T180000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270130
 SUMMARY:Tallin – Konferencja w sprawie Odbudowy Ukrainy (Ukraine Recove
@@ -95,7 +99,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:estonia-riigikogu-2027@news-26
-DTSTAMP:20261221T180000Z
+DTSTAMP:20261222T180000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i interne

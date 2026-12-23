@@ -725,6 +725,8 @@ details[open] > summary > .ch { transform: rotate(180deg); }
 .sp h2 { font: 650 15px/1.4 var(--sans); letter-spacing: .008em; }
 .sp li a { display: flex; justify-content: space-between; align-items: center; gap: 14px; min-height: 44px; padding: 5px 0; color: var(--atrament); text-decoration: none; font: 620 19px/1.24 var(--serif); letter-spacing: -.01em; }
 .sp li a span { text-wrap: balance; }
+.sp .op-l { display: flex; justify-content: space-between; align-items: center; gap: 14px; min-height: 48px; margin-top: 14px; border-top: 1px solid var(--linia); color: var(--atrament); font-size: 17px; line-height: 1.35; text-decoration: none; }
+.sp .op-l b { font-weight: 650; margin-right: 5px; } .sp .op-l + ul { margin-top: 0; }
 .sp .wi { display: flex; justify-content: space-between; align-items: center; min-height: 46px; border-top: 1px solid var(--linia); font-size: 16px; font-weight: 600; text-decoration: none; }
 /* pasek części */
 .pas { position: sticky; top: 0; z-index: 5; background: var(--papier); border-bottom: 1px solid var(--linia); }
@@ -759,7 +761,7 @@ details[open] > summary > .ch { transform: rotate(180deg); }
 .nowe .zl li { display: flex; justify-content: space-between; align-items: center; gap: 14px; } .nowe .zl a { flex: 1; min-width: 0; }
 .nowe .zl small { flex: none; display: inline-flex; align-items: center; gap: 7px; } .nowe .zl .wz { width: 10px; height: 10px; margin: 0; }
 .lk::after { content: "\00a0↗"; font-size: .9em; }
-.nowe .pl li { padding-bottom: 8px; } .nowe .pl a { min-height: 36px; font-weight: 600; } .nowe .pl small { display: block; }
+.nowe .pl li { padding-bottom: 8px; } .nowe .pl a { min-height: 36px; font-weight: 600; } .nowe .pl small { display: block; } .nowe .pl small a { display: inline-block; min-height: 0; padding: 8px 0; margin: -8px 0 -8px 8px; }
 .nowe .tg { display: flex; flex-wrap: wrap; gap: 0 14px; } .nowe .tag { min-height: 40px; padding: 0; background: none; color: var(--morze); font-size: 16px; font-weight: 500; } .nowe .tag::before { display: none; }
 .nowe .u { margin-top: 10px; font-size: 16px; line-height: 1.5; color: var(--szary); }
 .nowe .c { padding: 16px 0 8px; border-top: 1px solid var(--linia); } .nowe .c p + p { margin-top: 4px; }
@@ -782,7 +784,7 @@ details[open] > summary > .ch { transform: rotate(180deg); }
 .nowe .mj { margin-top: 14px; } .nowe .mj li { display: flex; gap: 12px; padding: 8px 0; scroll-margin-top: 14px; }
 .mj b { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--m3); color: var(--papier); font-size: 15px; line-height: 26px; text-align: center; }
 .mj strong { display: block; font-weight: 600; font-size: 16px; line-height: 26px; } .mj a { display: flex; align-items: center; min-height: 44px; font-size: 16px; line-height: 1.35; }
-@media (hover: hover) { .sp li a:hover span, .nowe .w > summary:hover h3, .nowe a.dalej:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; } }
+@media (hover: hover) { .sp li a:hover span, .sp .op-l:hover span, .nowe .w > summary:hover h3, .nowe a.dalej:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; } }
 @media (min-width: 1080px) {
   body:has(.nowe) .gora .wrap, body:has(.nowe) .stopka .wrap { max-width: 1080px; }
   .nowe { display: grid; grid-template-columns: 340px minmax(0, 1fr); column-gap: 56px; max-width: 1080px; margin: 18px auto 0; padding-inline: 20px; align-items: start; }

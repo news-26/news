@@ -7,17 +7,19 @@
 <meta name="referrer" content="no-referrer">
 <title>Nie znaleziono · Prasówka</title>
 <meta name="description" content="Przegląd sytuacji międzynarodowej">
+<script>try{var m=localStorage.getItem('motyw');if(m==='dark'||m==='light')document.documentElement.dataset.m=m;}catch(e){}</script>
 <link rel="stylesheet" href="/news/assets/styl.css">
 <link rel="alternate" type="application/rss+xml" title="Prasówka" href="/news/feed.xml">
 </head>
 <body>
+<a class="skok" href="#tresc">Przejdź do treści</a>
 <header class="gora">
   <div class="wrap">
-    <a class="marka" href="/news/index.html"><span class="marka-t">Prasówka</span><span class="marka-p">Przegląd sytuacji międzynarodowej</span></a>
-    <nav class="menu-g" aria-label="Menu"><details class="mg" name="menu-g"><summary>Czytaj</summary><div class="mg-p"><a href="/news/index.html">Najnowsze wydanie</a><a href="/news/archiwum.html">Archiwum wydań</a><a href="/news/kalendarz.html">Kalendarz wydań</a><a href="/news/top/index.html">Top 10</a><a href="/news/ciekawostki.html">Ciekawostki</a></div></details><details class="mg" name="menu-g"><summary>Ucz się</summary><div class="mg-p"><a href="/news/watki/index.html">Wątki</a><a href="/news/osoby/index.html">Kto jest kim</a><a href="/news/pojecia/index.html">Pojęcia</a><a href="/news/powiazania.html">Powiązania</a></div></details><a class="mg-l" href="/news/kalendarium.html">Terminy</a><details class="mg" name="menu-g"><summary>Źródła</summary><div class="mg-p"><a href="/news/czytelnia.html">Czytelnia OSW i PISM</a><a href="/news/zrodla.html">Ranking źródeł</a><a href="/news/jak-weryfikujemy.html">Jak weryfikujemy</a><a href="/news/korekty.html">Korekty</a></div></details><a class="mg-szukaj" href="/news/szukaj.html">Szukaj</a></nav><script>(function(){var g=document.querySelectorAll('.mg');function zamknij(w){[].forEach.call(g,function(d){if(d!==w)d.open=false;});}[].forEach.call(g,function(d){d.addEventListener('toggle',function(){if(d.open)zamknij(d);});});document.addEventListener('click',function(e){if(!e.target.closest('.mg'))zamknij(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')zamknij(null);});})();</script>
+    <div class="gora-r"><a class="marka" href="/news/index.html"><span class="marka-t">Prasówka</span></a><button type="button" id="motyw" hidden></button></div>
+    <nav class="menu-g" aria-label="Menu"><a class="mg-l" href="/news/index.html">Dziś</a><details class="mg" name="menu-g"><summary>Archiwum</summary><div class="mg-p"><a href="/news/archiwum.html">Archiwum wydań</a><a href="/news/kalendarz.html">Kalendarz wydań</a><a href="/news/top/index.html">Top 10</a><a href="/news/czytelnia.html">Czytelnia OSW i PISM</a><a href="/news/ciekawostki.html">Ciekawostki</a><a href="/news/kalendarium.html">Terminy na pół roku</a></div></details><details class="mg" name="menu-g"><summary>Ucz się</summary><div class="mg-p"><a href="/news/watki/index.html">Wątki</a><a href="/news/osoby/index.html">Kto jest kim</a><a href="/news/pojecia/index.html">Pojęcia</a><a href="/news/powiazania.html">Powiązania</a><a href="/news/zrodla.html">Ranking źródeł</a><a href="/news/jak-weryfikujemy.html">Jak weryfikujemy</a><a href="/news/korekty.html">Korekty</a></div></details><a class="mg-l" href="/news/szukaj.html">Szukaj</a></nav><script>(function(){var g=document.querySelectorAll('.mg');function zamknij(w){[].forEach.call(g,function(d){if(d!==w)d.open=false;});}[].forEach.call(g,function(d){d.addEventListener('toggle',function(){if(d.open)zamknij(d);});});document.addEventListener('click',function(e){if(!e.target.closest('.mg'))zamknij(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')zamknij(null);});var r=document.documentElement,b=document.getElementById('motyw'),mq=window.matchMedia('(prefers-color-scheme: dark)');function ciemny(){return (r.dataset.m||(mq.matches?'dark':'light'))==='dark';}function opis(){b.textContent=ciemny()?'Jasny motyw':'Ciemny motyw';}b.hidden=false;opis();mq.addEventListener('change',opis);b.addEventListener('click',function(){r.dataset.m=ciemny()?'light':'dark';try{localStorage.setItem('motyw',r.dataset.m);}catch(e){}opis();document.dispatchEvent(new Event('motyw'));});})();</script>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="tresc">
 <section class="winieta"><h1>Nie ma takiej strony</h1><p class="w-stan"><a href="/news/index.html">Wróć do wydań</a></p></section>
 </main>
 <footer class="stopka">

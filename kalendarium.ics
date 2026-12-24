@@ -6,7 +6,7 @@ X-WR-CALNAME:Prasówka – kalendarium
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
 UID:serbia-prezydent-2026@news-26
-DTSTAMP:20261223T180000Z
+DTSTAMP:20261224T180000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Serbia – przedterminowe wybory prezydenckie.
@@ -18,7 +18,7 @@ CATEGORIES:Wybory
 END:VEVENT
 BEGIN:VEVENT
 UID:litwa-prezydencja-2027@news-26
-DTSTAMP:20261223T180000Z
+DTSTAMP:20261224T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Litwa obejmuje prezydencję w Radzie UE (do 30.06.2027)\, po Irla
@@ -32,25 +32,25 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:onz-sekretarz-2027@news-26
-DTSTAMP:20261223T180000Z
+DTSTAMP:20261224T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:ONZ: po zakończeniu kadencji Antónia Guterresa (31.12.2026) Org
- anizacją ma do 28.02.2027 kierować tymczasowo Catherine…
+ anizacją kieruje do 28.02.2027 tymczasowo Catherine…
 DESCRIPTION:ONZ: po zakończeniu kadencji Antónia Guterresa (31.12.2026)
-  Organizacją ma do 28.02.2027 kierować tymczasowo Catherine Pollard\, 
- wskazana przez Radę Bezpieczeństwa\; decyzję zatwierdza Zgromadzenie 
- Ogólne. Wybór stałego sekretarza generalnego trwa. Źródła: Euronew
- s: https://www.euronews.com/2026/12/21/security-council-recommends-top-o
- fficial-catherine-pollard-as-caretaker-un-chief\; France 24: https://www
- .france24.com/en/americas/20261221-security-council-picks-top-official-c
- atherine-pollard-as-interim-un-chief
+  Organizacją kieruje do 28.02.2027 tymczasowo Catherine Pollard\, powo
+ łana 23.12.2026 przez Zgromadzenie Ogólne. Wybór stałego sekretarza 
+ generalnego trwa. Źródła: France 24: https://www.france24.com/en/amer
+ icas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-
+ secretary-general\; Associated Press (newsletter): https://apnews.com/ar
+ ticle/un-caretaker-secretary-general-pollard-guterres-0f15911af66bf8e17f
+ 5c923582916725
 URL:https://news-26.github.io/news/kalendarium.html#onz-sekretarz-2027
 CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:lng-rosja-2027@news-26
-DTSTAMP:20261223T180000Z
+DTSTAMP:20261224T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:UE: zakaz importu rosyjskiego LNG obejmuje także kontrakty dług
@@ -65,24 +65,8 @@ URL:https://news-26.github.io/news/kalendarium.html#lng-rosja-2027
 CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
-UID:rozejm-usa-chiny-2027@news-26
-DTSTAMP:20261223T180000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Koniec przedłużonego rozejmu handlowego USA–Chiny (ustalonego
-  w Pusan)\, jeśli strony go nie przedłużą.
-DESCRIPTION:Koniec przedłużonego rozejmu handlowego USA–Chiny (ustalo
- nego w Pusan)\, jeśli strony go nie przedłużą. Źródła: Reuters (z
- a Investing.com): https://www.investing.com/news/stock-market-news/trump
- -plans-grand-spectacle-for-potentially-tense-xi-talks-4912458\; AP (za W
- SLS): https://www.wsls.com/news/politics/2026/09/24/the-latest-trump-and
- -xi-jinping-will-hold-talks-in-washington-on-trade-ai-and-more/
-URL:https://news-26.github.io/news/kalendarium.html#rozejm-usa-chiny-2027
-CATEGORIES:Inne
-END:VEVENT
-BEGIN:VEVENT
 UID:litwa-art137-2027@news-26
-DTSTAMP:20261223T180000Z
+DTSTAMP:20261224T180000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litwa: drugie głosowanie Sejmu nad usunięciem z art. 137 konsty
@@ -97,8 +81,25 @@ URL:https://news-26.github.io/news/kalendarium.html#litwa-art137-2027
 CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
+UID:rada-europejska-2027-01@news-26
+DTSTAMP:20261224T180000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Bruksela – nadzwyczajne posiedzenie Rady Europejskiej w sprawie
+  budżetu UE na lata 2028–2034.
+DESCRIPTION:Bruksela – nadzwyczajne posiedzenie Rady Europejskiej w spr
+ awie budżetu UE na lata 2028–2034. Źródła: Agence Europe: https://
+ agenceurope.eu/en/bulletin/article/14005/1/special-european-budget-summi
+ t-to-start-on-thursday-21-january\; France 24: https://www.france24.com/
+ en/europe/20261223-spain-conservatives-take-control-of-new-parliament-wi
+ th-support-from-far-right
+URL:https://news-26.github.io/news/kalendarium.html#rada-europejska-2027-
+ 01
+CATEGORIES:Szczyty
+END:VEVENT
+BEGIN:VEVENT
 UID:urc-2027@news-26
-DTSTAMP:20261223T180000Z
+DTSTAMP:20261224T180000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270130
 SUMMARY:Tallin – Konferencja w sprawie Odbudowy Ukrainy (Ukraine Recove
@@ -111,7 +112,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:estonia-riigikogu-2027@news-26
-DTSTAMP:20261223T180000Z
+DTSTAMP:20261224T180000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i interne
@@ -120,6 +121,36 @@ DESCRIPTION:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i int
  ernetowe 1–6.03). Źródła: Państwowa Komisja Wyborcza Estonii: http
  s://www.valimised.ee/en/riigikogu-elections-2027
 URL:https://news-26.github.io/news/kalendarium.html#estonia-riigikogu-2027
+CATEGORIES:Wybory
+END:VEVENT
+BEGIN:VEVENT
+UID:francja-prezydent-2027-1@news-26
+DTSTAMP:20261224T180000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Francja – pierwsza tura wyborów prezydenckich.
+DESCRIPTION:Francja – pierwsza tura wyborów prezydenckich. Źródła: 
+ Euronews: https://www.euronews.com/2026/12/23/france-reschedules-2027-pr
+ esidential-election-following-may-day-concerns\; France 24: https://www.
+ france24.com/en/france/20261223-france-s-2027-presidential-election-brou
+ ght-forward-to-avoid-post-may-day-vote
+URL:https://news-26.github.io/news/kalendarium.html#francja-prezydent-202
+ 7-1
+CATEGORIES:Wybory
+END:VEVENT
+BEGIN:VEVENT
+UID:francja-prezydent-2027-2@news-26
+DTSTAMP:20261224T180000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Francja – druga tura wyborów prezydenckich.
+DESCRIPTION:Francja – druga tura wyborów prezydenckich. Źródła: Eur
+ onews: https://www.euronews.com/2026/12/23/france-reschedules-2027-presi
+ dential-election-following-may-day-concerns\; France 24: https://www.fra
+ nce24.com/en/france/20261223-france-s-2027-presidential-election-brought
+ -forward-to-avoid-post-may-day-vote
+URL:https://news-26.github.io/news/kalendarium.html#francja-prezydent-202
+ 7-2
 CATEGORIES:Wybory
 END:VEVENT
 END:VCALENDAR

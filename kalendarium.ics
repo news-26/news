@@ -6,7 +6,7 @@ X-WR-CALNAME:Prasówka – kalendarium
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
 UID:serbia-prezydent-2026@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Przedterminowe wybory prezydenckie w Serbii
@@ -17,8 +17,24 @@ URL:https://news-26.github.io/news/kalendarium.html#serbia-prezydent-2026
 CATEGORIES:Wybory
 END:VEVENT
 BEGIN:VEVENT
+UID:obwe-przewodnictwo-2027@news-26
+DTSTAMP:20261227T180000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:OBWE: mija termin na sprzeciw wobec przewodnictwa Norwegii w 2027
+  roku
+DESCRIPTION:OBWE – koniec terminu na sprzeciw wobec przewodnictwa w lat
+ ach 2027–2030. Źródła: Keystone-SDA (za bluewin): https://www.bluew
+ in.ch/de/news/einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand
+ -auf-li.3729016\; Euronews: https://www.euronews.com/2026/12/27/osce-rea
+ ches-deal-for-future-chairmanship-after-diplomatic-deadlock
+URL:https://news-26.github.io/news/kalendarium.html#obwe-przewodnictwo-20
+ 27
+CATEGORIES:Instytucje i organizacje
+END:VEVENT
+BEGIN:VEVENT
 UID:litwa-prezydencja-2027@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Litwa przejmuje przewodnictwo w Radzie UE
@@ -31,7 +47,7 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:onz-sekretarz-2027@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Catherine Pollard zaczyna tymczasowo kierować ONZ
@@ -48,7 +64,7 @@ CATEGORIES:Instytucje i organizacje
 END:VEVENT
 BEGIN:VEVENT
 UID:lng-rosja-2027@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Unijny zakaz importu gazu skroplonego (LNG) z Rosji obejmuje umow
@@ -64,7 +80,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:litwa-art137-2027@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litwa głosuje nad zniesieniem zakazu broni jądrowej i obcych baz
@@ -79,7 +95,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:rada-europejska-2027-01@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Nadzwyczajny szczyt UE o budżecie na lata 2028–2034
@@ -95,7 +111,7 @@ CATEGORIES:Szczyty
 END:VEVENT
 BEGIN:VEVENT
 UID:urc-2027@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270130
 SUMMARY:Konferencja o odbudowie Ukrainy w Tallinie
@@ -107,7 +123,7 @@ CATEGORIES:Inne
 END:VEVENT
 BEGIN:VEVENT
 UID:estonia-riigikogu-2027@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Wybory parlamentarne w Estonii
@@ -119,7 +135,7 @@ CATEGORIES:Wybory
 END:VEVENT
 BEGIN:VEVENT
 UID:francja-prezydent-2027-1@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Francja: pierwsza tura wyborów prezydenckich
@@ -134,7 +150,7 @@ CATEGORIES:Wybory
 END:VEVENT
 BEGIN:VEVENT
 UID:francja-prezydent-2027-2@news-26
-DTSTAMP:20261226T180000Z
+DTSTAMP:20261227T180000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Francja: druga tura wyborów prezydenckich

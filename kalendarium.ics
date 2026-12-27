@@ -9,7 +9,7 @@ UID:serbia-prezydent-2026@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:Serbia – przedterminowe wybory prezydenckie.
+SUMMARY:Przedterminowe wybory prezydenckie w Serbii
 DESCRIPTION:Serbia – przedterminowe wybory prezydenckie. Źródła: Rz
  ąd Serbii: https://www.srbija.gov.rs/vest/en/291453/presidential-electi
  on-called-for-27-december.php
@@ -21,8 +21,7 @@ UID:litwa-prezydencja-2027@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Litwa obejmuje prezydencję w Radzie UE (do 30.06.2027)\, po Irla
- ndii.
+SUMMARY:Litwa przejmuje przewodnictwo w Radzie UE
 DESCRIPTION:Litwa obejmuje prezydencję w Radzie UE (do 30.06.2027)\, po 
  Irlandii. Źródła: Rada UE: https://www.consilium.europa.eu/en/council
  -eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-eur
@@ -35,8 +34,7 @@ UID:onz-sekretarz-2027@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:ONZ: po zakończeniu kadencji Antónia Guterresa (31.12.2026) Org
- anizacją kieruje do 28.02.2027 tymczasowo Catherine…
+SUMMARY:Catherine Pollard zaczyna tymczasowo kierować ONZ
 DESCRIPTION:ONZ: po zakończeniu kadencji Antónia Guterresa (31.12.2026)
   Organizacją kieruje do 28.02.2027 tymczasowo Catherine Pollard\, powo
  łana 23.12.2026 przez Zgromadzenie Ogólne. Wybór stałego sekretarza 
@@ -53,8 +51,8 @@ UID:lng-rosja-2027@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:UE: zakaz importu rosyjskiego LNG obejmuje także kontrakty dług
- oterminowe (gaz rurociągowy z kontraktów…
+SUMMARY:Unijny zakaz importu gazu skroplonego (LNG) z Rosji obejmuje umow
+ y długoterminowe
 DESCRIPTION:UE: zakaz importu rosyjskiego LNG obejmuje także kontrakty d
  ługoterminowe (gaz rurociągowy z kontraktów długoterminowych – naj
  później do 1.11.2027). Źródła: Rada UE: https://www.consilium.europ
@@ -69,8 +67,7 @@ UID:litwa-art137-2027@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Litwa: drugie głosowanie Sejmu nad usunięciem z art. 137 konsty
- tucji zakazu broni masowego rażenia i obcych baz…
+SUMMARY:Litwa głosuje nad zniesieniem zakazu broni jądrowej i obcych baz
 DESCRIPTION:Litwa: drugie głosowanie Sejmu nad usunięciem z art. 137 ko
  nstytucji zakazu broni masowego rażenia i obcych baz (potrzeba 94 ze 14
  1 głosów). Źródła: LRT: https://www.lrt.lt/en/news-in-english/19/30
@@ -85,8 +82,7 @@ UID:rada-europejska-2027-01@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Bruksela – nadzwyczajne posiedzenie Rady Europejskiej w sprawie
-  budżetu UE na lata 2028–2034.
+SUMMARY:Nadzwyczajny szczyt UE o budżecie na lata 2028–2034
 DESCRIPTION:Bruksela – nadzwyczajne posiedzenie Rady Europejskiej w spr
  awie budżetu UE na lata 2028–2034. Źródła: Agence Europe: https://
  agenceurope.eu/en/bulletin/article/14005/1/special-european-budget-summi
@@ -102,8 +98,7 @@ UID:urc-2027@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270130
-SUMMARY:Tallin – Konferencja w sprawie Odbudowy Ukrainy (Ukraine Recove
- ry Conference) 2027
+SUMMARY:Konferencja o odbudowie Ukrainy w Tallinie
 DESCRIPTION:Tallin – Konferencja w sprawie Odbudowy Ukrainy (Ukraine Re
  covery Conference) 2027 Źródła: Rada Europejska: https://data.consili
  um.europa.eu/doc/document/ST-20-2026-INIT/en/pdf
@@ -115,8 +110,7 @@ UID:estonia-riigikogu-2027@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i interne
- towe 1–6.03).
+SUMMARY:Wybory parlamentarne w Estonii
 DESCRIPTION:Estonia: wybory do Riigikogu (głosowanie wcześniejsze i int
  ernetowe 1–6.03). Źródła: Państwowa Komisja Wyborcza Estonii: http
  s://www.valimised.ee/en/riigikogu-elections-2027
@@ -128,7 +122,7 @@ UID:francja-prezydent-2027-1@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Francja – pierwsza tura wyborów prezydenckich.
+SUMMARY:Francja: pierwsza tura wyborów prezydenckich
 DESCRIPTION:Francja – pierwsza tura wyborów prezydenckich. Źródła: 
  Euronews: https://www.euronews.com/2026/12/23/france-reschedules-2027-pr
  esidential-election-following-may-day-concerns\; France 24: https://www.
@@ -143,7 +137,7 @@ UID:francja-prezydent-2027-2@news-26
 DTSTAMP:20261226T180000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:Francja – druga tura wyborów prezydenckich.
+SUMMARY:Francja: druga tura wyborów prezydenckich
 DESCRIPTION:Francja – druga tura wyborów prezydenckich. Źródła: Eur
  onews: https://www.euronews.com/2026/12/23/france-reschedules-2027-presi
  dential-election-following-may-day-concerns\; France 24: https://www.fra

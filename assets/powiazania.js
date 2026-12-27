@@ -74,7 +74,7 @@ function pola(){[0,1].forEach(function(k){var t=$('in'+k);t.value=W[k]===null?''
 function wiersz(z){
   var t=z.k,x=z.x,an=z.a;
   if(!t){var c=x.split(/(?<=[a-ząćęłńóśźż0-9)”]{2}\.) (?=[A-ZŁŚŻŹĆ])/)[0];t=c.length>110?c.slice(0,c.lastIndexOf(' ',105))+'…':c.replace(/\.$/,'');}
-  return '<li><details><summary><span><span class="t">'+esc(t)+'</span><span class="m">'+dk(z.d)+(an?', analiza':'')+'</span></span><i class="st"></i></summary><div class="r"><p>'+esc(x)+'</p><a href="'+z.u+'">Czytaj w wydaniu nr '+z.w+'</a></div></details></li>';
+  return '<li><details><summary><span><span class="t">'+esc(t)+'</span><span class="m">'+dk(z.d)+(an?', analiza':'')+'</span></span><i class="st"></i></summary><div class="r"><p>'+esc(x)+'</p><a href="'+z.u+'">Czytaj w wydaniu '+(z.w?'nr '+z.w:'z '+dk(z.u.slice(8,18)))+'</a></div></details></li>';
 }
 function lista(l){
   return '<ul class="px-w">'+l.slice(0,5).map(wiersz).join('')+'</ul>'+(l.length>5?'<button type="button" class="px-lk" data-wiecej>Pokaż wszystkie ('+l.length+')</button>':'');

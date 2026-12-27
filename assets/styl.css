@@ -818,10 +818,15 @@ details[open] > summary > .ch { transform: rotate(180deg); }
 .kj-g > div { min-width: 0; }
 .kj-f { margin: 0 0 8px; font-size: 14px; line-height: 1.5; color: var(--szary); }
 .kj-t { margin: 12px 0; }
-.kj-o { margin: 18px 0 14px; border-top: 1px solid var(--linia); }
-.kj-o div { display: grid; grid-template-columns: 148px 1fr; gap: 2px 18px; padding: 10px 0; border-bottom: 1px solid var(--linia); }
-.kj-o dt { color: var(--szary); font-size: 16px; font-variant-numeric: tabular-nums; }
-.kj-o dd { margin: 0; line-height: 1.45; }
+.kj-u { margin: 12px 0 0; font-size: 16px; color: var(--szary); }
+.kj-s { margin: 30px 0 8px; font: 650 21px/1.25 var(--serif); letter-spacing: -.012em; color: var(--atrament); }
+.kj-o { margin: 0 0 14px; }
+.kj-o div { display: grid; grid-template-columns: 92px 1fr; gap: 0 14px; padding: 7px 0 7px 12px; border-left: 3px solid var(--linia); }
+.kj-o dt { font-size: 16px; line-height: 27px; font-weight: 600; color: var(--atrament); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.kj-o dd { min-width: 0; overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; margin: 0; font-size: 18px; line-height: 1.5; }
+.kj-o small { display: block; font-size: 15px; line-height: 1.45; font-weight: 400; color: var(--szary); }
+.kj-o .kj-t0 { background: var(--karta); border-left-color: var(--morze); }
+.kj-o .kj-t0 dd { font-weight: 600; }
 .kj-l { list-style: none; margin: 8px 0 0; padding: 0; }
 .kj-l li { padding: 16px 0; border-bottom: 1px solid var(--linia); }
 .kj-l a { display: block; margin: 2px 0 0; color: var(--atrament); font: 620 20px/1.25 var(--serif); text-decoration: none; }
@@ -836,8 +841,8 @@ details[open] > summary > .ch { transform: rotate(180deg); }
 .kj-k small { font-size: 15px; line-height: 1.4; color: var(--szary); }
 .kj-k .kj-n { color: var(--atrament); }
 .kj-h { display: flex; flex-wrap: wrap; gap: 8px; }
-@media (min-width: 640px) { .kj-k { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 480px) { .kj-g { gap: 16px; } .kj-d { width: 84px; height: 104px; font-size: 30px; } .kj-o div { grid-template-columns: 1fr; } }
+@media (min-width: 640px) { .kj-k { grid-template-columns: 1fr 1fr; } .kj-o div { grid-template-columns: 120px 1fr; } }
+@media (max-width: 480px) { .kj-g { gap: 16px; } .kj-d { width: 84px; height: 104px; font-size: 30px; } }
 
 /* kalendarium */
 .kt-f { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; }

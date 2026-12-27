@@ -810,3 +810,31 @@ details[open] > summary > .ch { transform: rotate(180deg); }
 }
 @media print { .pas, .sp .wi, .dl, .ch, #motyw { display: none; } }
 @media (prefers-reduced-motion: reduce) { .ch { transition: none; } }
+
+/* kto jest kim */
+.kj-p { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; background: var(--ton); color: var(--szary-ton); font: 640 19px/1 var(--serif); }
+.kj-d { width: 104px; height: 128px; border-radius: 6px; font-size: 38px; }
+.kj-g { display: flex; align-items: flex-start; gap: 20px; }
+.kj-g > div { min-width: 0; }
+.kj-f { margin: 0 0 8px; font-size: 14px; line-height: 1.5; color: var(--szary); }
+.kj-t { margin: 12px 0; }
+.kj-o { margin: 18px 0 14px; border-top: 1px solid var(--linia); }
+.kj-o div { display: grid; grid-template-columns: 148px 1fr; gap: 2px 18px; padding: 10px 0; border-bottom: 1px solid var(--linia); }
+.kj-o dt { color: var(--szary); font-size: 16px; font-variant-numeric: tabular-nums; }
+.kj-o dd { margin: 0; line-height: 1.45; }
+.kj-l { list-style: none; margin: 8px 0 0; padding: 0; }
+.kj-l li { padding: 16px 0; border-bottom: 1px solid var(--linia); }
+.kj-l a { display: block; margin: 2px 0 0; color: var(--atrament); font: 620 20px/1.25 var(--serif); text-decoration: none; }
+.kj-l a:hover, .kj-k a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.kj-l p { margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: var(--szary); }
+.kj-m { font-size: 15px; color: var(--szary); font-variant-numeric: tabular-nums; }
+.kj-w > summary { cursor: pointer; min-height: 48px; padding: 12px 0; color: var(--morze); font-size: 16px; font-weight: 600; }
+.kj-k { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 0 28px; }
+.kj-k li { border-bottom: 1px solid var(--linia); }
+.kj-k a { display: flex; align-items: flex-start; gap: 14px; padding: 13px 0; color: var(--atrament); text-decoration: none; }
+.kj-k a > span:last-child { min-width: 0; display: grid; gap: 2px; }
+.kj-k small { font-size: 15px; line-height: 1.4; color: var(--szary); }
+.kj-k .kj-n { color: var(--atrament); }
+.kj-h { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (min-width: 640px) { .kj-k { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .kj-g { gap: 16px; } .kj-d { width: 84px; height: 104px; font-size: 30px; } .kj-o div { grid-template-columns: 1fr; } }
